@@ -1,0 +1,3 @@
+#!/bin/sh
+# Starts tools/shot.py with a Python that has Blender's bpy module: export BPY=/path/to/that/python before . ./env.sh
+exec "${BPY:-python3}" "$(dirname "$0")/shot.py" "$@"

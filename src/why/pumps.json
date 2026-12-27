@@ -1,0 +1,2326 @@
+{
+ "h2_volute": {
+  "match": "^pumps_h2_volute$",
+  "purpose": "Collects the hydrogen flung out by the second wheel and leads it to one outlet pipe.",
+  "how_it_fits": "It is the middle of the pump: the inlet housing bolts to its front and the bearing housing to its back. Without it the hydrogen would leave the wheel in every direction and lose its pressure.",
+  "why_this_design": "The passage grows all the way round because more hydrogen joins it at every step; the last part widens slowly to turn speed into pressure. The wheel goes in from the front, so the casing need not be split along its length.",
+  "rejected": [
+   {
+    "option": "A round chamber of constant size",
+    "why_not": "The flow would speed up and slow down on its way round and waste pressure."
+   },
+   {
+    "option": "A casing split along its length",
+    "why_not": "A long straight joint is hard to seal at this pressure; flat round joints are easier."
+   }
+  ],
+  "material_why": "Aluminium stays tough when very cold and is light, and this part never sees the hot gas.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 89.2,
+   "across_mm": 196.7,
+   "outlet_bore_mm": 40,
+   "passage_start_mm": 7.2,
+   "passage_end_mm": 27.0,
+   "wall_mm": 3.6
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 1,
+   "arrives_from": "bench",
+   "seats_on": [],
+   "bench": "hydrogen pump"
+  }
+ },
+ "h2_shaft": {
+  "match": "^pumps_h2_shaft$",
+  "purpose": "Carries the turning force from the two turbine wheels to the two pump wheels.",
+  "how_it_fits": "It runs in two ball bearings and holds every spinning part. Without it the turbine could not drive the pump.",
+  "why_this_design": "It is thickest between the pump wheels and the rear bearing, where it bends most, and steps down at each end so that every part can be slid on from its own side. It is slim in the rear bearing because a ball bearing copes with speed only if it is small.",
+  "rejected": [
+   {
+    "option": "A thicker shaft in the rear bearing, 34 mm across",
+    "why_not": "Our first version had it; the calculation showed the bearing would run far beyond what is usually quoted, so it became 22 mm."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength both very cold and hot, which few metals do.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 420.0,
+   "across_mm": 39.0,
+   "rear_bearing_bore_mm": 22.0,
+   "front_bearing_bore_mm": 20.0
+  },
+  "conditions_wanted": [
+   "speed",
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 2,
+   "arrives_from": "bench",
+   "seats_on": [],
+   "bench": "hydrogen rotor"
+  }
+ },
+ "race_retainer": {
+  "match": "^pumps_h2_race_retainer$",
+  "purpose": "Holds the outer ring of the rear bearing in its seat.",
+  "how_it_fits": "It screws into the bearing housing against the bearing. Without it the bearing could walk out of its seat.",
+  "why_this_design": "A slotted ring can be tightened with a simple tool and leaves the middle free for the shaft. It is slipped over the shaft before the balance disc.",
+  "rejected": [
+   {
+    "option": "A spring clip",
+    "why_not": "It could not carry the end load of the shaft when the pump starts."
+   }
+  ],
+  "material_why": "Hard bearing steel, so its slots do not wear.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 15.8,
+   "across_mm": 52.0
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 3,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_h2_shaft"
+   ],
+   "bench": "hydrogen rotor"
+  }
+ },
+ "piston": {
+  "match": "^pumps_h2_piston$",
+  "purpose": "Cancels most of the sideways push on the shaft.",
+  "how_it_fits": "It sits on the shaft in its own small chamber. If the shaft moves, the gap beside the disc changes and the pressure pushes it back. Without it the ball bearings would carry the whole push.",
+  "why_this_design": "A disc that corrects itself needs no controls and does not wear, because it floats on hydrogen.",
+  "rejected": [
+   {
+    "option": "Bigger bearings",
+    "why_not": "Bigger bearings cannot turn this fast."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength both very cold and hot, which few metals do.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 9.4,
+   "across_mm": 72.8,
+   "side_gap_mm": 1.6
+  },
+  "conditions_wanted": [
+   "speed",
+   "load"
+  ],
+  "assembly": {
+   "order": 4,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_h2_shaft"
+   ],
+   "bench": "hydrogen rotor"
+  }
+ },
+ "h2_rear_nut": {
+  "match": "^pumps_(h2_rear_nut|lox_mid_nut|circ_rear_nut)$",
+  "purpose": "Locks a bearing on the shaft and lets a sensor count turns.",
+  "how_it_fits": "It presses on the inner ring of the bearing. Its teeth pass the speed sensor. Without it the bearing would creep along the shaft and nobody would know the speed.",
+  "why_this_design": "One part does two jobs, which saves length on the shaft.",
+  "rejected": [
+   {
+    "option": "A separate toothed wheel",
+    "why_not": "It would make the shaft longer and easier to bend."
+   }
+  ],
+  "material_why": "Strong steel that keeps its grip when cold.",
+  "dimensions": {
+   "count": 3,
+   "length_mm": 10.5,
+   "across_mm": 41.0,
+   "teeth": 12
+  },
+  "conditions_wanted": [
+   "speed",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 5,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_h2_rear_brg_inner",
+    "pumps_lox_mid_brg_inner",
+    "pumps_circ_rear_brg_inner"
+   ],
+   "bench": "rotors"
+  }
+ },
+ "brg_inner": {
+  "match": "^pumps_\\w+_brg_inner$",
+  "purpose": "Gives the balls a smooth track that turns with the shaft.",
+  "how_it_fits": "It is pressed on the shaft and the balls roll on it. Without it the balls would cut into the shaft.",
+  "why_this_design": "The track is a groove slightly wider than the ball, so the bearing can take side push as well as weight.",
+  "rejected": [
+   {
+    "option": "Balls running straight on the shaft",
+    "why_not": "The whole shaft would have to be hard and would be scrap when the track wears."
+   }
+  ],
+  "material_why": "Hard stainless bearing steel resists wear and rust.",
+  "dimensions": {
+   "count": 7,
+   "length_mm": 12.0,
+   "across_mm": 26.4
+  },
+  "conditions_wanted": [
+   "speed",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 6,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the shaft"
+   ],
+   "bench": "ball bearings"
+  }
+ },
+ "brg_outer": {
+  "match": "^pumps_\\w+_brg_outer$",
+  "purpose": "Gives the balls their outer track.",
+  "how_it_fits": "It sits in the housing and does not turn. Without it the balls would hammer the soft housing.",
+  "why_this_design": "A one-piece ring with a deep groove; the balls are put in before the cage closes them in.",
+  "rejected": [
+   {
+    "option": "A split ring",
+    "why_not": "Easier to fill with balls, but the seam lies in the track."
+   }
+  ],
+  "material_why": "Hard stainless bearing steel resists wear and rust.",
+  "dimensions": {
+   "count": 7,
+   "length_mm": 12.0,
+   "across_mm": 42.0
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 7,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the housing"
+   ],
+   "bench": "ball bearings"
+  }
+ },
+ "brg_ball": {
+  "match": "^pumps_\\w+_brg_ball_\\d+$",
+  "purpose": "Rolls between the two rings so the shaft turns freely.",
+  "how_it_fits": "Each ball touches the inner and the outer ring. Without them the shaft would rub on its housing.",
+  "why_this_design": "Eight balls per bearing leave room for a strong cage. They are cooled by the liquid or gas that passes through.",
+  "rejected": [
+   {
+    "option": "Steel balls",
+    "why_not": "They are more than twice as heavy, so at speed they press harder on the outer ring, and steel on steel can weld when there is no oil."
+   }
+  ],
+  "material_why": "Ceramic balls are light and hard, and they do not stick to steel when there is no oil.",
+  "dimensions": {
+   "count": 56,
+   "length_mm": 7.2,
+   "across_mm": 7.2
+  },
+  "conditions_wanted": [
+   "speed",
+   "load"
+  ],
+  "assembly": {
+   "order": 8,
+   "arrives_from": "bench",
+   "seats_on": [
+    "pumps_h2_rear_brg_inner"
+   ],
+   "bench": "ball bearings"
+  }
+ },
+ "brg_cage": {
+  "match": "^pumps_\\w+_brg_cage$",
+  "purpose": "Keeps the balls evenly apart.",
+  "how_it_fits": "It rides on the balls between the rings. Without it neighbouring balls would rub against each other and heat up.",
+  "why_this_design": "A thin ring with one pocket for each ball.",
+  "rejected": [
+   {
+    "option": "No cage and more balls",
+    "why_not": "Touching balls rub in opposite directions, which is worse without oil."
+   }
+  ],
+  "material_why": "Bronze slides well on hard balls even with no oil.",
+  "dimensions": {
+   "count": 7,
+   "length_mm": 9.8,
+   "across_mm": 33.0,
+   "pocket_clearance_mm": 0.05
+  },
+  "conditions_wanted": [
+   "speed"
+  ],
+  "assembly": {
+   "order": 9,
+   "arrives_from": "bench",
+   "seats_on": [
+    "pumps_h2_rear_brg_ball_01"
+   ],
+   "bench": "ball bearings"
+  }
+ },
+ "h2_bearing_housing": {
+  "match": "^pumps_h2_bearing_housing$",
+  "purpose": "Holds the rear bearing and the shaft seals.",
+  "how_it_fits": "It joins the cold pump to the warm turbine. Without it the two ends would have no common centre line.",
+  "why_this_design": "It is narrow in the middle, so little heat flows from the turbine to the pump, and ribs give back the stiffness.",
+  "rejected": [
+   {
+    "option": "A plain thick tube",
+    "why_not": "It would let more heat into the cold hydrogen."
+   }
+  ],
+  "material_why": "Titanium passes heat badly, which is exactly what is wanted here.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 124.0,
+   "across_mm": 163.4
+  },
+  "conditions_wanted": [
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 10,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_h2_volute"
+   ],
+   "bench": "hydrogen pump"
+  }
+ },
+ "h2_seals": {
+  "match": "^pumps_h2_(seal_\\d|labyrinth)$",
+  "purpose": "Stops hydrogen creeping along the shaft.",
+  "how_it_fits": "They stand in a row round the shaft in the bearing housing. Without them hydrogen would stream from one end to the other and waste pressure.",
+  "why_this_design": "Two loose carbon rings can follow a shaft that moves a little; behind them sharp rings make the gas squeeze through one gap after another.",
+  "rejected": [
+   {
+    "option": "A rubbing seal",
+    "why_not": "It would burn at this speed."
+   },
+   {
+    "option": "Only sharp rings",
+    "why_not": "They leak more than floating rings."
+   }
+  ],
+  "material_why": "Carbon can touch the shaft without harm, and bronze wears before the shaft does.",
+  "dimensions": {
+   "count": 3,
+   "length_mm": 7.0,
+   "across_mm": 43.2,
+   "clearance_mm": 0.3
+  },
+  "conditions_wanted": [
+   "speed",
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 11,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_h2_bearing_housing"
+   ],
+   "bench": "hydrogen pump"
+  }
+ },
+ "h2_seal_spacer": {
+  "match": "^pumps_h2_seal_spacer$",
+  "purpose": "Keeps the two carbon rings apart and lets leaked hydrogen out.",
+  "how_it_fits": "It stands between the rings and its holes line up with a drain. Without it pressure would build up between the seals.",
+  "why_this_design": "A plain ring with eight holes.",
+  "rejected": [
+   {
+    "option": "A groove in the housing",
+    "why_not": "It could not be reached to cut or to clean."
+   }
+  ],
+  "material_why": "Stainless steel does not rust and is easy to machine.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 6.0,
+   "across_mm": 44.0
+  },
+  "conditions_wanted": [
+   "pressure"
+  ],
+  "assembly": {
+   "order": 12,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_h2_seal_1"
+   ],
+   "bench": "hydrogen pump"
+  }
+ },
+ "h2_impeller": {
+  "match": "^pumps_h2_impeller_\\d$",
+  "purpose": "Flings hydrogen outward to raise its pressure.",
+  "how_it_fits": "Both wheels are locked to the shaft and run in close chambers. Without them there would be no pressure.",
+  "why_this_design": "Hydrogen is so light that one wheel would have to spin too fast, so two share the work. The blades lean backward to keep the flow calm, and a cover ring closes the passages. A wheel of 108 mm lets the shaft turn slower than our first one of 90 mm.",
+  "rejected": [
+   {
+    "option": "One wheel",
+    "why_not": "The edge would have to move about 1.4 times as fast."
+   },
+   {
+    "option": "Wheels of 90 mm",
+    "why_not": "First version: the shaft had to turn so fast that the turbine wheel was overstressed."
+   },
+   {
+    "option": "Three wheels",
+    "why_not": "There is no length left between the inlet and outlet pipes."
+   }
+  ],
+  "material_why": "Titanium is light, so it pulls less on itself when spinning, and it stays strong in the cold.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 28.5,
+   "across_mm": 108.0,
+   "diameter_mm": 108.0,
+   "blades": 12,
+   "exit_width_mm": 5.0
+  },
+  "conditions_wanted": [
+   "speed",
+   "load"
+  ],
+  "assembly": {
+   "order": 13,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_h2_shaft"
+   ],
+   "bench": "hydrogen pump"
+  }
+ },
+ "h2_return_wall": {
+  "match": "^pumps_h2_return_wall$",
+  "purpose": "Guides the hydrogen inward to the second wheel.",
+  "how_it_fits": "It sits deep in the snail casing and the crossover vanes press on it. Without it the flow would not find the eye of wheel 2.",
+  "why_this_design": "A separate ring, because this shape could not be cut from outside in one piece with the casing. It also carries the close gap round wheel 2.",
+  "rejected": [
+   {
+    "option": "Part of the casing",
+    "why_not": "Then wheel 2 could never be put in."
+   }
+  ],
+  "material_why": "Aluminium stays tough when very cold and is light, and this part never sees the hot gas.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 22.7,
+   "across_mm": 146.0
+  },
+  "conditions_wanted": [
+   "pressure"
+  ],
+  "assembly": {
+   "order": 14,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_h2_volute"
+   ],
+   "bench": "hydrogen pump"
+  }
+ },
+ "h2_spacer": {
+  "match": "^pumps_h2_spacer_1$",
+  "purpose": "Sets the distance between the two pump wheels.",
+  "how_it_fits": "It is squeezed between them on the shaft. Without it wheel 1 would slide back and rub.",
+  "why_this_design": "A plain ring is easy to grind to the exact length.",
+  "rejected": [
+   {
+    "option": "A step on the shaft",
+    "why_not": "Then the wheels could not both go on from the front."
+   }
+  ],
+  "material_why": "Same metal as the wheels, so they shrink together in the cold.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 19.0,
+   "across_mm": 36.0
+  },
+  "conditions_wanted": [
+   "speed"
+  ],
+  "assembly": {
+   "order": 15,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_h2_shaft"
+   ],
+   "bench": "hydrogen pump"
+  }
+ },
+ "h2_crossover": {
+  "match": "^pumps_h2_crossover$",
+  "purpose": "Slows the hydrogen after wheel 1 and turns it back inward.",
+  "how_it_fits": "It fills the gap between the two wheels and is clamped by the inlet housing. Without it wheel 2 would be fed with a swirling, uneven flow.",
+  "why_this_design": "Vanes on the front slow the flow, a round bend turns it, and vanes on the back take out the swirl.",
+  "rejected": [
+   {
+    "option": "Pipes outside the casing",
+    "why_not": "They would be heavy and need many joints."
+   }
+  ],
+  "material_why": "Printed in aluminium, because the vanes on both sides would be hard to cut.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 22.0,
+   "across_mm": 145.3,
+   "front_vanes": 11,
+   "back_vanes": 9
+  },
+  "conditions_wanted": [
+   "pressure"
+  ],
+  "assembly": {
+   "order": 16,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_h2_return_wall"
+   ],
+   "bench": "hydrogen pump"
+  }
+ },
+ "inducer": {
+  "match": "^pumps_(h2|lox)_inducer$",
+  "purpose": "Gives the liquid a first gentle push.",
+  "how_it_fits": "It sits on the shaft just in front of the first wheel. Without it the liquid could boil at the wheel's edge and the pump would lose its grip.",
+  "why_this_design": "Few, long blades like a screw can work even where some bubbles form. The oxygen screw is longer, because oxygen has only one main wheel behind it.",
+  "rejected": [
+   {
+    "option": "Higher pressure in the tanks",
+    "why_not": "The tanks would need thicker, heavier walls."
+   }
+  ],
+  "material_why": "Titanium for hydrogen; nickel alloy for oxygen, because titanium can catch fire in oxygen.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 26.0,
+   "across_mm": 60.0,
+   "blades": 3
+  },
+  "conditions_wanted": [
+   "speed"
+  ],
+  "assembly": {
+   "order": 17,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the shaft"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "wear_ring": {
+  "match": "^pumps_(h2_wear_1|lox_wear_ring)$",
+  "purpose": "Lets the wheel run very close without damage.",
+  "how_it_fits": "It is pressed into the inlet housing round the eye of the wheel. Without it high-pressure liquid would run back to the inlet.",
+  "why_this_design": "A soft, cheap ring that can be changed; if the wheel touches, the ring wears and not the wheel.",
+  "rejected": [
+   {
+    "option": "Running close to the casing itself",
+    "why_not": "One touch would ruin the casing."
+   }
+  ],
+  "material_why": "Bronze is soft and does not spark, which matters most in oxygen.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 8.0,
+   "across_mm": 74.0
+  },
+  "conditions_wanted": [
+   "speed",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 18,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the inlet housing"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "inlet": {
+  "match": "^pumps_(h2|lox)_inlet$",
+  "purpose": "Brings the liquid in from the side and spreads it round the shaft.",
+  "how_it_fits": "It carries the front bearing, the first joint and the two bosses of the front bracket. Without it the liquid would hit the screw from one side only and shake it.",
+  "why_this_design": "The side inlet splits into two horns that shrink as they give away liquid, then thin ribs take out the swirl. That leaves the end free for a bearing, so the shaft is held on both sides of the wheels.",
+  "rejected": [
+   {
+    "option": "A straight inlet at the end",
+    "why_not": "Smoother, but then there is no front bearing and the pipe would run into the bulkhead."
+   }
+  ],
+  "material_why": "Aluminium for hydrogen; nickel alloy for oxygen, because it resists burning.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 123.2,
+   "across_mm": 196.7,
+   "inlet_bore_mm": 76,
+   "ribs": 7
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 19,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the snail casing"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "front_nut": {
+  "match": "^pumps_(h2|lox|circ)_front_nut$",
+  "purpose": "Locks the front bearing onto the shaft.",
+  "how_it_fits": "It screws on the end of the shaft against the bearing's inner ring. Without it everything on the shaft could slide forward.",
+  "why_this_design": "Slots round the edge take a tool and a locking tab.",
+  "rejected": [
+   {
+    "option": "A single screw in the shaft end",
+    "why_not": "It could loosen as the shaft speeds up and slows down."
+   }
+  ],
+  "material_why": "Strong steel that keeps its grip when cold.",
+  "dimensions": {
+   "count": 3,
+   "length_mm": 9.0,
+   "across_mm": 28.0
+  },
+  "conditions_wanted": [
+   "speed"
+  ],
+  "assembly": {
+   "order": 20,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the front bearing"
+   ],
+   "bench": "rotors"
+  }
+ },
+ "front_cover": {
+  "match": "^pumps_(h2|lox)_cover$",
+  "purpose": "Closes the nose of the pump.",
+  "how_it_fits": "Eight small screws hold it on the inlet housing. Without it the liquid would escape past the bearing.",
+  "why_this_design": "A thin dome with ribs carries pressure with little metal, and it comes off to reach the bearing. Both pumps use the same shape.",
+  "rejected": [
+   {
+    "option": "A flat plate",
+    "why_not": "It would have to be much thicker."
+   }
+  ],
+  "material_why": "Titanium for hydrogen, nickel alloy for oxygen.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 16.6,
+   "across_mm": 76.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 21,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the inlet housing"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "turbine_casing": {
+  "match": "^pumps_(h2|lox)_turbine_casing$",
+  "purpose": "Wraps warm hydrogen round the turbine and feeds it evenly to the guide vanes.",
+  "how_it_fits": "It is bolted between the middle housing and the exhaust, and the rear band grips it. Without it the gas would push on one side only.",
+  "why_this_design": "The passage shrinks as gas leaves it. Both pumps use the same casing, so one set of parts fits both. Grooves in the band seat give the joint bolts a way in.",
+  "rejected": [
+   {
+    "option": "A different turbine casing for each pump",
+    "why_not": "Both are fed through the same size of pipe; two designs would double the parts for no gain."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength both very cold and hot, which few metals do.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 102.2,
+   "across_mm": 186.7,
+   "inlet_bore_mm": 34,
+   "wall_mm": 3.6
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 40,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the middle housing"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "nozzle": {
+  "match": "^pumps_(h2|lox)_nozzle$",
+  "purpose": "Aims the gas at the first turbine wheel.",
+  "how_it_fits": "It drops into the turbine casing in front of the wheel. Without it the gas would hit the blades flat and hardly turn them.",
+  "why_this_design": "Curved vanes narrow the passages, which speeds the gas up and turns it sideways.",
+  "rejected": [
+   {
+    "option": "Drilled holes",
+    "why_not": "Simple, but much of the push is lost."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength both very cold and hot, which few metals do.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 11.0,
+   "across_mm": 126.0,
+   "vanes": 23
+  },
+  "conditions_wanted": [
+   "temperature",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 41,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the turbine casing"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "tip_ring": {
+  "match": "^pumps_(h2|lox)_tip_ring_\\d$",
+  "purpose": "Keeps gas from slipping past the blade tips.",
+  "how_it_fits": "It lines the casing round each wheel and also holds the guide vanes in place. Without it part of the gas would do no work.",
+  "why_this_design": "Grooves make the small leak swirl, so less gets through. The ring can be changed when it is worn.",
+  "rejected": [
+   {
+    "option": "Blades that run close to the casing itself",
+    "why_not": "A rub would damage the most expensive part."
+   }
+  ],
+  "material_why": "Stainless steel is softer than the blades, so the ring wears first.",
+  "dimensions": {
+   "count": 3,
+   "length_mm": 16.0,
+   "across_mm": 126.0,
+   "clearance_mm": 0.5
+  },
+  "conditions_wanted": [
+   "temperature",
+   "speed"
+  ],
+  "assembly": {
+   "order": 42,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the turbine casing"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "turbine_wheel": {
+  "match": "^pumps_(h2|lox)_wheel_\\d$",
+  "purpose": "Is spun by the warm gas and drives the pump.",
+  "how_it_fits": "It is locked to the shaft and runs between guide vanes. Without it nothing would turn the pump.",
+  "why_this_design": "Wheel and blades are one piece, so no blade can come loose. The hub is thick and the hole small, because the pull is largest at the hole.",
+  "rejected": [
+   {
+    "option": "Blades fixed one by one",
+    "why_not": "At this small size the roots would weigh more than the blades."
+   },
+   {
+    "option": "A wide hole and a thin hub",
+    "why_not": "Our first version; the calculated pull at the hole was too high."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength both very cold and hot, which few metals do.",
+  "dimensions": {
+   "count": 3,
+   "length_mm": 26.0,
+   "across_mm": 114.0
+  },
+  "conditions_wanted": [
+   "speed",
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 43,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the shaft"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "stator": {
+  "match": "^pumps_(h2|lox)_stator$",
+  "purpose": "Turns the gas between or after the wheels.",
+  "how_it_fits": "It is held between two rings in the casing. Without it the gas would meet the next passage at the wrong angle.",
+  "why_this_design": "In the hydrogen pump it feeds the second wheel; in the oxygen pump it only straightens the exhaust.",
+  "rejected": [
+   {
+    "option": "No vanes",
+    "why_not": "The swirl left in the gas would be lost as heat and noise."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength both very cold and hot, which few metals do.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 11.0,
+   "across_mm": 126.0
+  },
+  "conditions_wanted": [
+   "temperature",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 44,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the first tip ring"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "wheel_spacer": {
+  "match": "^pumps_h2_wheel_spacer$",
+  "purpose": "Keeps the two turbine wheels apart.",
+  "how_it_fits": "It is squeezed between the wheels, and its sharp rings seal against the guide vanes. Without it gas would leak past the vanes near the shaft.",
+  "why_this_design": "Spacer and seal are one part, which keeps the shaft short.",
+  "rejected": [
+   {
+    "option": "One wheel with a wide rim",
+    "why_not": "Two rows of blades take more work from the gas."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength both very cold and hot, which few metals do.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 13.0,
+   "across_mm": 45.2
+  },
+  "conditions_wanted": [
+   "speed",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 45,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_h2_wheel_1"
+   ],
+   "bench": "hydrogen pump"
+  }
+ },
+ "turbine_nut": {
+  "match": "^pumps_(h2|lox)_shaft_nut_rear$",
+  "purpose": "Clamps the turbine onto the shaft.",
+  "how_it_fits": "It is the last part on the shaft and is reached through the rear cover. Without it the wheels would slip.",
+  "why_this_design": "Slots take a tool and a locking tab.",
+  "rejected": [
+   {
+    "option": "Welding the wheels to the shaft",
+    "why_not": "Then the seals and bearing could never be changed."
+   }
+  ],
+  "material_why": "Strong steel for bolts and nuts.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 9.0,
+   "across_mm": 34.0
+  },
+  "conditions_wanted": [
+   "speed",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 46,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the last turbine wheel"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "exhaust": {
+  "match": "^pumps_(h2|lox)_exhaust$",
+  "purpose": "Gathers the gas leaving the turbine and leads it to one pipe.",
+  "how_it_fits": "It bolts to the back of the turbine casing. Without it the gas could not be used again in the heater.",
+  "why_this_design": "The passage grows as more gas joins it. The middle is open, so the shaft nut can be reached.",
+  "rejected": [
+   {
+    "option": "A plain box with a pipe",
+    "why_not": "The gas would swirl and hold back the turbine."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength both very cold and hot, which few metals do.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 86.4,
+   "across_mm": 186.7,
+   "outlet_bore_mm": 48,
+   "wall_mm": 3.4
+  },
+  "conditions_wanted": [
+   "temperature",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 47,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the turbine casing"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "rear_cover": {
+  "match": "^pumps_(h2|lox|circ)_rear_cover$",
+  "purpose": "Closes the back of the machine.",
+  "how_it_fits": "Small screws hold it on the last casing. Without it gas would escape, and with it the shaft end can still be reached.",
+  "why_this_design": "A shallow dome is stiff and light.",
+  "rejected": [
+   {
+    "option": "A flat plate",
+    "why_not": "It would have to be thicker."
+   }
+  ],
+  "material_why": "The same metal family as the casing it closes, so both grow alike.",
+  "dimensions": {
+   "count": 3,
+   "length_mm": 18.0,
+   "across_mm": 86.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 48,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the rear casing"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "lox_volute": {
+  "match": "^pumps_lox_volute$",
+  "purpose": "Collects the oxygen from the big wheel and leads it to the outlet.",
+  "how_it_fits": "The inlet housing bolts to its front and the seal housing to its back. Without it the oxygen would leave the wheel in every direction.",
+  "why_this_design": "Its spiral lies outside a ring of fixed vanes and grows round the wheel. A pocket behind the wheel saves weight.",
+  "rejected": [
+   {
+    "option": "Two stages as in the hydrogen pump",
+    "why_not": "Oxygen is about sixteen times as heavy as hydrogen, so one wheel is enough."
+   }
+  ],
+  "material_why": "Nickel alloy resists burning in oxygen at high pressure.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 76.4,
+   "across_mm": 196.7,
+   "outlet_bore_mm": 38,
+   "wall_mm": 4.2
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 1,
+   "arrives_from": "bench",
+   "seats_on": [],
+   "bench": "oxygen pump"
+  }
+ },
+ "lox_shaft": {
+  "match": "^pumps_lox_shaft$",
+  "purpose": "Carries the turning force from the turbine wheel to the oxygen wheel.",
+  "how_it_fits": "It runs in three ball bearings. Without it the turbine could not drive the pump.",
+  "why_this_design": "The long middle part passes through the row of seals, so a bearing stands on each side of them to keep the gaps even.",
+  "rejected": [
+   {
+    "option": "Two bearings only",
+    "why_not": "The shaft would bend more, and the seal gaps would have to be wider."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength both very cold and hot, which few metals do.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 400.0,
+   "across_mm": 42.0
+  },
+  "conditions_wanted": [
+   "speed",
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 2,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [],
+   "bench": "oxygen pump"
+  }
+ },
+ "lox_impeller": {
+  "match": "^pumps_lox_impeller$",
+  "purpose": "Raises the oxygen's pressure in a single step.",
+  "how_it_fits": "It is locked to the shaft behind the screw. Without it there would be no pressure to feed the chambers.",
+  "why_this_design": "One large wheel with wide passages: oxygen is heavy, so a modest speed is enough.",
+  "rejected": [
+   {
+    "option": "Titanium",
+    "why_not": "It is lighter, but it can catch fire in oxygen."
+   }
+  ],
+  "material_why": "Nickel alloy is strong and hard to set alight in oxygen.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 46.5,
+   "across_mm": 112.0,
+   "diameter_mm": 112.0,
+   "exit_width_mm": 8.0,
+   "blades": 10
+  },
+  "conditions_wanted": [
+   "speed",
+   "load"
+  ],
+  "assembly": {
+   "order": 3,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_lox_shaft"
+   ],
+   "bench": "oxygen pump"
+  }
+ },
+ "lox_diffuser": {
+  "match": "^pumps_lox_diffuser$",
+  "purpose": "Slows the oxygen down so that its speed becomes pressure.",
+  "how_it_fits": "It surrounds the wheel and is clamped by the inlet housing. Without it more pressure would be lost in the spiral.",
+  "why_this_design": "Thirteen curved vanes share the job evenly round the wheel, which also balances the side force on it.",
+  "rejected": [
+   {
+    "option": "No vanes",
+    "why_not": "Works over a wider range, but pushes the wheel to one side."
+   }
+  ],
+  "material_why": "Bronze does not burn in oxygen and is kind to a wheel that touches it.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 34.0,
+   "across_mm": 144.0,
+   "vanes": 13
+  },
+  "conditions_wanted": [
+   "pressure"
+  ],
+  "assembly": {
+   "order": 4,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_lox_volute"
+   ],
+   "bench": "oxygen pump"
+  }
+ },
+ "seal_housing": {
+  "match": "^pumps_lox_seal_housing$",
+  "purpose": "Holds the seals that keep oxygen and hydrogen apart.",
+  "how_it_fits": "It stands between the oxygen wheel and the hydrogen-driven turbine. Without it the two could meet and burn inside the pump.",
+  "why_this_design": "It has separate openings for the oxygen drain, the helium supply and the hydrogen drain, so each leak has its own way out. The rings outside stiffen it.",
+  "rejected": [
+   {
+    "option": "Drive the oxygen pump from the hydrogen pump by gears",
+    "why_not": "It avoids this seal but adds gears and oil."
+   },
+   {
+    "option": "One drain for both leaks",
+    "why_not": "Then oxygen and hydrogen would meet in the drain pipe."
+   }
+  ],
+  "material_why": "Nickel alloy, safe next to oxygen and strong enough next to the warm turbine.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 114.0,
+   "across_mm": 163.4,
+   "openings": 4
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 5,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_lox_volute"
+   ],
+   "bench": "oxygen pump"
+  }
+ },
+ "lox_edge_seals": {
+  "match": "^pumps_lox_seal_(ox|h2)$",
+  "purpose": "Slows the leak along the shaft from each side.",
+  "how_it_fits": "One faces the oxygen, the other the hydrogen. Without them the drains and the helium would be swamped.",
+  "why_this_design": "Sharp rings close to the shaft do not touch it, so they do not wear or warm up.",
+  "rejected": [
+   {
+    "option": "Rubbing seals",
+    "why_not": "Rubbing makes heat, which is dangerous beside oxygen."
+   }
+  ],
+  "material_why": "Bronze: soft and hard to set alight.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 20.0,
+   "across_mm": 80.0,
+   "clearance_mm": 0.4
+  },
+  "conditions_wanted": [
+   "speed",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 6,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_lox_seal_housing"
+   ],
+   "bench": "oxygen pump"
+  }
+ },
+ "lox_drains": {
+  "match": "^pumps_lox_(drain_(ox|h2)|feed_he)$",
+  "purpose": "Catches a leak or brings in helium between two seals.",
+  "how_it_fits": "Three equal rings: oxygen out, helium in, hydrogen out. Without them the leaks would push past the next seal.",
+  "why_this_design": "One shape does all three jobs; a groove round the outside links its ten holes to the opening in the housing.",
+  "rejected": [
+   {
+    "option": "Drilling straight through the housing",
+    "why_not": "One hole would feed or drain only one side of the shaft."
+   }
+  ],
+  "material_why": "Stainless steel, clean and rust-free.",
+  "dimensions": {
+   "count": 3,
+   "length_mm": 8.0,
+   "across_mm": 68.0,
+   "holes": 10
+  },
+  "conditions_wanted": [
+   "pressure"
+  ],
+  "assembly": {
+   "order": 7,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_lox_seal_housing"
+   ],
+   "bench": "oxygen pump"
+  }
+ },
+ "lox_helium_rings": {
+  "match": "^pumps_lox_seal_he_\\d$",
+  "purpose": "Holds a cushion of helium between oxygen and hydrogen.",
+  "how_it_fits": "One ring stands on each side of the helium feed. Without them the helium would escape and the barrier would fail.",
+  "why_this_design": "The rings float and follow the shaft. Helium is let in at a higher pressure than both leaks, so it always flows outward.",
+  "rejected": [
+   {
+    "option": "A single long seal",
+    "why_not": "Any wear would let the two sides meet."
+   }
+  ],
+  "material_why": "Carbon runs against metal without oil.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 7.0,
+   "across_mm": 67.4,
+   "clearance_mm": 0.3
+  },
+  "conditions_wanted": [
+   "speed",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 8,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_lox_feed_he"
+   ],
+   "bench": "oxygen pump"
+  }
+ },
+ "lox_bearing_rings": {
+  "match": "^pumps_lox_(brg_shim|brg_retainer)$",
+  "purpose": "Holds the rear bearing in exactly the right place.",
+  "how_it_fits": "One ring stands in front of the bearing and one behind it. Without them the seal gaps would change.",
+  "why_this_design": "The front ring is ground to the thickness that is needed when the pump is put together.",
+  "rejected": [
+   {
+    "option": "Making the seat exact in the housing",
+    "why_not": "A mistake would scrap the housing instead of a ring."
+   }
+  ],
+  "material_why": "Stainless steel, easy to grind.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 2.0,
+   "across_mm": 62.0
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 9,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_lox_seal_housing"
+   ],
+   "bench": "oxygen pump"
+  }
+ },
+ "lox_rear_nut": {
+  "match": "^pumps_lox_rear_nut$",
+  "purpose": "Locks the rear bearing on the shaft.",
+  "how_it_fits": "It presses on the inner ring of the bearing. Without it the bearing could creep towards the turbine.",
+  "why_this_design": "The same slotted form as the other nuts, so one kind of tool fits all.",
+  "rejected": [
+   {
+    "option": "A spring clip",
+    "why_not": "It can jump out at high speed."
+   }
+  ],
+  "material_why": "Strong steel for bolts and nuts.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 9.5,
+   "across_mm": 45.0
+  },
+  "conditions_wanted": [
+   "speed"
+  ],
+  "assembly": {
+   "order": 10,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_lox_rear_brg_inner"
+   ],
+   "bench": "oxygen pump"
+  }
+ },
+ "lox_fittings": {
+  "match": "^pumps_lox_fitting_",
+  "purpose": "Connects a small pipe to the seal housing.",
+  "how_it_fits": "Two bring helium, one takes leaked oxygen away and one takes leaked hydrogen away. Without them the seals would have no supply and no drain.",
+  "why_this_design": "They point in different directions, so that the oxygen and hydrogen pipes start far apart.",
+  "rejected": [
+   {
+    "option": "Drilled passages to one side",
+    "why_not": "Oxygen and hydrogen openings would sit close together."
+   }
+  ],
+  "material_why": "Stainless steel, as is usual for small pipes.",
+  "dimensions": {
+   "count": 4,
+   "length_mm": 32.6,
+   "across_mm": 34.4,
+   "bore_mm": 5.2
+  },
+  "conditions_wanted": [
+   "pressure"
+  ],
+  "assembly": {
+   "order": 60,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "pumps_lox_seal_housing"
+   ],
+   "bench": ""
+  }
+ },
+ "motor_housing": {
+  "match": "^pumps_circ_motor_housing$",
+  "purpose": "Holds the motor in the middle of the helium stream.",
+  "how_it_fits": "Its fins touch the can all round and centre it. Without it the motor would have no support and would overheat.",
+  "why_this_design": "The fins do two jobs: they hold the motor and hand its heat to the cold helium.",
+  "rejected": [
+   {
+    "option": "Motor outside, shaft through the wall",
+    "why_not": "The shaft seal would leak helium for ever."
+   }
+  ],
+  "material_why": "Aluminium carries heat well and is light.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 164.0,
+   "across_mm": 154.6,
+   "fins": 24
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 2,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_circ_motor_can"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "motor_can": {
+  "match": "^pumps_circ_motor_can$",
+  "purpose": "Forms the outer wall of the helium passage round the motor.",
+  "how_it_fits": "It is bolted between the outlet collector and the stage casing. Without it the helium would not be led past the motor.",
+  "why_this_design": "A tube with milled pockets between ribs, and a pad for the three power terminals. Its big joints use M8 bolts; with M6 the calculated pull was above the limit.",
+  "rejected": [
+   {
+    "option": "A plain thick tube",
+    "why_not": "Heavier for the same stiffness."
+   },
+   {
+    "option": "Twelve M6 bolts per joint",
+    "why_not": "First version; calculated at 1.3 times what they should carry."
+   }
+  ],
+  "material_why": "Aluminium stays tough when very cold and is light, and this part never sees the hot gas.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 148.0,
+   "across_mm": 195.3,
+   "bore_mm": 156.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 1,
+   "arrives_from": "bench",
+   "seats_on": [],
+   "bench": "helium circulator"
+  }
+ },
+ "motor_stator": {
+  "match": "^pumps_circ_stator$",
+  "purpose": "Guides the magnetic field round the coils.",
+  "how_it_fits": "It is pushed into the motor housing and the coils lie in its slots. Without it the motor would have almost no force.",
+  "why_this_design": "Thin sheets instead of a solid block, so that the changing field does not heat it.",
+  "rejected": [
+   {
+    "option": "A small helium turbine as the drive",
+    "why_not": "It would need its own hot supply and valves; a motor can be controlled at any speed."
+   }
+  ],
+  "material_why": "A magnetic steel; the material list has no special motor steel.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 79.0,
+   "across_mm": 124.0,
+   "slots": 24
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 3,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_circ_motor_housing"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "windings": {
+  "match": "^pumps_circ_windings$",
+  "purpose": "Turns electric current into a moving magnetic field.",
+  "how_it_fits": "The coils fill the slots of the stator core. Without them the motor would not turn.",
+  "why_this_design": "Bars as wide as the slot leave little empty space, so more current fits.",
+  "rejected": [
+   {
+    "option": "Round wire",
+    "why_not": "Leaves gaps between the wires."
+   }
+  ],
+  "material_why": "Copper conducts very well.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 115.0,
+   "across_mm": 115.2
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 4,
+   "arrives_from": "bench",
+   "seats_on": [
+    "pumps_circ_stator"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "circ_shaft": {
+  "match": "^pumps_circ_shaft$",
+  "purpose": "Joins the motor to the three helium wheels.",
+  "how_it_fits": "It runs in a bearing at each end. Without it the motor could not drive the wheels.",
+  "why_this_design": "Motor and wheels share one hollow shaft, so there is no coupling and no seal to the outside.",
+  "rejected": [
+   {
+    "option": "Two shafts and a coupling",
+    "why_not": "More parts, longer, and harder to balance."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength both very cold and hot, which few metals do.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 385.0,
+   "across_mm": 40.0,
+   "bearing_bore_mm": 34.0
+  },
+  "conditions_wanted": [
+   "speed",
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 6,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_circ_motor_housing"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "magnets": {
+  "match": "^pumps_circ_(magnet_\\d|end_ring_\\d)$",
+  "purpose": "Is dragged round by the field and turns the shaft.",
+  "how_it_fits": "Six magnets sit round the shaft between two end rings, inside a sleeve. Without them the field would have nothing to pull.",
+  "why_this_design": "Permanent magnets need no current in the rotor, so it stays cool and needs no brushes.",
+  "rejected": [
+   {
+    "option": "A rotor with copper bars",
+    "why_not": "It heats up inside, where cooling is hardest."
+   }
+  ],
+  "material_why": "Shown in magnetic steel; the material list has no magnet alloy.",
+  "dimensions": {
+   "count": 8,
+   "length_mm": 78.0,
+   "across_mm": 25.6
+  },
+  "conditions_wanted": [
+   "speed",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 5,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "pumps_circ_shaft"
+   ],
+   "bench": "motor rotor"
+  }
+ },
+ "magnet_sleeve": {
+  "match": "^pumps_circ_magnet_sleeve$",
+  "purpose": "Stops the magnets flying outward.",
+  "how_it_fits": "It is a tight tube round the magnets. Without it they would come off at speed.",
+  "why_this_design": "The wall is thin, because a thick one would weaken the magnetic pull.",
+  "rejected": [
+   {
+    "option": "A steel tube",
+    "why_not": "The field would heat it."
+   }
+  ],
+  "material_why": "Carbon fibre is very strong for its weight and does not disturb the field.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 86.0,
+   "across_mm": 63.2,
+   "wall_mm": 2.6,
+   "gap_to_stator_mm": 1.4
+  },
+  "conditions_wanted": [
+   "speed",
+   "load"
+  ],
+  "assembly": {
+   "order": 5.5,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_circ_magnet_1"
+   ],
+   "bench": "motor rotor"
+  }
+ },
+ "motor_cap": {
+  "match": "^pumps_circ_(motor_cap|nose)$",
+  "purpose": "Closes the motor and guides the helium off its end.",
+  "how_it_fits": "The cap carries the front bearing, and the nose covers the shaft end. Without them the shaft would have no front support.",
+  "why_this_design": "Ribs keep it stiff; the rounded nose lets the stream close behind the motor without swirling.",
+  "rejected": [
+   {
+    "option": "A flat end",
+    "why_not": "The stream would break up into swirls and lose pressure."
+   }
+  ],
+  "material_why": "Aluminium stays tough when very cold and is light, and this part never sees the hot gas.",
+  "dimensions": {
+   "count": 2,
+   "length_mm": 30.0,
+   "across_mm": 130.0
+  },
+  "conditions_wanted": [
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 7,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_circ_motor_housing"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "circ_front_casing": {
+  "match": "^pumps_circ_front_casing$",
+  "purpose": "Gathers the helium after the motor and sends it to the air cooler.",
+  "how_it_fits": "It is bolted to the front of the can and carries the bracket bosses. Without it the helium would leave as a ring and not through a pipe.",
+  "why_this_design": "The ring passage is widest at the outlet, because all the helium meets there.",
+  "rejected": [
+   {
+    "option": "An outlet in the middle",
+    "why_not": "The pipe to the cooler lies nearer the engine centre, so it would need a sharp double bend."
+   }
+  ],
+  "material_why": "Aluminium stays tough when very cold and is light, and this part never sees the hot gas.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 104.0,
+   "across_mm": 226.8,
+   "outlet_bore_mm": 64,
+   "wall_mm": 4.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 8,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_circ_motor_can"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "stage_casing": {
+  "match": "^pumps_circ_stage_casing$",
+  "purpose": "Holds the vane rings and takes the pressure round the wheels.",
+  "how_it_fits": "It is bolted to the can, and the rear band grips it. Without it the wheels would have nothing to work against.",
+  "why_this_design": "A smooth bore lets the wheels and vane rings go in one after the other from the back.",
+  "rejected": [
+   {
+    "option": "A casing in two halves",
+    "why_not": "Easier to load, but the long joint could leak helium, which slips through the smallest gap."
+   }
+  ],
+  "material_why": "Titanium is strong and light for this pressure.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 140.0,
+   "across_mm": 195.3,
+   "bore_mm": 132.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 9,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_circ_motor_can"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "circ_small_rings": {
+  "match": "^pumps_circ_(shaft_seal|wheel_seat|rear_spacer|rear_sleeve|rear_retainer|stack_ring)$",
+  "purpose": "Sets a distance, holds a part in place or seals the shaft.",
+  "how_it_fits": "They fill the steps between wheels, bearing and casing. Without them parts could move along the shaft.",
+  "why_this_design": "Plain rings can be ground to length when the machine is put together.",
+  "rejected": [
+   {
+    "option": "Making every part exact",
+    "why_not": "Small errors add up over a long shaft."
+   }
+  ],
+  "material_why": "Steel, bronze or titanium, chosen to match the neighbour.",
+  "dimensions": {
+   "count": 6,
+   "length_mm": 12.0,
+   "across_mm": 132.0
+  },
+  "conditions_wanted": [
+   "speed",
+   "load"
+  ],
+  "assembly": {
+   "order": 10,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_circ_shaft"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "vanes": {
+  "match": "^pumps_circ_vanes_\\d$",
+  "purpose": "Straightens the helium after each wheel.",
+  "how_it_fits": "Three equal rings are stacked in the casing, one behind each wheel. Without them the next wheel would only stir gas that already spins.",
+  "why_this_design": "Vanes, outer ring and inner seal are one part. Its outer ring also surrounds the next wheel.",
+  "rejected": [
+   {
+    "option": "Vanes fixed one by one",
+    "why_not": "Many small parts that could come loose."
+   }
+  ],
+  "material_why": "Aluminium stays tough when very cold and is light, and this part never sees the hot gas.",
+  "dimensions": {
+   "count": 3,
+   "length_mm": 36.0,
+   "across_mm": 132.0,
+   "vanes": 17
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 11,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_circ_stage_casing"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "wheels": {
+  "match": "^pumps_circ_wheel_\\d$",
+  "purpose": "Pushes the helium round its closed loop.",
+  "how_it_fits": "Three equal wheels sit on the shaft between the vane rings. Without them the helium would stand still and the air would not be cooled.",
+  "why_this_design": "The hub widens towards the back of each wheel, so the wheel both pushes and flings the gas. Helium is light, so three gentle steps are better than one hard one.",
+  "rejected": [
+   {
+    "option": "One large wheel that flings outward",
+    "why_not": "It would not fit inside the can."
+   }
+  ],
+  "material_why": "Titanium is light, so it pulls less on itself when spinning.",
+  "dimensions": {
+   "count": 3,
+   "length_mm": 36.0,
+   "across_mm": 122.8,
+   "blades": 13,
+   "clearance_mm": 0.6
+  },
+  "conditions_wanted": [
+   "speed",
+   "load"
+  ],
+  "assembly": {
+   "order": 12,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_circ_shaft"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "circ_inlet_casing": {
+  "match": "^pumps_circ_inlet_casing$",
+  "purpose": "Brings the returning helium in and turns it towards the wheels.",
+  "how_it_fits": "It bolts to the back of the stage casing and carries the rear bearing. Without it helium would reach only one side of the wheels.",
+  "why_this_design": "Two shrinking horns wrap round the shaft, and thin ribs calm the flow.",
+  "rejected": [
+   {
+    "option": "An inlet at the end",
+    "why_not": "There is no room behind the pod for a pipe bend."
+   }
+  ],
+  "material_why": "Aluminium stays tough when very cold and is light, and this part never sees the hot gas.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 103.7,
+   "across_mm": 187.7,
+   "inlet_bore_mm": 56,
+   "ribs": 9
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 13,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "pumps_circ_stage_casing"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "terminal_insulator": {
+  "match": "^pumps_circ_terminal_\\d_insulator$",
+  "purpose": "Keeps the current away from the metal casing.",
+  "how_it_fits": "It passes through the can and the motor housing round each copper stud. Without it the motor would short-circuit.",
+  "why_this_design": "The rings outside make the path along the surface longer, so a spark cannot creep along it.",
+  "rejected": [
+   {
+    "option": "Plastic",
+    "why_not": "It would let helium seep through."
+   }
+  ],
+  "material_why": "Ceramic insulates well and is gas-tight.",
+  "dimensions": {
+   "count": 3,
+   "length_mm": 44.6,
+   "across_mm": 14.8
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 20,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "pumps_circ_motor_can"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "terminal_stud": {
+  "match": "^pumps_circ_terminal_\\d_stud$",
+  "purpose": "Brings electric current into the motor.",
+  "how_it_fits": "It touches the coils inside, and a cable is screwed on outside. Without it the motor has no power.",
+  "why_this_design": "Three studs, one for each phase of the current.",
+  "rejected": [
+   {
+    "option": "Cables through the wall",
+    "why_not": "They cannot be sealed against helium."
+   }
+  ],
+  "material_why": "Copper conducts very well.",
+  "dimensions": {
+   "count": 3,
+   "length_mm": 55.0,
+   "across_mm": 12.0
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 21,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "pumps_circ_terminal_1_insulator"
+   ],
+   "bench": "helium circulator"
+  }
+ },
+ "joint_bolts": {
+  "match": "^pumps_\\w+_joint_[abcd]_bolt_\\d+$",
+  "purpose": "Clamps two casings together.",
+  "how_it_fits": "Twelve bolts go round each joint. Without them the pressure would push the casings apart.",
+  "why_this_design": "Many small bolts press the joint evenly. The rim is cut back between them to save weight, and every bolt has a clear way in.",
+  "rejected": [
+   {
+    "option": "One clamp ring",
+    "why_not": "Quick to open, but it cannot squeeze as hard."
+   },
+   {
+    "option": "Fewer, larger bolts",
+    "why_not": "The joint would gape between them."
+   }
+  ],
+  "material_why": "A steel made for bolts: strong both cold and hot.",
+  "dimensions": {
+   "count": 132,
+   "length_mm": 22.3,
+   "across_mm": 12.6
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 50,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "the flange beside it"
+   ],
+   "bench": "pumps"
+  }
+ },
+ "speed_sensor": {
+  "match": "^pumps_h2_speed_sensor$",
+  "purpose": "Measures how fast the pump turns.",
+  "how_it_fits": "Its tip ends just outside the teeth of the bearing nut. Without it a pump that runs too fast would not be noticed.",
+  "why_this_design": "It counts passing teeth without touching them.",
+  "rejected": [
+   {
+    "option": "A sensor on the shaft end",
+    "why_not": "The gas and the nut are in the way there."
+   }
+  ],
+  "material_why": "Stainless steel round the sensing coil.",
+  "dimensions": {
+   "count": 1,
+   "length_mm": 62.9,
+   "across_mm": 16.2
+  },
+  "conditions_wanted": [
+   "speed",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 61,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "pumps_h2_bearing_housing"
+   ],
+   "bench": ""
+  }
+ },
+ "sensors": {
+  "match": "^pumps_\\w+_(sensor_\\d+|turb_sensor_\\d)$",
+  "purpose": "Measures pressure and temperature.",
+  "how_it_fits": "Each is screwed into a raised pad on a casing. Without them nobody could tell a healthy pump from a failing one.",
+  "why_this_design": "All share one shape, so one spare fits everywhere.",
+  "rejected": [
+   {
+    "option": "Sensors on pipes only",
+    "why_not": "They would react later."
+   }
+  ],
+  "material_why": "Stainless steel does not rust.",
+  "dimensions": {
+   "count": 26,
+   "length_mm": 30.0,
+   "across_mm": 16.2
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 62,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "the casing it is screwed into"
+   ],
+   "bench": ""
+  }
+ },
+ "plugs": {
+  "match": "^pumps_\\w+_(plug_\\d+|turb_plug_\\d)$",
+  "purpose": "Closes a small opening used for inspection.",
+  "how_it_fits": "Each is screwed into a raised pad. Take it out and a tiny camera can look inside.",
+  "why_this_design": "The ring on its head takes a safety wire.",
+  "rejected": [
+   {
+    "option": "No openings",
+    "why_not": "The pump would have to be taken apart for every look inside."
+   }
+  ],
+  "material_why": "Strong steel for bolts and nuts.",
+  "dimensions": {
+   "count": 14,
+   "length_mm": 17.8,
+   "across_mm": 14.4
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 63,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "the casing it is screwed into"
+   ],
+   "bench": ""
+  }
+ },
+ "bracket": {
+  "match": "^pumps_\\w+_bracket$",
+  "purpose": "Carries the front of the pod on the main bulkhead.",
+  "how_it_fits": "Four feet bolt to the bulkhead, and two arms hold the pod by its sides. Without it the pod would hang on its pipes.",
+  "why_this_design": "Two A-shaped sides joined by a beam put metal only where the load runs. The same bracket fits all three pods.",
+  "rejected": [
+   {
+    "option": "A flange all round the front of the pod",
+    "why_not": "It could not give way when the cold pump shrinks."
+   }
+  ],
+  "material_why": "Titanium is strong and light and passes little heat to the cold pump.",
+  "dimensions": {
+   "count": 3,
+   "length_mm": 104.5,
+   "across_mm": 228.0,
+   "feet": 4
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 70,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the main bulkhead"
+   ],
+   "bench": ""
+  }
+ },
+ "bracket_bolts": {
+  "match": "^pumps_\\w+_bracket_bolt_\\d$",
+  "purpose": "Clamps a foot of the bracket to the main bulkhead.",
+  "how_it_fits": "Four per pod, each through one foot. Without them the bracket would come off.",
+  "why_this_design": "M10, as laid down for all pods, so the bulkhead has one kind of hole.",
+  "rejected": [
+   {
+    "option": "Studs left in the bulkhead",
+    "why_not": "They would be in the way when a pod goes in."
+   }
+  ],
+  "material_why": "Strong steel for bolts and nuts.",
+  "dimensions": {
+   "count": 12,
+   "length_mm": 35.3,
+   "across_mm": 21.0,
+   "diameter_mm": 10.0
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 71,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "the bracket"
+   ],
+   "bench": ""
+  }
+ },
+ "trunnions": {
+  "match": "^pumps_\\w+_trunnion_\\d$",
+  "purpose": "Forms the hinge between pod and bracket.",
+  "how_it_fits": "One on each side goes through the bracket arm into the pod. Without it the front of the pod would be loose.",
+  "why_this_design": "A hinge lets the pod turn a little when it changes length, so nothing is bent by force.",
+  "rejected": [
+   {
+    "option": "Four bolts per side",
+    "why_not": "Stiffer, but it would fight the shrinking of the pump."
+   }
+  ],
+  "material_why": "Strong steel for bolts and nuts.",
+  "dimensions": {
+   "count": 6,
+   "length_mm": 37.0,
+   "across_mm": 28.0,
+   "diameter_mm": 14.0
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 72,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "the bracket"
+   ],
+   "bench": ""
+  }
+ },
+ "band": {
+  "match": "^pumps_\\w+_band_(top|bottom)$",
+  "purpose": "Holds the back of the pod.",
+  "how_it_fits": "Two halves close round a machined seat, and the lower one carries the two links. Without it the back of the pod would swing.",
+  "why_this_design": "In two halves, so that it goes on after the pipes and bolts. It is thin and flexible, so the casing can grow with heat.",
+  "rejected": [
+   {
+    "option": "Lugs cast on the casing",
+    "why_not": "Each casing would need its own bracketry; the band fits all three pods."
+   }
+  ],
+  "material_why": "Titanium is springy and passes little heat.",
+  "dimensions": {
+   "count": 6,
+   "length_mm": 18.0,
+   "across_mm": 202.0,
+   "seat_diameter_mm": 156.0
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 73,
+   "arrives_from": "local +y",
+   "seats_on": [
+    "the rear casing"
+   ],
+   "bench": ""
+  }
+ },
+ "small_clamp_bolts": {
+  "match": "^pumps_\\w+_(band_bolt_\\d|clamp_\\d_bolt_\\d)$",
+  "purpose": "Pulls two clamp halves together.",
+  "how_it_fits": "Two for every band and every strut clamp. Without them the halves would fall off.",
+  "why_this_design": "The nut is drawn on the bolt, so each is shown as one part.",
+  "rejected": [
+   {
+    "option": "Rivets",
+    "why_not": "They could not be opened again."
+   }
+  ],
+  "material_why": "Strong steel for bolts and nuts.",
+  "dimensions": {
+   "count": 18,
+   "length_mm": 28.5,
+   "across_mm": 12.8
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 76,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "the clamp or band"
+   ],
+   "bench": ""
+  }
+ },
+ "strut_clamps": {
+  "match": "^pumps_\\w+_clamp_\\d_(cap|body)$",
+  "purpose": "Grips one of the engine's struts.",
+  "how_it_fits": "Two halves close round the strut, and the lower one holds a link. Without it the link would have nothing to pull on.",
+  "why_this_design": "A clamp needs no hole or weld in the strut, which carries the push of the engine.",
+  "rejected": [
+   {
+    "option": "An ear welded to the strut",
+    "why_not": "The weld would weaken a part that must never fail."
+   }
+  ],
+  "material_why": "Aluminium is softer than the strut and cannot scratch it badly.",
+  "dimensions": {
+   "count": 12,
+   "length_mm": 20.2,
+   "across_mm": 68.3,
+   "strut_diameter_mm": 36.0
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 74,
+   "arrives_from": "local +y",
+   "seats_on": [
+    "the thrust strut"
+   ],
+   "bench": ""
+  }
+ },
+ "links": {
+  "match": "^pumps_\\w+_link_\\d$",
+  "purpose": "Ties the back of the pod to a strut.",
+  "how_it_fits": "It is pinned to the band below and to the strut clamp above. Without it the back of the pod could shake.",
+  "why_this_design": "Its length can be set, so the pod is held straight without being forced. The fork carries the load evenly on both sides of the ear.",
+  "rejected": [
+   {
+    "option": "A fixed bar",
+    "why_not": "Any small error in length would bend the pod."
+   }
+  ],
+  "material_why": "Strong steel for a slim part.",
+  "dimensions": {
+   "count": 6,
+   "length_mm": 94.3,
+   "across_mm": 15.0
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 77,
+   "arrives_from": "local +y",
+   "seats_on": [
+    "the band",
+    "the strut clamp"
+   ],
+   "bench": ""
+  }
+ },
+ "link_pins": {
+  "match": "^pumps_\\w+_link_\\d_pin_\\d$",
+  "purpose": "Joins the link to its ear.",
+  "how_it_fits": "One at each end of every link. Without it the link would drop out.",
+  "why_this_design": "A smooth pin lets the link swing, so it only pulls or pushes and never bends.",
+  "rejected": [
+   {
+    "option": "A tight bolt",
+    "why_not": "It would clamp the fork and bend the link."
+   }
+  ],
+  "material_why": "Hard steel does not wear at the hinge.",
+  "dimensions": {
+   "count": 12,
+   "length_mm": 20.4,
+   "across_mm": 12.4,
+   "diameter_mm": 8.0
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 78,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "the link"
+   ],
+   "bench": ""
+  }
+ }
+}

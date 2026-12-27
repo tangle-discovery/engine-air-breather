@@ -1,0 +1,272 @@
+{
+ "label": "heater in heat",
+ "step_mm": 0.5,
+ "lines": 263120,
+ "crossings": 3146578,
+ "stretches": 1172156,
+ "odd_lines": 0,
+ "chains": [
+  {
+   "fluid": "helium",
+   "segment": "heat: heater helium",
+   "probes": [
+    "HTR_HE_IN",
+    "HTR_HE_OUT"
+   ],
+   "ok": false,
+   "region": 0,
+   "volume_cm3": 31024.7
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "heat: heater hydrogen",
+   "probes": [
+    "HTR_H2_IN"
+   ],
+   "ok": true,
+   "region": 262360,
+   "volume_cm3": 313.7
+  },
+  {
+   "fluid": "oxygen",
+   "segment": "heat: heater oxygen",
+   "probes": [
+    "HTR_LOX_IN"
+   ],
+   "ok": true,
+   "region": 303470,
+   "volume_cm3": 79.1
+  },
+  {
+   "fluid": "gas",
+   "segment": "heat: heater hot gas",
+   "probes": [
+    "HTR_GAS_OUT"
+   ],
+   "ok": true,
+   "region": 174145,
+   "volume_cm3": 1092.0
+  }
+ ],
+ "problems": [
+  {
+   "kind": "leak to outside",
+   "fluid": "helium",
+   "segment": "heat: heater helium",
+   "probe": "HTR_HE_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2579.2,
+     15.7,
+     446.8
+    ],
+    "opening_mm": "about 8.0",
+    "where": "x=2579 r=447 t=88 deg",
+    "nearest_parts": [
+     "heat_htr_head (0.85 mm)",
+     "heat_htr_burner_dome (16.86 mm)"
+    ],
+    "route": [
+     [
+      2587.7,
+      0.2,
+      469.8
+     ],
+     [
+      2586.6,
+      0.2,
+      458.3
+     ],
+     [
+      2579.2,
+      0.2,
+      446.8
+     ],
+     [
+      2579.2,
+      11.7,
+      446.8
+     ],
+     [
+      2579.2,
+      23.2,
+      446.8
+     ],
+     [
+      2579.2,
+      34.7,
+      446.8
+     ],
+     [
+      2577.2,
+      37.7,
+      440.3
+     ],
+     [
+      2525.0,
+      37.7,
+      429.3
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "helium",
+   "segment": "heat: heater helium",
+   "probe": "HTR_HE_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2566.2,
+     15.7,
+     447.3
+    ],
+    "opening_mm": "about 8.0",
+    "where": "x=2566 r=448 t=88 deg",
+    "nearest_parts": [
+     "heat_htr_head (7.32 mm)"
+    ],
+    "route": [
+     [
+      2587.7,
+      0.2,
+      469.8
+     ],
+     [
+      2585.8,
+      0.2,
+      457.3
+     ],
+     [
+      2579.0,
+      2.2,
+      447.3
+     ],
+     [
+      2566.9,
+      11.2,
+      447.3
+     ],
+     [
+      2566.2,
+      23.7,
+      447.3
+     ],
+     [
+      2577.4,
+      32.7,
+      446.8
+     ],
+     [
+      2577.2,
+      37.7,
+      441.3
+     ],
+     [
+      2525.0,
+      37.7,
+      429.3
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "helium",
+   "segment": "heat: heater helium",
+   "probe": "HTR_HE_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2586.1,
+     24.7,
+     453.8
+    ],
+    "opening_mm": "about 8.0",
+    "where": "x=2586 r=454 t=87 deg",
+    "nearest_parts": [
+     "heat_htr_head (0.42 mm)",
+     "heat_htr_burner_dome (14.31 mm)",
+     "heat_htr_injector (24.9 mm)"
+    ],
+    "route": [
+     [
+      2587.7,
+      0.2,
+      469.8
+     ],
+     [
+      2586.2,
+      0.2,
+      457.8
+     ],
+     [
+      2586.2,
+      12.2,
+      457.8
+     ],
+     [
+      2587.1,
+      22.2,
+      455.8
+     ],
+     [
+      2583.9,
+      28.2,
+      449.8
+     ],
+     [
+      2578.0,
+      33.7,
+      446.8
+     ],
+     [
+      2577.2,
+      37.7,
+      440.8
+     ],
+     [
+      2525.0,
+      37.7,
+      429.3
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "more",
+   "fluid": "helium",
+   "segment": "heat: heater helium",
+   "probe": "HTR_HE_IN",
+   "joined_with": "outside",
+   "text": "still joined after 3 holes were closed"
+  }
+ ],
+ "passed": false,
+ "linked_by_hand": [],
+ "seconds": 47.9,
+ "peak_MB": 287,
+ "modules": [
+  "heat"
+ ],
+ "parts": 75,
+ "virtual_plugs": [
+  "_cap_HTR_GAS_OUT",
+  "_cap_HTR_H2_IN",
+  "_cap_HTR_HE_IN",
+  "_cap_HTR_HE_OUT",
+  "_cap_HTR_LOX_IN",
+  "_cap_HXA_H2_IN",
+  "_cap_HXA_H2_OUT",
+  "_cap_HXA_HE_IN",
+  "_cap_HXA_HE_OUT",
+  "_cap_HXB_H2_IN",
+  "_cap_HXB_H2_OUT",
+  "_cap_HXB_HE_IN",
+  "_cap_HXB_HE_OUT",
+  "_plug_heater_burner"
+ ],
+ "left_out": []
+}

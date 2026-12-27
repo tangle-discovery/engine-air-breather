@@ -1,0 +1,1247 @@
+{
+ "tube coils": {
+  "match": "^heat_hx[ab]_coil_\\d+_\\d+$",
+  "purpose": "Fine wound tubes carry cold hydrogen while warm helium flows around them, so heat crosses from one gas to the other.",
+  "how_it_fits": "Both ends sit in the holes of the two tube plates. Without these tubes the hydrogen would stay too cold to drive the pump turbines.",
+  "why_this_design": "481 thin tubes lie in 11 layers that are wound in turn to the left and to the right. That gives much more surface in the same can than straight tubes, and a coil gives like a spring when it cools. Each group carries its own piece of the thin walls that make the helium weave in and out.",
+  "rejected": [
+   {
+    "option": "93 tubes of 7 mm, our first version",
+    "why_not": "a heat calculation showed several times too little surface"
+   },
+   {
+    "option": "one-piece drilled guide plates",
+    "why_not": "they cannot be slid over layers that are wound in opposite directions"
+   },
+   {
+    "option": "straight tubes",
+    "why_not": "shorter, so less surface, and they pull on the plates when they shrink"
+   }
+  ],
+  "material_why": "A copper alloy spreads heat easily through the thin tube wall and stays tough when very cold.",
+  "dimensions": {
+   "wall_mm": 0.4,
+   "bore_mm": 2.0,
+   "count": 481,
+   "layers": 11
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "speed"
+  ],
+  "assembly": {
+   "order": 1,
+   "arrives_from": "wound in place on the centre tube, inner layer first",
+   "seats_on": [
+    "heat_hxa_core"
+   ],
+   "bench": "exchanger tube bundle"
+  }
+ },
+ "exchanger centre tube": {
+  "match": "^heat_hx[ab]_core$",
+  "purpose": "A closed tube fills the middle of the coil so that no helium takes the easy way through the centre.",
+  "how_it_fits": "It stands between the two tube plates and carries the innermost layer while the coil is wound. Without it helium would run down the middle and miss the tubes.",
+  "why_this_design": "It is hollow to save weight, with one small hole so that the pressure inside and outside stays equal.",
+  "rejected": [
+   {
+    "option": "a solid bar",
+    "why_not": "heavier and slower to cool"
+   },
+   {
+    "option": "more tubes in the middle",
+    "why_not": "the bends would be too tight"
+   }
+  ],
+  "material_why": "Stainless steel stays tough when cold and welds easily.",
+  "dimensions": {
+   "wall_mm": 2.0,
+   "outside_mm": 38.8
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 2,
+   "arrives_from": "local -x",
+   "seats_on": [],
+   "bench": "exchanger tube bundle"
+  }
+ },
+ "flow sleeve": {
+  "match": "^heat_hx[ab]_sleeve$",
+  "purpose": "A thin sleeve makes helium enter the coil at one end and leave at the other.",
+  "how_it_fits": "It slides over the finished coil and stands between the tube plates. Without it most helium would pass outside the coil and lose little heat.",
+  "why_this_design": "Windows all the way round let helium in from every side, so all tubes share the work.",
+  "rejected": [
+   {
+    "option": "a single opening under the pipe",
+    "why_not": "the tubes there would get all the flow and could rattle"
+   }
+  ],
+  "material_why": "Stainless steel sheet is easy to form and to cut windows in.",
+  "dimensions": {
+   "wall_mm": 1.8,
+   "bore_mm": 138.4
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 3,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "heat_hxa_coil_11_1"
+   ],
+   "bench": "exchanger tube bundle"
+  }
+ },
+ "tube plates": {
+  "match": "^heat_hx[ab]_sheet_(front|rear)$",
+  "purpose": "Each plate holds the ends of all 481 tubes and separates hydrogen from helium.",
+  "how_it_fits": "The tube ends sit in its holes and the head presses on its rim. If a joint in the plate leaked, hydrogen would get into the helium loop.",
+  "why_this_design": "One flat plate with one hole for every tube. Both ends use the same plate, because every layer turns by a whole number of tube spacings from end to end.",
+  "rejected": [
+   {
+    "option": "a separate plate for each end",
+    "why_not": "we first had one with a bolted rim; the same disc at both ends is simpler and keeps the bundle slim enough to slide in"
+   }
+  ],
+  "material_why": "Stainless steel is tough when cold and joins well to the copper tubes by brazing.",
+  "dimensions": {
+   "thickness_mm": 12.0,
+   "count_holes": 481,
+   "hole_mm": 2.8
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 4,
+   "arrives_from": "axial, over the tube ends",
+   "seats_on": [
+    "heat_hxa_sleeve"
+   ],
+   "bench": "exchanger tube bundle"
+  }
+ },
+ "exchanger sealing ring": {
+  "match": "^heat_hx[ab]_seal$",
+  "purpose": "A split ring closes the gap between sleeve and shell.",
+  "how_it_fits": "It sits in a groove between two ridges of the sleeve and touches the shell. Without it helium would slip past the coil.",
+  "why_this_design": "It works like a piston ring: it seals, yet the bundle can still slide as it shrinks.",
+  "rejected": [
+   {
+    "option": "welding the sleeve to the shell",
+    "why_not": "the bundle could not slide or be taken out"
+   }
+  ],
+  "material_why": "Graphite slides without grease and does not mind heat or cold.",
+  "dimensions": {
+   "gap_mm": 0.8
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 5,
+   "arrives_from": "opened slightly and slipped over the sleeve",
+   "seats_on": [
+    "heat_hxa_sleeve"
+   ],
+   "bench": "exchanger tube bundle"
+  }
+ },
+ "exchanger front shell": {
+  "match": "^heat_hx[ab]_shell_front$",
+  "purpose": "The front half of the pressure can around the coil.",
+  "how_it_fits": "It is bolted to the front head and welded to the bellows. If it cracked, the helium loop would lose its gas.",
+  "why_this_design": "A ring space around the sleeve spreads the helium before it reaches the tubes; ribs stiffen the thin wall and small bosses take sensors.",
+  "rejected": [
+   {
+    "option": "a plain cylinder close around the coil",
+    "why_not": "the helium would hit only the tubes below the pipe"
+   }
+  ],
+  "material_why": "Nickel alloy 625 welds well and keeps its strength from very cold to hot.",
+  "dimensions": {
+   "wall_mm": 3.0,
+   "bore_mm": 162.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 6,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "heat_hxa_bellows"
+   ],
+   "bench": "exchanger shell"
+  }
+ },
+ "exchanger bellows": {
+  "match": "^heat_hx[ab]_bellows$",
+  "purpose": "A folded wall lets the shell change length.",
+  "how_it_fits": "It is welded between the two shell halves. Without it the cold tubes would pull hard on the plates as they shrink.",
+  "why_this_design": "Folds bend easily along the axis but hold pressure like a tube.",
+  "rejected": [
+   {
+    "option": "stainless steel 321",
+    "why_not": "the calculated pull in the wall was about 385 MPa against 205 MPa allowed"
+   },
+   {
+    "option": "a sliding joint with a seal",
+    "why_not": "helium leaks through sliding seals very easily"
+   }
+  ],
+  "material_why": "Nickel alloy 718 is much stronger than stainless steel, which the calculation showed the thin folds need.",
+  "dimensions": {
+   "wall_mm": 1.5,
+   "folds": 5
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 7,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "heat_hxa_shell_rear"
+   ],
+   "bench": "exchanger shell"
+  }
+ },
+ "exchanger rear shell": {
+  "match": "^heat_hx[ab]_shell_rear$",
+  "purpose": "The rear half of the pressure can around the coil.",
+  "how_it_fits": "The rear band of the pod grips it, and the rear head is welded to it. If it failed, the pod would lose both its helium and its rear support.",
+  "why_this_design": "Exchangers A and B use different rear shells because their pipes arrive from different sides. On B the inlet leans forward so that it opens in front of the tube plate.",
+  "rejected": [
+   {
+    "option": "the same shell for A and B",
+    "why_not": "the pipe directions fixed by the engine layout differ"
+   }
+  ],
+  "material_why": "Nickel alloy 625 welds well and keeps its strength from very cold to hot.",
+  "dimensions": {
+   "wall_mm": 3.0,
+   "bore_mm": 162.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 8,
+   "arrives_from": "local +x",
+   "seats_on": [],
+   "bench": "exchanger shell"
+  }
+ },
+ "exchanger front head": {
+  "match": "^heat_hx[ab]_head_front$",
+  "purpose": "A domed end that joins the hydrogen pipe to all the tubes.",
+  "how_it_fits": "Its 16 bolts clamp it to the shell and it presses on the tube plate; the A-frames hold it at both sides. Without it hydrogen could not reach the tubes evenly.",
+  "why_this_design": "A dome carries pressure with a thin wall. Ribs stiffen it, and it can be unbolted to look at the tube ends.",
+  "rejected": [
+   {
+    "option": "a flat cover",
+    "why_not": "it would have to be much thicker for the same pressure"
+   },
+   {
+    "option": "a welded head at both ends",
+    "why_not": "nobody could inspect the tubes again"
+   }
+  ],
+  "material_why": "Nickel alloy 718 is strong and stays tough when very cold.",
+  "dimensions": {
+   "wall_mm": 4.0,
+   "bolts": 16
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 9,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "heat_hxa_shell_front",
+    "heat_hxa_sheet_front"
+   ],
+   "bench": ""
+  }
+ },
+ "exchanger rear head": {
+  "match": "^heat_hx[ab]_head_rear$",
+  "purpose": "The domed rear end that joins the tubes to the other hydrogen pipe.",
+  "how_it_fits": "It is welded to the rear shell and closes the space behind the tube plate. If the weld opened, hydrogen would leak out.",
+  "why_this_design": "Welded, because one joint less can leak; the bolted front head already gives access. B has a wider outlet because its hydrogen is warmer and takes more room.",
+  "rejected": [
+   {
+    "option": "a second bolted joint",
+    "why_not": "there is no room for its rim beside the helium pipe"
+   }
+  ],
+  "material_why": "Nickel alloy 718 is strong and stays tough when very cold.",
+  "dimensions": {
+   "wall_mm": 4.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 10,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "heat_hxa_shell_rear",
+    "heat_hxa_sheet_rear"
+   ],
+   "bench": ""
+  }
+ },
+ "sensors and plugs": {
+  "match": "^heat_\\w+_tap_\\d$",
+  "purpose": "Small screw-in fittings: some measure pressure or temperature, the others close openings for inspection.",
+  "how_it_fits": "Each one screws into a boss with a flat face. Without the plugs, gas would leak from the openings.",
+  "why_this_design": "Every boss has the same thread, so a sensor can take the place of a plug.",
+  "rejected": [
+   {
+    "option": "sensors without spare openings",
+    "why_not": "nothing could be added or inspected later"
+   }
+  ],
+  "material_why": "Steel or stainless steel threads can be tightened again and again.",
+  "dimensions": {
+   "thread_mm": 8
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 11,
+   "arrives_from": "outward, turned in",
+   "seats_on": [
+    "heat_hxa_shell_front"
+   ],
+   "bench": ""
+  }
+ },
+ "gas blades": {
+  "match": "^heat_htr_gas_blade_\\d+$",
+  "purpose": "Hollow curved blades with hot gas inside and helium outside: this is where the helium is heated.",
+  "how_it_fits": "They stand between the two core plates. Without them, burner heat would never reach the helium.",
+  "why_this_design": "18 blades curve so that the gap between them is the same from the middle to the rim. Ribs inside and short fins outside add surface and strength.",
+  "rejected": [
+   {
+    "option": "a bundle of round tubes",
+    "why_not": "that is what the exchangers use; here flat hollow blades leave even gaps for the helium and give more surface near the hot gas"
+   },
+   {
+    "option": "straight flat blades",
+    "why_not": "the gaps would grow towards the rim"
+   }
+  ],
+  "material_why": "Nickel alloy 625 resists the hot gas and can be printed or brazed with thin walls.",
+  "dimensions": {
+   "wall_mm": 1.5,
+   "thickness_mm": 5.0,
+   "count": 18
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 12,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "heat_htr_core_plate_rear"
+   ],
+   "bench": "heater core"
+  }
+ },
+ "core plates": {
+  "match": "^heat_htr_core_plate_(front|rear)$",
+  "purpose": "Two plates hold the ends of the blades and keep gas and helium apart.",
+  "how_it_fits": "The front one can slide in the shell, the rear one is fixed to it. If both were fixed, the hot blades would bend when they grow.",
+  "why_this_design": "Curved slots fit the ends of the blades exactly, and small feet centre the front plate.",
+  "rejected": [
+   {
+    "option": "both plates welded to the shell",
+    "why_not": "leaves no room for the hot core to grow"
+   }
+  ],
+  "material_why": "Nickel alloy 625 is easy to weld and stands the hot gas.",
+  "dimensions": {
+   "thickness_mm": 10.0,
+   "slots": 18
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 13,
+   "arrives_from": "axial, over the blade ends",
+   "seats_on": [
+    "heat_htr_gas_blade_01"
+   ],
+   "bench": "heater core"
+  }
+ },
+ "core centre tube": {
+  "match": "^heat_htr_core_centre$",
+  "purpose": "Closes the middle of the core so that helium stays between the blades.",
+  "how_it_fits": "It stands between the two core plates. Without it helium would run down the middle and stay cooler.",
+  "why_this_design": "Hollow, with a small hole so that it feels no pressure difference.",
+  "rejected": [
+   {
+    "option": "a solid bar",
+    "why_not": "heavier and slow to warm up"
+   }
+  ],
+  "material_why": "The same nickel alloy as the blades, so all grow together.",
+  "dimensions": {
+   "outside_mm": 44
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 14,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "heat_htr_core_plate_rear"
+   ],
+   "bench": "heater core"
+  }
+ },
+ "core nose": {
+  "match": "^heat_htr_core_nose$",
+  "purpose": "A pointed cone that spreads the gas outward to the blades.",
+  "how_it_fits": "It sits on the front core plate. Without it the hottest gas would hit the flat plate and burn it.",
+  "why_this_design": "A smooth cone turns the flow with little loss.",
+  "rejected": [
+   {
+    "option": "a flat end",
+    "why_not": "it would take the full heat of the flame"
+   }
+  ],
+  "material_why": "Ceramic composite keeps its strength where metal would soften.",
+  "dimensions": {
+   "length_mm": 38
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 15,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "heat_htr_core_plate_front"
+   ],
+   "bench": "heater core"
+  }
+ },
+ "heater flow sleeve": {
+  "match": "^heat_htr_flow_sleeve$",
+  "purpose": "A smooth ring around the blades keeps the helium between them.",
+  "how_it_fits": "The sealing ring centres it in the shell. Without it helium would leave the blades early and stay cooler.",
+  "why_this_design": "Its ends flare so that helium turns in and out smoothly; it is open at both ends to let helium in and out all round.",
+  "rejected": [
+   {
+    "option": "fixing it to the blades",
+    "why_not": "the blades grow more than the sleeve when hot"
+   }
+  ],
+  "material_why": "Stainless steel sheet is enough because only helium touches it.",
+  "dimensions": {
+   "wall_mm": 1.8
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 16,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "heat_htr_sleeve_seal"
+   ],
+   "bench": "heater core"
+  }
+ },
+ "heater sealing ring": {
+  "match": "^heat_htr_sleeve_seal$",
+  "purpose": "Closes the gap between sleeve and shell.",
+  "how_it_fits": "It sits between two ridges on the sleeve and touches the rear shell. Without it helium would slip past the hot blades.",
+  "why_this_design": "A split ring springs outward and still slides.",
+  "rejected": [
+   {
+    "option": "a welded joint",
+    "why_not": "the hot core has to slide"
+   }
+  ],
+  "material_why": "Graphite slides without grease and stands heat in helium.",
+  "dimensions": {
+   "gap_mm": 0.8
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 17,
+   "arrives_from": "slipped over the sleeve",
+   "seats_on": [
+    "heat_htr_flow_sleeve"
+   ],
+   "bench": "heater core"
+  }
+ },
+ "gas spreader": {
+  "match": "^heat_htr_gas_spreader$",
+  "purpose": "A widening cone between burner and core.",
+  "how_it_fits": "It joins the burner casing to the front core plate. Without it the gas would enter only the middle of the blades.",
+  "why_this_design": "It widens step by step, and helium flows along its outside and cools it.",
+  "rejected": [
+   {
+    "option": "a sudden step",
+    "why_not": "the gas would swirl back and leave hot spots"
+   }
+  ],
+  "material_why": "Niobium alloy stays strong at temperatures where nickel alloys soften.",
+  "dimensions": {
+   "wall_mm": 1.8
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 18,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "heat_htr_core_plate_front"
+   ],
+   "bench": "heater core"
+  }
+ },
+ "spreader coating": {
+  "match": "^heat_htr_spreader_coating$",
+  "purpose": "A ceramic layer that keeps the gas heat off the cone.",
+  "how_it_fits": "It lines the spreader cone. Without it the bare metal would run hotter and react with the gas.",
+  "why_this_design": "A thin layer is enough because helium cools the other side.",
+  "rejected": [
+   {
+    "option": "a thicker metal wall",
+    "why_not": "it would only get hotter inside"
+   }
+  ],
+  "material_why": "Zirconia carries heat badly, which is what a heat shield needs.",
+  "dimensions": {
+   "thickness_mm": 1.2
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 19,
+   "arrives_from": "sprayed on",
+   "seats_on": [
+    "heat_htr_gas_spreader"
+   ],
+   "bench": "heater core"
+  }
+ },
+ "burner liner": {
+  "match": "^heat_htr_burner_liner$",
+  "purpose": "The inner wall of the small burner.",
+  "how_it_fits": "It sits inside the casing and leaves a thin space for hydrogen. Without this cool layer the flame would burn through the casing.",
+  "why_this_design": "Rows of slanted holes let hydrogen creep along the wall and shield it from the flame.",
+  "rejected": [
+   {
+    "option": "an uncooled liner",
+    "why_not": "no metal here would last beside the flame"
+   }
+  ],
+  "material_why": "Copper alloy spreads heat quickly, so there are no hot spots.",
+  "dimensions": {
+   "wall_mm": 2.2,
+   "bore_mm": 86.0,
+   "holes": 96
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 20,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "heat_htr_faceplate"
+   ],
+   "bench": "heater core"
+  }
+ },
+ "burner face plate": {
+  "match": "^heat_htr_faceplate$",
+  "purpose": "The wall that faces the flame, with a hole around each oxygen tube.",
+  "how_it_fits": "The liner holds it against a step in the casing. Without it hydrogen would enter in one lump and burn unevenly.",
+  "why_this_design": "36 holes give each oxygen tube its own thin ring of hydrogen, which also cools the plate.",
+  "rejected": [
+   {
+    "option": "a few large holes",
+    "why_not": "the gases would mix slowly and leave hot streaks"
+   }
+  ],
+  "material_why": "Copper alloy carries the flame heat into the cold hydrogen behind it.",
+  "dimensions": {
+   "thickness_mm": 6,
+   "count": 36,
+   "hole_mm": 8.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 21,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "heat_htr_burner_casing"
+   ],
+   "bench": "heater core"
+  }
+ },
+ "burner casing": {
+  "match": "^heat_htr_burner_casing$",
+  "purpose": "The body of the burner, with a curved oxygen channel in its wall.",
+  "how_it_fits": "The front casing centres it, and both gas inlets plug into it. Without it the burner parts would have nothing to hold on to.",
+  "why_this_design": "Printed in one piece, so that the oxygen channel can curve past the hydrogen inlet inside the wall and needs no pipe of its own.",
+  "rejected": [
+   {
+    "option": "a separate oxygen pipe around the burner",
+    "why_not": "it would sit in hot helium and need two more joints"
+   }
+  ],
+  "material_why": "Nickel alloy 718 is strong, prints well and resists hydrogen heat.",
+  "dimensions": {
+   "bore_mm": 84,
+   "channel_mm": 7.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 22,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "heat_htr_head"
+   ],
+   "bench": "heater core"
+  }
+ },
+ "burner injector": {
+  "match": "^heat_htr_injector$",
+  "purpose": "Brings oxygen through 36 fine tubes right up to the flame.",
+  "how_it_fits": "It is clamped between dome and casing. Without its solid plate the two gases would meet before the burner.",
+  "why_this_design": "Each tube ends in the middle of a ring of hydrogen, so every small stream mixes quickly.",
+  "rejected": [
+   {
+    "option": "two crossing jets",
+    "why_not": "they mix faster but send heat back to the plate"
+   }
+  ],
+  "material_why": "Nickel alloy 718 stands cold oxygen on one side and heat on the other.",
+  "dimensions": {
+   "count": 36,
+   "bore_mm": 2.4
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 23,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "heat_htr_burner_casing"
+   ],
+   "bench": "burner"
+  }
+ },
+ "burner dome": {
+  "match": "^heat_htr_burner_dome$",
+  "purpose": "A small dome that shares the oxygen between the fine tubes.",
+  "how_it_fits": "Its bolts hold injector and casing together. If it came loose, oxygen would leak in front of the burner.",
+  "why_this_design": "A low space behind the plate fills evenly; ribs keep the thin dome stiff.",
+  "rejected": [
+   {
+    "option": "oxygen fed from the side only",
+    "why_not": "the far tubes would starve"
+   }
+  ],
+  "material_why": "Nickel alloy 718 does not burn easily in oxygen and is strong when cold.",
+  "dimensions": {
+   "bolts": 11
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 24,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "heat_htr_injector"
+   ],
+   "bench": "burner"
+  }
+ },
+ "spark plug": {
+  "match": "^heat_htr_spark_plug$",
+  "purpose": "Lights the burner.",
+  "how_it_fits": "It screws into the middle of the dome and reaches to the flame. Without it the gases would not catch fire on their own.",
+  "why_this_design": "In the middle it reaches all streams at once and can be changed from the front.",
+  "rejected": [
+   {
+    "option": "a plug from the side",
+    "why_not": "it would have to cross the helium space"
+   }
+  ],
+  "material_why": "Hard steel keeps the thread and tip from wearing.",
+  "dimensions": {
+   "thread_mm": 10
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 25,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "heat_htr_burner_dome"
+   ],
+   "bench": "burner"
+  }
+ },
+ "burner inlets": {
+  "match": "^heat_htr_(h2|lox)_neck$",
+  "purpose": "Two short pipes carry hydrogen and oxygen through the helium space to the burner.",
+  "how_it_fits": "Each one passes the outer wall and plugs into the burner casing. If a plug-in joint leaked, gas would get into the helium.",
+  "why_this_design": "They are separate parts pushed in from outside, so the burner can slide into the casing first. The hydrogen inlet turns oval to stay short along the engine.",
+  "rejected": [
+   {
+    "option": "inlets in one piece with the casing",
+    "why_not": "the burner could then not be put in"
+   },
+   {
+    "option": "a narrower round hydrogen inlet",
+    "why_not": "a calculation showed that the flow would choke"
+   }
+  ],
+  "material_why": "Stainless steel stays tough when cold and is easy to machine.",
+  "dimensions": {
+   "bore_h2_mm": 48,
+   "bore_lox_mm": 16
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 26,
+   "arrives_from": "local +y",
+   "seats_on": [
+    "heat_htr_burner_casing"
+   ],
+   "bench": ""
+  }
+ },
+ "heater front casing": {
+  "match": "^heat_htr_head$",
+  "purpose": "Takes in helium and spreads it into a ring around the burner.",
+  "how_it_fits": "It is welded to the front shell, holds the burner and carries the two front mounts. Without it the pod would have no front support.",
+  "why_this_design": "The round inlet flattens into a curved slot, so helium flows into the ring space without a sharp turn.",
+  "rejected": [
+   {
+    "option": "a plain plate with a pipe stub",
+    "why_not": "helium would hit the burner head-on and lose pressure"
+   }
+  ],
+  "material_why": "Nickel alloy 625 can be cast and welded and keeps its strength when hot.",
+  "dimensions": {
+   "wall_mm": 3.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 27,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "heat_htr_shell_front"
+   ],
+   "bench": ""
+  }
+ },
+ "heater shells": {
+  "match": "^heat_htr_shell_(front|rear)$",
+  "purpose": "The outer pressure wall of the heater.",
+  "how_it_fits": "Front and rear shell are joined by the bellows. If this wall failed, the hot helium would escape.",
+  "why_this_design": "The front part runs cooler because fresh helium washes it; the rear part has ribs and the outlet to the turbine.",
+  "rejected": [
+   {
+    "option": "one long shell",
+    "why_not": "it would tear when the hot core grows"
+   }
+  ],
+  "material_why": "Nickel alloys keep their strength at the heat of the helium; the hotter rear part uses the stronger one.",
+  "dimensions": {
+   "wall_mm": 3.0,
+   "bore_mm": 168.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 28,
+   "arrives_from": "axial, over the core",
+   "seats_on": [
+    "heat_htr_core_plate_rear"
+   ],
+   "bench": ""
+  }
+ },
+ "heater bellows": {
+  "match": "^heat_htr_bellows$",
+  "purpose": "Folds that let the heater shell change length.",
+  "how_it_fits": "It is welded between the two shells. Without it the hot core would push the shell apart.",
+  "why_this_design": "Six folds share the movement, so each one bends only a little.",
+  "rejected": [
+   {
+    "option": "a sliding seal",
+    "why_not": "hot helium would leak past it"
+   }
+  ],
+  "material_why": "Nickel alloy 625 bends many times without cracking and stands the heat.",
+  "dimensions": {
+   "wall_mm": 1.5,
+   "folds": 6
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 29,
+   "arrives_from": "axial",
+   "seats_on": [
+    "heat_htr_shell_rear"
+   ],
+   "bench": ""
+  }
+ },
+ "gas collector": {
+  "match": "^heat_htr_gas_collector$",
+  "purpose": "Gathers the used hot gas and leads it to the pipe for the rocket chambers.",
+  "how_it_fits": "It is welded to the rear core plate. Without it the gas could not reach the fuel ring.",
+  "why_this_design": "The round body narrows smoothly to a pipe that sits off-centre, in line with the fuel ring.",
+  "rejected": [
+   {
+    "option": "a pipe on the pod axis with a bend behind it",
+    "why_not": "there is no room for a bend in front of the chambers"
+   }
+  ],
+  "material_why": "Nickel alloy 718 is strong enough for hot gas under pressure.",
+  "dimensions": {
+   "wall_mm": 3.0,
+   "bore_mm": 64
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 30,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "heat_htr_core_plate_rear"
+   ],
+   "bench": ""
+  }
+ },
+ "collector coating": {
+  "match": "^heat_htr_collector_coating$",
+  "purpose": "A pale ceramic layer on the hot collector.",
+  "how_it_fits": "It covers the collector between its rim and its flange. Without it nearby pipes and cables would get too hot.",
+  "why_this_design": "A coating follows the slanted shape where a blanket would not lie flat.",
+  "rejected": [
+   {
+    "option": "a second foil blanket",
+    "why_not": "it would wrinkle on the cone and hide the hot joint"
+   }
+  ],
+  "material_why": "Zirconia carries heat badly and stands the temperature.",
+  "dimensions": {
+   "thickness_mm": 1.3
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 31,
+   "arrives_from": "sprayed on",
+   "seats_on": [
+    "heat_htr_gas_collector"
+   ],
+   "bench": ""
+  }
+ },
+ "foil blanket": {
+  "match": "^heat_htr_blanket_(inner|outer)$",
+  "purpose": "A quilted foil cover that keeps heat in.",
+  "how_it_fits": "Two halves lie on the front shell and are laced together. Without it the heater would warm the pipes and cables beside it.",
+  "why_this_design": "Two halves can be taken off without removing any pipe.",
+  "rejected": [
+   {
+    "option": "one wrapped piece",
+    "why_not": "it could not go around the oxygen inlet"
+   }
+  ],
+  "material_why": "Gold-coloured foil throws heat back and stays bright.",
+  "dimensions": {
+   "thickness_mm": 5.4
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 32,
+   "arrives_from": "outward",
+   "seats_on": [
+    "heat_htr_shell_front"
+   ],
+   "bench": ""
+  }
+ },
+ "blanket edges": {
+  "match": "^heat_htr_binding_(inner|outer)_\\d$",
+  "purpose": "Bands that finish the edges of the blanket.",
+  "how_it_fits": "They lie over the edge of the foil on the shell. Without them the foil would fray and flutter.",
+  "why_this_design": "A smooth band spreads the grip over the soft foil.",
+  "rejected": [
+   {
+    "option": "bare foil edges",
+    "why_not": "they tear when handled"
+   }
+  ],
+  "material_why": "Glass fibre is soft, strong and does not burn.",
+  "dimensions": {
+   "width_mm": 6
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 33,
+   "arrives_from": "outward",
+   "seats_on": [
+    "heat_htr_blanket_outer"
+   ],
+   "bench": ""
+  }
+ },
+ "blanket lacing": {
+  "match": "^heat_htr_lacing_(left|right)$",
+  "purpose": "Wire laced between buttons holds the two blanket halves together.",
+  "how_it_fits": "It crosses the seam at each side. Without it the halves would fall off.",
+  "why_this_design": "Lacing can be undone and used again, and it pulls evenly along the seam.",
+  "rejected": [
+   {
+    "option": "rivets",
+    "why_not": "they would have to be drilled out for each inspection"
+   }
+  ],
+  "material_why": "Stainless steel wire does not rust or soften in the heat.",
+  "dimensions": {
+   "wire_mm": 1.6
+  },
+  "conditions_wanted": [],
+  "assembly": {
+   "order": 34,
+   "arrives_from": "sideways",
+   "seats_on": [
+    "heat_htr_blanket_outer",
+    "heat_htr_blanket_inner"
+   ],
+   "bench": ""
+  }
+ },
+ "A-frames": {
+  "match": "^heat_\\w+_aframe_(left|right)$",
+  "purpose": "Forged frames that carry the front of each pod.",
+  "how_it_fits": "Two bolts hold each one to the bulkhead and one bolt to the pod. Without them the pod would hang on its pipes.",
+  "why_this_design": "Two legs meet at one point, so the load runs straight into the bulkhead. The metal between is cut away because it carries nothing.",
+  "rejected": [
+   {
+    "option": "a round plate in front of the pod",
+    "why_not": "heavy, and it would block the helium pipe of the heater"
+   }
+  ],
+  "material_why": "Titanium is strong for its weight and carries little heat.",
+  "dimensions": {
+   "web_mm": 3.6
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 35,
+   "arrives_from": "sideways",
+   "seats_on": [
+    "heat_hxa_head_front"
+   ],
+   "bench": ""
+  }
+ },
+ "front mounting bolts": {
+  "match": "^heat_\\w+_trunnion_(left|right)$",
+  "purpose": "One large bolt on each side of the pod.",
+  "how_it_fits": "It passes the tip of the A-frame into a boss on the pod. If it broke, the pod would drop at the front.",
+  "why_this_design": "A single bolt on each side lets the pod tilt slightly, so the rear links are not strained.",
+  "rejected": [
+   {
+    "option": "four small bolts",
+    "why_not": "they would hold the pod stiff and strain it when it grows"
+   }
+  ],
+  "material_why": "This steel stays strong when hot and is used for engine bolts.",
+  "dimensions": {
+   "bolt_mm": 12
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 36,
+   "arrives_from": "sideways",
+   "seats_on": [
+    "heat_hxa_aframe_left"
+   ],
+   "bench": ""
+  }
+ },
+ "bulkhead bolts": {
+  "match": "^heat_\\w+_padbolt_(left|right)_\\d$",
+  "purpose": "Bolts that hold the A-frames to the bulkhead.",
+  "how_it_fits": "Four for each pod, screwed into the bulkhead. Without them the frame would come loose.",
+  "why_this_design": "Wide spacing keeps the pull on each bolt small.",
+  "rejected": [
+   {
+    "option": "welding the frames on",
+    "why_not": "a pod could then not be exchanged"
+   }
+  ],
+  "material_why": "This steel stays strong when hot and is used for engine bolts.",
+  "dimensions": {
+   "bolt_mm": 10,
+   "count_each_pod": 4
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 37,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "heat_hxa_aframe_left"
+   ],
+   "bench": ""
+  }
+ },
+ "rear bands": {
+  "match": "^heat_\\w+_band_(left|right)$",
+  "purpose": "Two half rings around the rear of the pod.",
+  "how_it_fits": "They grip the shell and carry the links. Without them the rear of the pod would swing.",
+  "why_this_design": "A band spreads the grip around a thin shell. Holes make it lighter, and both halves are the same part.",
+  "rejected": [
+   {
+    "option": "brackets welded to the shell",
+    "why_not": "they would crack the thin hot wall"
+   }
+  ],
+  "material_why": "Titanium is light and strong.",
+  "dimensions": {
+   "width_mm": 26.0
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 38,
+   "arrives_from": "sideways",
+   "seats_on": [
+    "heat_hxa_shell_rear"
+   ],
+   "bench": ""
+  }
+ },
+ "band bolts": {
+  "match": "^heat_\\w+_bandbolt_(inner|outer)$",
+  "purpose": "Two bolts that close the band.",
+  "how_it_fits": "They pull the two halves together. If one came loose, the pod could slide.",
+  "why_this_design": "One on each side of the pod keeps the grip even.",
+  "rejected": [
+   {
+    "option": "a hinge and one bolt",
+    "why_not": "more parts for the same grip"
+   }
+  ],
+  "material_why": "This steel stays strong when hot and is used for engine bolts.",
+  "dimensions": {
+   "bolt_mm": 8
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 39,
+   "arrives_from": "sideways",
+   "seats_on": [
+    "heat_hxa_band_left"
+   ],
+   "bench": ""
+  }
+ },
+ "strut clamps": {
+  "match": "^heat_\\w+_(strutclamp|strutcap)_(left|right)$",
+  "purpose": "Two-piece clamps on the thrust struts.",
+  "how_it_fits": "Each pair closes around a strut and holds one link. Without them the rear links would have nothing to hang from.",
+  "why_this_design": "The clamp needs no hole in the strut, which carries the thrust of the engine.",
+  "rejected": [
+   {
+    "option": "a lug welded to the strut",
+    "why_not": "it would weaken the strut"
+   }
+  ],
+  "material_why": "Titanium is light and carries little heat into the strut.",
+  "dimensions": {
+   "strut_mm": 36.0
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 40,
+   "arrives_from": "from both sides of the strut",
+   "seats_on": [],
+   "bench": ""
+  }
+ },
+ "clamp bolts": {
+  "match": "^heat_\\w+_strutclamp_(left|right)_bolt_\\d$",
+  "purpose": "Two bolts that close each strut clamp.",
+  "how_it_fits": "They pull cap and clamp together. If they came loose, the clamp would slide along the strut.",
+  "why_this_design": "One on each side of the strut gives an even squeeze.",
+  "rejected": [
+   {
+    "option": "a single bolt with a hinge",
+    "why_not": "it would squeeze one side more"
+   }
+  ],
+  "material_why": "This steel stays strong when hot and is used for engine bolts.",
+  "dimensions": {
+   "bolt_mm": 6
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 41,
+   "arrives_from": "outward",
+   "seats_on": [
+    "heat_hxa_strutcap_left"
+   ],
+   "bench": ""
+  }
+ },
+ "adjustable links": {
+  "match": "^heat_\\w+_link_(left|right)$",
+  "purpose": "Short rods that hold the rear of the pod.",
+  "how_it_fits": "Each one joins the band to a strut clamp. Without them the pod would shake at the rear.",
+  "why_this_design": "Two links hold the pod sideways but let it grow lengthwise; the middle nut sets its position.",
+  "rejected": [
+   {
+    "option": "a stiff rear bracket",
+    "why_not": "it would fight the growth of the hot pod"
+   }
+  ],
+  "material_why": "Stainless steel resists rust and wear at the pins.",
+  "dimensions": {
+   "pin_mm": 8
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 42,
+   "arrives_from": "sideways",
+   "seats_on": [
+    "heat_hxa_band_left",
+    "heat_hxa_strutclamp_left"
+   ],
+   "bench": ""
+  }
+ },
+ "link pins": {
+  "match": "^heat_\\w+_link_(left|right)_pin_\\d$",
+  "purpose": "Pins on which the links turn.",
+  "how_it_fits": "Each passes through a fork and the eye of a link. Without them the link would fall out.",
+  "why_this_design": "A pin lets the link swing a little as the pod grows.",
+  "rejected": [
+   {
+    "option": "a clamped stud",
+    "why_not": "the link would bend and could break"
+   }
+  ],
+  "material_why": "This steel is hard enough to resist wear.",
+  "dimensions": {
+   "pin_mm": 8
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 43,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "heat_hxa_link_left"
+   ],
+   "bench": ""
+  }
+ }
+}

@@ -1,0 +1,9 @@
+# Python 3.12. What the programs import, with the versions the team had.
+manifold3d==4.0.0
+numpy
+scipy
+numba
+trimesh
+cantera
+coolprop   # versions not written down by the team
+# pictures only, in a second Python 3.13: bpy==5.3.1 pillow==13.0.0

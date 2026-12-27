@@ -1,0 +1,939 @@
+{
+ "liner": {
+  "match": "^chambers_liner_\\d\\d$",
+  "purpose": "Holds the burning gas and passes its heat to hydrogen that is far cooler than the flame.",
+  "how_it_fits": "Sits inside the two jacket halves, with the damping ring in front and the nozzle behind. Without it the jacket would face the fire and melt.",
+  "why_this_design": "The copper left between fire and hydrogen is very thin, and the channels get narrower and shallower at the throat, where the heat is greatest, so that the hydrogen runs faster there.",
+  "rejected": [
+   {
+    "option": "Fewer, wider channels under a thicker wall",
+    "why_not": "Our first version had 62 channels under 1.5 mm of copper; the calculation gave a throat much hotter than the alloy can stand."
+   },
+   {
+    "option": "A bare metal wall without cooling",
+    "why_not": "No metal we list survives this gas for long at the throat."
+   }
+  ],
+  "material_why": "This copper alloy moves heat far better than nickel or steel and keeps useful strength when warm.",
+  "dimensions": {
+   "wall_mm": 0.8,
+   "count": 86,
+   "channel_depth_at_throat_mm": 1.5,
+   "channel_width_at_throat_mm": 0.65,
+   "bore_mm": 84.0,
+   "throat_bore_mm": 48.0
+  },
+  "conditions_wanted": [
+   "temperature",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 1,
+   "arrives_from": "bench",
+   "seats_on": [],
+   "bench": "chamber"
+  }
+ },
+ "jacket": {
+  "match": "^chambers_jacket[AB]_\\d\\d$",
+  "purpose": "Closes the cooling channels and carries the pressure of the chamber.",
+  "how_it_fits": "Two halves are welded together round the lining and share the front flange. Without them the channels would be open and the thin copper would burst.",
+  "why_this_design": "The lining is wide at both ends and narrow in the middle, so the jacket has to come in halves. Hoops sit closer together near the throat, and eight ribs keep the narrow waist from bending.",
+  "rejected": [
+   {
+    "option": "A one-piece jacket",
+    "why_not": "It could not slide over the wide ends of the lining."
+   },
+   {
+    "option": "Smooth thick walls",
+    "why_not": "Hoops give the same stiffness with less metal."
+   }
+  ],
+  "material_why": "Nickel alloy stays strong when warm and can be welded.",
+  "dimensions": {
+   "wall_mm": 2.5,
+   "count": 2,
+   "flange_radius_mm": 80.0,
+   "hydrogen_holes": 11
+  },
+  "conditions_wanted": [
+   "pressure",
+   "load"
+  ],
+  "assembly": {
+   "order": 2,
+   "arrives_from": "local radial",
+   "seats_on": [
+    "liner"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "damper": {
+  "match": "^chambers_damper_\\d\\d$",
+  "purpose": "Swallows pressure waves near the injector.",
+  "how_it_fits": "Lies between the head seal and the lining, inside the front of the jacket. Without it a pressure wave could grow until it damages the chamber.",
+  "why_this_design": "Eighteen small blind holes face the chamber; gas moving in and out of them takes energy from a wave.",
+  "rejected": [
+   {
+    "option": "Ribs standing on the injector face",
+    "why_not": "They sit in the hottest gas and need cooling of their own."
+   }
+  ],
+  "material_why": "Copper spreads the heat quickly, so no spot gets too hot.",
+  "dimensions": {
+   "count": 18,
+   "hole_bore_mm": 4.6,
+   "bore_mm": 84.0
+  },
+  "conditions_wanted": [
+   "temperature",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 3,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "liner",
+    "jacket"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "collector": {
+  "match": "^chambers_collector_\\d\\d$",
+  "purpose": "Gathers warm hydrogen from the wall channels.",
+  "how_it_fits": "Welded over a ring of slots in the jacket. Without it the hydrogen would escape instead of turning into the 11 holes that lead to the injector.",
+  "why_this_design": "A curved ring with small ribs needs little metal for its pressure. Its bore is larger than every hoop, so it slides on from the nozzle end.",
+  "rejected": [
+   {
+    "option": "Copper",
+    "why_not": "The calculated stress was above what copper can carry; nickel alloy is stronger."
+   },
+   {
+    "option": "Pipes outside the flange",
+    "why_not": "They would need eleven more joints per chamber."
+   }
+  ],
+  "material_why": "Changed from copper to nickel alloy after the stress was calculated.",
+  "dimensions": {
+   "wall_mm": 2.8,
+   "slots": 44,
+   "land_radius_mm": 53.2
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 4,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "jacket"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "coldring": {
+  "match": "^chambers_coldring_\\d\\d$",
+  "purpose": "Shares cooling hydrogen between all the wall channels.",
+  "how_it_fits": "Covers a groove in the jacket near the nozzle and is fed by one branch of the cooling ring. Without it only a few channels would get hydrogen.",
+  "why_this_design": "The inlet enters at a slant so that the hydrogen swirls round the whole groove. It slides on from the nozzle end like the collector.",
+  "rejected": [
+   {
+    "option": "Feeding the channels at the injector end",
+    "why_not": "The coolest hydrogen would then reach the throat last, after it had warmed up."
+   }
+  ],
+  "material_why": "Copper alloy spreads heat evenly and joins well to the pipes.",
+  "dimensions": {
+   "wall_mm": 2.0,
+   "bore_mm": 11.0,
+   "slots": 44
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 5,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "jacket"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "body": {
+  "match": "^chambers_body_\\d\\d$",
+  "purpose": "Keeps fuel gas, hydrogen and air apart until they reach the chamber.",
+  "how_it_fits": "Its flange is squeezed between the chamber and the thrust ring, and all other injector parts sit inside it. Without it the gases would meet too early.",
+  "why_this_design": "Fuel gas and air each arrive in a crescent that thins out as gas leaves it. 11 hydrogen tubes cross the air space inside the casting, so no hydrogen pipe is needed outside. Air enters the chamber through 16 slots round the edge.",
+  "rejected": [
+   {
+    "option": "A web across the air space at every hydrogen hole",
+    "why_not": "Our first version had them; a section picture showed that they shut most of the air slots off."
+   },
+   {
+    "option": "A small air inlet",
+    "why_not": "The first inlet was too narrow for the air flow in the calculation, so it was made wider."
+   }
+  ],
+  "material_why": "Nickel alloy can be cast in this shape and carries both hot gas and cooling hydrogen.",
+  "dimensions": {
+   "air_bore_mm": 39.0,
+   "fuel_bore_mm": 23.0,
+   "hydrogen_tubes": 11,
+   "hydrogen_bore_mm": 4.6,
+   "air_slots": 16,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 10,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "gasket"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "dist": {
+  "match": "^chambers_dist_\\d\\d$",
+  "purpose": "Spreads the fuel gas evenly and steadies the oxygen tubes.",
+  "how_it_fits": "Fits across the fuel space inside the injector body, and every oxygen tube passes through it. Without it the long tubes would shake.",
+  "why_this_design": "Small holes between the tubes make the gas share itself out.",
+  "rejected": [
+   {
+    "option": "No plate, only the space",
+    "why_not": "The gas enters from one side, so the near tubes would get more than the far ones."
+   }
+  ],
+  "material_why": "Stainless steel is easy to drill and stands the warm gas.",
+  "dimensions": {
+   "thickness_mm": 2.0,
+   "gas_holes": 30,
+   "tube_holes": 36
+  },
+  "conditions_wanted": [
+   "temperature",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 11,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "body"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "posts": {
+  "match": "^chambers_posts_\\d\\d$",
+  "purpose": "Carries oxygen through the fuel space to the injector face.",
+  "how_it_fits": "The plate closes the front of the fuel space and is held down by the oxygen dome. Without it oxygen and fuel would mix inside the injector.",
+  "why_this_design": "36 fine tubes give 36 thin jets, which mix and burn faster than a few thick ones.",
+  "rejected": [
+   {
+    "option": "19 larger tubes",
+    "why_not": "Thicker jets need a longer chamber to burn completely."
+   }
+  ],
+  "material_why": "This nickel alloy resists both oxygen and hot gas.",
+  "dimensions": {
+   "count": 36,
+   "bore_mm": 2.2,
+   "wall_mm": 1.5
+  },
+  "conditions_wanted": [
+   "pressure",
+   "speed"
+  ],
+  "assembly": {
+   "order": 12,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "body",
+    "dist"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "igtube": {
+  "match": "^chambers_igtube_\\d\\d$",
+  "purpose": "Leads the starting flame through the middle of the injector.",
+  "how_it_fits": "Runs from the oxygen dome through the tube plate to the face. Without it the flame would start inside the injector.",
+  "why_this_design": "The middle place in the pattern of tubes is left free for it, so the flame starts at the centre of all the jets.",
+  "rejected": [
+   {
+    "option": "An igniter through the chamber wall",
+    "why_not": "It would have to cross the cooling channels."
+   }
+  ],
+  "material_why": "The nickel alloy stands short bursts of flame.",
+  "dimensions": {
+   "bore_mm": 5.2,
+   "wall_mm": 1.9
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 13,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "posts"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "dome": {
+  "match": "^chambers_dome_\\d\\d$",
+  "purpose": "Spreads oxygen over all the tubes.",
+  "how_it_fits": "Welded to the front of the injector body, where it presses the tube plate down. Without it the oxygen would have no way into the tubes.",
+  "why_this_design": "The rounded cap carries pressure with a thin wall. The igniter passes through it in its own cast tube, sealed from the oxygen.",
+  "rejected": [
+   {
+    "option": "A flat bolted cover",
+    "why_not": "It would be thicker, and its bolts would not pass through the hole in the thrust ring."
+   }
+  ],
+  "material_why": "Nickel alloy is hard to set alight in oxygen compared with steel or titanium.",
+  "dimensions": {
+   "bore_mm": 15.0,
+   "wall_mm": 5.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 14,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "body",
+    "posts"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "face": {
+  "match": "^chambers_face_\\d\\d$",
+  "purpose": "Wraps every oxygen jet in a sleeve of fuel.",
+  "how_it_fits": "Pressed into the rear of the injector body. Without it the fuel would enter as one ring instead of many small sleeves.",
+  "why_this_design": "Each oxygen tube ends a little inside its own fuel sleeve, so mixing starts before the gas leaves.",
+  "rejected": [
+   {
+    "option": "Jets that hit each other",
+    "why_not": "They also mix well, but they push hot gas back against the face."
+   }
+  ],
+  "material_why": "Copper spreads heat into the fuel that flows behind it.",
+  "dimensions": {
+   "count": 36,
+   "sleeve_bore_mm": 6.8,
+   "thickness_mm": 7.0
+  },
+  "conditions_wanted": [
+   "temperature",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 15,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "body"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "gasket": {
+  "match": "^chambers_gasket_\\d\\d$",
+  "purpose": "Seals the joint between injector and chamber.",
+  "how_it_fits": "Squeezed between two flanges by the twelve chamber bolts. Without it gas would leak out of the joint.",
+  "why_this_design": "One plate seals the chamber, the hydrogen holes and the bolt holes together.",
+  "rejected": [
+   {
+    "option": "Separate seal rings",
+    "why_not": "There would be 12 loose rings to keep in place."
+   }
+  ],
+  "material_why": "Bronze is soft enough to follow both faces and carries heat away.",
+  "dimensions": {
+   "thickness_mm": 1.0,
+   "bore_mm": 84.0,
+   "holes": 23
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 9,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "jacket"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "igniter": {
+  "match": "^chambers_igniter_\\d\\d$",
+  "purpose": "Makes the spark that starts the fire.",
+  "how_it_fits": "Screwed to the side of the oxygen dome. Without it the chamber could not be started.",
+  "why_this_design": "It sits at the side, because the big rings leave no room in front of the dome.",
+  "rejected": [
+   {
+    "option": "One igniter in front, on the centre line",
+    "why_not": "The oxygen and fuel gas rings are in the way."
+   }
+  ],
+  "material_why": "Titanium is light and this end stays cool.",
+  "dimensions": {
+   "screws": 4
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 16,
+   "arrives_from": "local radial",
+   "seats_on": [
+    "dome"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "psensor": {
+  "match": "^chambers_psensor_\\d\\d$",
+  "purpose": "Tells the engine computer the pressure in the chamber.",
+  "how_it_fits": "Screwed into a boss on the jacket, over a fine hole through the lining. Without it nobody would know whether a chamber burns well.",
+  "why_this_design": "One cooling channel is left out at this place, so the hole does not cut into one.",
+  "rejected": [
+   {
+    "option": "Measuring in the fuel pipe",
+    "why_not": "It shows a problem in the chamber too late."
+   }
+  ],
+  "material_why": "Stainless steel does not rust and seals well.",
+  "dimensions": {
+   "tap_bore_mm": 1.2
+  },
+  "conditions_wanted": [
+   "pressure"
+  ],
+  "assembly": {
+   "order": 6,
+   "arrives_from": "local radial",
+   "seats_on": [
+    "jacket"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "tsensor": {
+  "match": "^chambers_tsensor_\\d\\d$",
+  "purpose": "Shows how hot the copper wall is.",
+  "how_it_fits": "Its tip rests in a small pocket in the lining. Without it a blocked channel would go unnoticed.",
+  "why_this_design": "The tip stops short of the hot surface, in a place where one channel is left out.",
+  "rejected": [
+   {
+    "option": "Measuring only the hydrogen outlet",
+    "why_not": "It gives an average and hides one hot spot."
+   }
+  ],
+  "material_why": "Bronze carries heat well to the sensor tip.",
+  "dimensions": {
+   "tip_diameter_mm": 2.0
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 7,
+   "arrives_from": "local radial",
+   "seats_on": [
+    "jacket"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "line": {
+  "match": "^chambers_line_\\d\\d$",
+  "purpose": "Lets the pressures at both ends of the cooling jacket be compared.",
+  "how_it_fits": "Runs from the collector to the inlet manifold along the jacket. Without it a slow blockage would be hard to notice.",
+  "why_this_design": "It bends gently past the hoops, so it can stretch when the jacket gets warm.",
+  "rejected": [
+   {
+    "option": "Two separate gauges",
+    "why_not": "Twice as many cables and sensors for one answer."
+   }
+  ],
+  "material_why": "Stainless steel tube bends easily and does not rust.",
+  "dimensions": {
+   "outside_diameter_mm": 4.4,
+   "bore_mm": 2.0
+  },
+  "conditions_wanted": [
+   "pressure"
+  ],
+  "assembly": {
+   "order": 8,
+   "arrives_from": "local radial",
+   "seats_on": [
+    "collector",
+    "coldring"
+   ],
+   "bench": "chamber"
+  }
+ },
+ "bolt": {
+  "match": "^chambers_bolt_\\d\\d_\\d\\d$",
+  "purpose": "Holds a chamber against the thrust ring.",
+  "how_it_fits": "Goes from the rear through both flanges into the thrust ring. Without the twelve bolts the chamber pressure would open the joint.",
+  "why_this_design": "They go in from the rear, where a long tool has room between the chambers.",
+  "rejected": [
+   {
+    "option": "Bolts from the front",
+    "why_not": "The injector pipes would block the tool."
+   }
+  ],
+  "material_why": "This steel keeps its grip when it gets warm.",
+  "dimensions": {
+   "diameter_mm": 6,
+   "count": 12,
+   "circle_radius_mm": 73.0
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 21,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "jacket"
+   ],
+   "bench": ""
+  }
+ },
+ "skirt": {
+  "match": "^chambers_skirt_\\d\\d$",
+  "purpose": "Speeds the gas up before it reaches the plug.",
+  "how_it_fits": "Clamped behind the cooled chamber. Without it much of the push of the hot gas would be lost.",
+  "why_this_design": "It is short, because the central plug does the rest of the work. Three hoops keep the thin wall round.",
+  "rejected": [
+   {
+    "option": "A long bell",
+    "why_not": "It would be heavy, and the plug already guides the gas."
+   },
+   {
+    "option": "Cooling channels to the very end",
+    "why_not": "More hydrogen and weight; the gas is less fierce here."
+   }
+  ],
+  "material_why": "This nickel alloy stands high heat without cooling; its colours in our picture come from a heat estimate.",
+  "dimensions": {
+   "wall_mm": 2.0,
+   "throat_bore_mm": 48.0,
+   "exit_bore_mm": 96.0
+  },
+  "conditions_wanted": [
+   "temperature",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 30,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "jacket",
+    "liner"
+   ],
+   "bench": ""
+  }
+ },
+ "band": {
+  "match": "^chambers_band[AB]_\\d\\d$",
+  "purpose": "Clamps the nozzle to the chamber.",
+  "how_it_fits": "Two halves grip the slanted edges of both flanges. Without them the nozzle would be blown off.",
+  "why_this_design": "Two screws replace a ring of bolts, so the nozzle can be changed quickly.",
+  "rejected": [
+   {
+    "option": "A ring of small bolts",
+    "why_not": "The bolt heads would leave less room between the chamber and the plug."
+   }
+  ],
+  "material_why": "Stainless steel is tough and stands the warmth.",
+  "dimensions": {
+   "count": 2,
+   "screws": 2
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 31,
+   "arrives_from": "local radial",
+   "seats_on": [
+    "skirt",
+    "jacket"
+   ],
+   "bench": ""
+  }
+ },
+ "coolclip": {
+  "match": "^chambers_coolclip_\\d\\d$",
+  "purpose": "Holds the cooling ring in place.",
+  "how_it_fits": "Joins the cooling ring to the inlet manifold of each chamber. Without it the ring would hang on its thin branches.",
+  "why_this_design": "A slim arm with a curved seat fits the ring closely.",
+  "rejected": [
+   {
+    "option": "Clamps on the outer frame",
+    "why_not": "No frame passes near the ring."
+   }
+  ],
+  "material_why": "Titanium is light and lets little heat through.",
+  "dimensions": {
+   "count": 12
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 26,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "coldring"
+   ],
+   "bench": ""
+  }
+ },
+ "bracket": {
+  "match": "^chambers_bracket_\\d\\d$",
+  "purpose": "Carries three heavy rings.",
+  "how_it_fits": "Stands on the front of the thrust ring between two chambers. Without it the injectors would have to carry the rings.",
+  "why_this_design": "The curved seats are open to the front, so each ring is simply laid in. Large windows save weight.",
+  "rejected": [
+   {
+    "option": "Closed clamps round each ring",
+    "why_not": "The rings could then not be laid in one after another."
+   }
+  ],
+  "material_why": "Titanium gives stiffness with little weight.",
+  "dimensions": {
+   "thickness_mm": 5.0,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 20,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "thrust_ring"
+   ],
+   "bench": ""
+  }
+ },
+ "ring_air": {
+  "match": "^chambers_ring_air$",
+  "purpose": "Shares compressed air between the twelve chambers.",
+  "how_it_fits": "Its twelve branches are welded on first; then the whole ring is laid in place. Without it every chamber would need its own long pipe.",
+  "why_this_design": "A full circle feeds each branch from two sides, so all chambers get nearly the same flow.",
+  "rejected": [
+   {
+    "option": "Twelve separate pipes",
+    "why_not": "They would not fit between the struts and the bypass ducts."
+   }
+  ],
+  "material_why": "The compressed air is hot, so titanium, our first choice, would weaken; nickel alloy does not.",
+  "dimensions": {
+   "wall_mm": 2.5,
+   "outside_radius_mm": 32.0,
+   "ring_radius_mm": 250.0,
+   "count": 1
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 22,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "bracket"
+   ],
+   "bench": "air ring with branches"
+  }
+ },
+ "branch_air": {
+  "match": "^chambers_branch_air_\\d\\d$",
+  "purpose": "Leads compressed air from the ring into one chamber.",
+  "how_it_fits": "Welded to the ring at one end and to the chamber at the other. Without it that chamber would stay without compressed air.",
+  "why_this_design": "It leaves the ring at a slant and widens at its root, so the flow turns gently.",
+  "rejected": [
+   {
+    "option": "A straight pipe with a sharp T joint",
+    "why_not": "The flow would tear off the wall and the joint would crack sooner."
+   },
+   {
+    "option": "Small bolted flanges",
+    "why_not": "Their screws point another way than the ring moves in, so the ring could not be fitted in one go."
+   }
+  ],
+  "material_why": "The compressed air is hot, so titanium, our first choice, would weaken; nickel alloy does not.",
+  "dimensions": {
+   "wall_mm": 2.0,
+   "bore_mm": 39.0,
+   "root_radius_mm": 23.5,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "speed"
+  ],
+  "assembly": {
+   "order": 22,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [],
+   "bench": "air ring with branches"
+  }
+ },
+ "ring_fuelgas": {
+  "match": "^chambers_ring_fuelgas$",
+  "purpose": "Shares hydrogen-rich gas between the twelve chambers.",
+  "how_it_fits": "Its twelve branches are welded on first; then the whole ring is laid in place. Without it every chamber would need its own long pipe.",
+  "why_this_design": "A full circle feeds each branch from two sides, so all chambers get nearly the same flow.",
+  "rejected": [
+   {
+    "option": "Twelve separate pipes",
+    "why_not": "They would not fit between the struts and the bypass ducts."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength in hot gas.",
+  "dimensions": {
+   "wall_mm": 2.5,
+   "outside_radius_mm": 34.0,
+   "ring_radius_mm": 425.0,
+   "count": 1
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 23,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "bracket"
+   ],
+   "bench": "fuel gas ring with branches"
+  }
+ },
+ "branch_fuelgas": {
+  "match": "^chambers_branch_fuelgas_\\d\\d$",
+  "purpose": "Leads hydrogen-rich gas from the ring into one chamber.",
+  "how_it_fits": "Welded to the ring at one end and to the chamber at the other. Without it that chamber would stay without hydrogen-rich gas.",
+  "why_this_design": "It leaves the ring at a slant and widens at its root, so the flow turns gently. Its folds bend when the pipe gets hot and grows.",
+  "rejected": [
+   {
+    "option": "A straight pipe with a sharp T joint",
+    "why_not": "The flow would tear off the wall and the joint would crack sooner."
+   },
+   {
+    "option": "Small bolted flanges",
+    "why_not": "Their screws point another way than the ring moves in, so the ring could not be fitted in one go."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength in hot gas.",
+  "dimensions": {
+   "wall_mm": 1.8,
+   "bore_mm": 23.0,
+   "root_radius_mm": 17.0,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "speed"
+  ],
+  "assembly": {
+   "order": 23,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [],
+   "bench": "fuel gas ring with branches"
+  }
+ },
+ "ring_lox": {
+  "match": "^chambers_ring_lox$",
+  "purpose": "Shares oxygen between the twelve chambers.",
+  "how_it_fits": "Its twelve branches are welded on first; then the whole ring is laid in place. Without it every chamber would need its own long pipe.",
+  "why_this_design": "A full circle feeds each branch from two sides, so all chambers get nearly the same flow.",
+  "rejected": [
+   {
+    "option": "Twelve separate pipes",
+    "why_not": "They would not fit between the struts and the bypass ducts."
+   }
+  ],
+  "material_why": "Stainless steel is safe with cold oxygen and polishes well.",
+  "dimensions": {
+   "wall_mm": 2.5,
+   "outside_radius_mm": 26.0,
+   "ring_radius_mm": 365.0,
+   "count": 1
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 24,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "bracket"
+   ],
+   "bench": "oxygen ring with branches"
+  }
+ },
+ "branch_lox": {
+  "match": "^chambers_branch_lox_\\d\\d$",
+  "purpose": "Leads oxygen from the ring into one chamber.",
+  "how_it_fits": "Welded to the ring at one end and to the chamber at the other. Without it that chamber would stay without oxygen.",
+  "why_this_design": "It leaves the ring at a slant and widens at its root, so the flow turns gently.",
+  "rejected": [
+   {
+    "option": "A straight pipe with a sharp T joint",
+    "why_not": "The flow would tear off the wall and the joint would crack sooner."
+   },
+   {
+    "option": "Small bolted flanges",
+    "why_not": "Their screws point another way than the ring moves in, so the ring could not be fitted in one go."
+   }
+  ],
+  "material_why": "Stainless steel is safe with cold oxygen and polishes well.",
+  "dimensions": {
+   "wall_mm": 2.0,
+   "bore_mm": 15.0,
+   "root_radius_mm": 13.0,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "speed"
+  ],
+  "assembly": {
+   "order": 24,
+   "arrives_from": [
+    -1,
+    0,
+    0
+   ],
+   "seats_on": [],
+   "bench": "oxygen ring with branches"
+  }
+ },
+ "ring_coolant": {
+  "match": "^chambers_ring_coolant$",
+  "purpose": "Shares cooling hydrogen between the twelve chambers.",
+  "how_it_fits": "Its twelve branches are welded on first; then the whole ring is laid in place. Without it every chamber would need its own long pipe.",
+  "why_this_design": "A full circle feeds each branch from two sides, so all chambers get nearly the same flow.",
+  "rejected": [
+   {
+    "option": "Twelve separate pipes",
+    "why_not": "They would not fit between the struts and the bypass ducts."
+   }
+  ],
+  "material_why": "Stainless steel copes with hydrogen and keeps its strength at this moderate heat.",
+  "dimensions": {
+   "wall_mm": 2.0,
+   "outside_radius_mm": 16.0,
+   "ring_radius_mm": 400.0,
+   "count": 1
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 25,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [
+    "coldring"
+   ],
+   "bench": "cooling hydrogen ring with branches"
+  }
+ },
+ "branch_coolant": {
+  "match": "^chambers_branch_coolant_\\d\\d$",
+  "purpose": "Leads cooling hydrogen from the ring into one chamber.",
+  "how_it_fits": "Welded to the ring at one end and to the chamber at the other. Without it that chamber would stay without cooling hydrogen.",
+  "why_this_design": "It leaves the ring at a slant and widens at its root, so the flow turns gently.",
+  "rejected": [
+   {
+    "option": "A straight pipe with a sharp T joint",
+    "why_not": "The flow would tear off the wall and the joint would crack sooner."
+   },
+   {
+    "option": "Small bolted flanges",
+    "why_not": "Their screws point another way than the ring moves in, so the ring could not be fitted in one go."
+   }
+  ],
+  "material_why": "Stainless steel copes with hydrogen and keeps its strength at this moderate heat.",
+  "dimensions": {
+   "wall_mm": 1.8,
+   "bore_mm": 11.0,
+   "root_radius_mm": 9.0,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "speed"
+  ],
+  "assembly": {
+   "order": 25,
+   "arrives_from": [
+    1,
+    0,
+    0
+   ],
+   "seats_on": [],
+   "bench": "cooling hydrogen ring with branches"
+  }
+ }
+}

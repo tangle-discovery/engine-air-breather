@@ -1,0 +1,627 @@
+{
+ "label": "lines",
+ "step_mm": 1.0,
+ "lines": 1680912,
+ "crossings": 3568626,
+ "stretches": 3143652,
+ "odd_lines": 0,
+ "chains": [
+  {
+   "fluid": "air",
+   "segment": "lines: air pipe 1",
+   "probes": [
+    "AIR_OUT_0",
+    "AIR_IN_0"
+   ],
+   "ok": true,
+   "region": 1920078,
+   "volume_cm3": 463.3
+  },
+  {
+   "fluid": "air",
+   "segment": "lines: air pipe 2",
+   "probes": [
+    "AIR_OUT_1",
+    "AIR_IN_1"
+   ],
+   "ok": true,
+   "region": 1669353,
+   "volume_cm3": 463.7
+  },
+  {
+   "fluid": "air",
+   "segment": "lines: air pipe 3",
+   "probes": [
+    "AIR_OUT_2",
+    "AIR_IN_2"
+   ],
+   "ok": true,
+   "region": 1100031,
+   "volume_cm3": 463.6
+  },
+  {
+   "fluid": "air",
+   "segment": "lines: air pipe 4",
+   "probes": [
+    "AIR_OUT_3",
+    "AIR_IN_3"
+   ],
+   "ok": true,
+   "region": 853757,
+   "volume_cm3": 463.3
+  },
+  {
+   "fluid": "air",
+   "segment": "lines: air pipe 5",
+   "probes": [
+    "AIR_OUT_4",
+    "AIR_IN_4"
+   ],
+   "ok": true,
+   "region": 1099509,
+   "volume_cm3": 463.7
+  },
+  {
+   "fluid": "air",
+   "segment": "lines: air pipe 6",
+   "probes": [
+    "AIR_OUT_5",
+    "AIR_IN_5"
+   ],
+   "ok": true,
+   "region": 1668951,
+   "volume_cm3": 463.6
+  },
+  {
+   "fluid": "helium",
+   "segment": "lines: cooler to heater",
+   "probes": [
+    "HE_HOT_OUT",
+    "HTR_HE_IN"
+   ],
+   "ok": true,
+   "region": 1341709,
+   "volume_cm3": 240.5
+  },
+  {
+   "fluid": "helium",
+   "segment": "lines: heater to turbine",
+   "probes": [
+    "HTR_HE_OUT",
+    "TURB_HE_IN"
+   ],
+   "ok": true,
+   "region": 1343452,
+   "volume_cm3": 377.4
+  },
+  {
+   "fluid": "helium",
+   "segment": "lines: turbine to exchanger B",
+   "probes": [
+    "TURB_HE_OUT",
+    "HXB_HE_IN"
+   ],
+   "ok": true,
+   "region": 1897028,
+   "volume_cm3": 375.9
+  },
+  {
+   "fluid": "helium",
+   "segment": "lines: exchanger B to A",
+   "probes": [
+    "HXB_HE_OUT",
+    "HXA_HE_IN"
+   ],
+   "ok": true,
+   "region": 1365701,
+   "volume_cm3": 2394.9
+  },
+  {
+   "fluid": "helium",
+   "segment": "lines: exchanger A to circulator",
+   "probes": [
+    "HXA_HE_OUT",
+    "CIRC_IN"
+   ],
+   "ok": true,
+   "region": 257321,
+   "volume_cm3": 1903.1
+  },
+  {
+   "fluid": "helium",
+   "segment": "lines: circulator to cooler",
+   "probes": [
+    "CIRC_OUT",
+    "HE_COLD_IN"
+   ],
+   "ok": true,
+   "region": 743967,
+   "volume_cm3": 201.9
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "lines: tank to pump",
+   "probes": [
+    "H2_TANK",
+    "H2_PUMP_IN"
+   ],
+   "ok": false,
+   "region": 0,
+   "volume_cm3": 1790315.4
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "lines: pump to exchanger A",
+   "probes": [
+    "H2_PUMP_OUT",
+    "HXA_H2_IN"
+   ],
+   "ok": true,
+   "region": 1407436,
+   "volume_cm3": 1839.7
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "lines: exchanger A to B",
+   "probes": [
+    "HXA_H2_OUT",
+    "HXB_H2_IN"
+   ],
+   "ok": true,
+   "region": 1401106,
+   "volume_cm3": 867.2
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "lines: exchanger B to turbines and cooling",
+   "probes": [
+    "HXB_H2_OUT",
+    "H2_TURB_IN",
+    "LOX_TURB_IN",
+    "COOL_RING_IN",
+    "PLUG_H2_IN",
+    "BYPFUEL_0",
+    "BYPFUEL_1",
+    "BYPFUEL_2",
+    "BYPFUEL_3",
+    "BYPFUEL_4",
+    "BYPFUEL_5"
+   ],
+   "ok": true,
+   "region": 0,
+   "volume_cm3": 1790315.4
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "lines: turbines to heater",
+   "probes": [
+    "H2_TURB_OUT",
+    "LOX_TURB_OUT",
+    "HTR_H2_IN"
+   ],
+   "ok": true,
+   "region": 249476,
+   "volume_cm3": 3103.7
+  },
+  {
+   "fluid": "oxygen",
+   "segment": "lines: tank to pump",
+   "probes": [
+    "LOX_TANK",
+    "LOX_PUMP_IN"
+   ],
+   "ok": true,
+   "region": 0,
+   "volume_cm3": 1790315.4
+  },
+  {
+   "fluid": "oxygen",
+   "segment": "lines: pump to ring and heater",
+   "probes": [
+    "LOX_PUMP_OUT",
+    "LOX_RING_IN",
+    "HTR_LOX_IN"
+   ],
+   "ok": true,
+   "region": 0,
+   "volume_cm3": 1790315.4
+  },
+  {
+   "fluid": "gas",
+   "segment": "lines: heater to fuel ring",
+   "probes": [
+    "HTR_GAS_OUT",
+    "FUEL_RING_IN"
+   ],
+   "ok": true,
+   "region": 1361769,
+   "volume_cm3": 157.7
+  }
+ ],
+ "problems": [
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "lines: tank to pump",
+   "probe": "H2_TANK",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2588.8,
+     583.9,
+     288.3
+    ],
+    "opening_mm": "about 2.0",
+    "where": "x=2589 r=651 t=26 deg",
+    "nearest_parts": [
+     "lines_h2_inlet_bellows (0.82 mm)",
+     "lines_h2_inlet_cap (10.18 mm)",
+     "lines_h2_inlet_tie_3 (21.33 mm)"
+    ],
+    "route": [
+     [
+      2600.0,
+      593.9,
+      343.3
+     ],
+     [
+      2528.9,
+      364.9,
+      286.3
+     ],
+     [
+      2528.9,
+      40.9,
+      286.3
+     ],
+     [
+      2528.9,
+      -283.1,
+      286.3
+     ],
+     [
+      2528.8,
+      -608.1,
+      286.3
+     ],
+     [
+      2528.8,
+      -648.1,
+      2.3
+     ],
+     [
+      2528.8,
+      -648.1,
+      -321.7
+     ],
+     [
+      2528.8,
+      -648.1,
+      -645.7
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "lines: tank to pump",
+   "probe": "H2_TANK",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2611.2,
+     583.9,
+     288.3
+    ],
+    "opening_mm": "about 2.0",
+    "where": "x=2611 r=651 t=26 deg",
+    "nearest_parts": [
+     "lines_h2_inlet_bellows (0.82 mm)",
+     "lines_h2_inlet_cap (10.18 mm)",
+     "lines_h2_inlet_tie_3 (21.33 mm)"
+    ],
+    "route": [
+     [
+      2600.0,
+      593.9,
+      343.3
+     ],
+     [
+      2528.9,
+      385.9,
+      286.3
+     ],
+     [
+      2528.9,
+      57.9,
+      286.3
+     ],
+     [
+      2528.9,
+      -270.1,
+      286.3
+     ],
+     [
+      2528.8,
+      -597.1,
+      286.3
+     ],
+     [
+      2528.8,
+      -648.1,
+      9.3
+     ],
+     [
+      2528.8,
+      -648.1,
+      -318.7
+     ],
+     [
+      2528.8,
+      -648.1,
+      -645.7
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "lines: tank to pump",
+   "probe": "H2_TANK",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2585.9,
+     588.9,
+     292.3
+    ],
+    "opening_mm": "about 2.0",
+    "where": "x=2586 r=657 t=26 deg",
+    "nearest_parts": [
+     "lines_h2_inlet_bellows (0.8 mm)",
+     "lines_h2_inlet_cap (16.37 mm)",
+     "lines_h2_inlet_tank_flange (21.9 mm)",
+     "lines_h2_inlet_tie_3 (23.55 mm)"
+    ],
+    "route": [
+     [
+      2600.0,
+      593.9,
+      343.3
+     ],
+     [
+      2527.9,
+      376.9,
+      292.3
+     ],
+     [
+      2527.9,
+      49.9,
+      292.3
+     ],
+     [
+      2527.9,
+      -277.1,
+      292.3
+     ],
+     [
+      2527.9,
+      -605.1,
+      292.3
+     ],
+     [
+      2527.9,
+      -648.1,
+      8.3
+     ],
+     [
+      2527.9,
+      -648.1,
+      -318.7
+     ],
+     [
+      2527.9,
+      -648.1,
+      -645.7
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "lines: tank to pump",
+   "probe": "H2_TANK",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2614.1,
+     588.9,
+     292.3
+    ],
+    "opening_mm": "about 2.0",
+    "where": "x=2614 r=657 t=26 deg",
+    "nearest_parts": [
+     "lines_h2_inlet_bellows (0.8 mm)",
+     "lines_h2_inlet_cap (16.37 mm)",
+     "lines_h2_inlet_tank_flange (21.9 mm)",
+     "lines_h2_inlet_tie_3 (23.55 mm)"
+    ],
+    "route": [
+     [
+      2600.0,
+      593.9,
+      343.3
+     ],
+     [
+      2661.8,
+      406.9,
+      266.3
+     ],
+     [
+      2661.8,
+      58.9,
+      266.3
+     ],
+     [
+      2661.8,
+      -290.1,
+      266.3
+     ],
+     [
+      2530.5,
+      -515.1,
+      266.3
+     ],
+     [
+      2530.5,
+      -648.1,
+      50.3
+     ],
+     [
+      2530.5,
+      -648.1,
+      -297.7
+     ],
+     [
+      2530.5,
+      -648.1,
+      -645.7
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "lines: tank to pump",
+   "probe": "H2_TANK",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2596.5,
+     589.9,
+     290.3
+    ],
+    "opening_mm": "about 2.0",
+    "where": "x=2596 r=657 t=26 deg",
+    "nearest_parts": [
+     "lines_h2_inlet_bellows (0.89 mm)",
+     "lines_h2_inlet_cap (16.24 mm)",
+     "lines_h2_inlet_tie_3 (17.79 mm)",
+     "lines_h2_inlet_tank_flange (22.04 mm)"
+    ],
+    "route": [
+     [
+      2600.0,
+      593.9,
+      343.3
+     ],
+     [
+      2528.4,
+      366.9,
+      288.3
+     ],
+     [
+      2528.4,
+      41.9,
+      288.3
+     ],
+     [
+      2528.4,
+      -283.1,
+      288.3
+     ],
+     [
+      2528.4,
+      -608.1,
+      288.3
+     ],
+     [
+      2528.4,
+      -648.1,
+      3.3
+     ],
+     [
+      2528.4,
+      -648.1,
+      -321.7
+     ],
+     [
+      2528.4,
+      -648.1,
+      -645.7
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "more",
+   "text": "still joined after 5 holes were closed: hydrogen (lines: tank to pump) with outside"
+  }
+ ],
+ "passed": false,
+ "linked_by_hand": [],
+ "seconds": 134.4,
+ "peak_MB": 531,
+ "modules": [
+  "lines"
+ ],
+ "parts": 433,
+ "virtual_plugs": [
+  "_cap_AIR_IN_0",
+  "_cap_AIR_IN_1",
+  "_cap_AIR_IN_2",
+  "_cap_AIR_IN_3",
+  "_cap_AIR_IN_4",
+  "_cap_AIR_IN_5",
+  "_cap_AIR_OUT_0",
+  "_cap_AIR_OUT_1",
+  "_cap_AIR_OUT_2",
+  "_cap_AIR_OUT_3",
+  "_cap_AIR_OUT_4",
+  "_cap_AIR_OUT_5",
+  "_cap_BYPFUEL_0",
+  "_cap_BYPFUEL_1",
+  "_cap_BYPFUEL_2",
+  "_cap_BYPFUEL_3",
+  "_cap_BYPFUEL_4",
+  "_cap_BYPFUEL_5",
+  "_cap_CIRC_IN",
+  "_cap_CIRC_OUT",
+  "_cap_COOL_RING_IN",
+  "_cap_FUEL_RING_IN",
+  "_cap_H2_PUMP_IN",
+  "_cap_H2_PUMP_OUT",
+  "_cap_H2_TANK",
+  "_cap_H2_TURB_IN",
+  "_cap_H2_TURB_OUT",
+  "_cap_HE_COLD_IN",
+  "_cap_HE_HOT_OUT",
+  "_cap_HTR_GAS_OUT",
+  "_cap_HTR_H2_IN",
+  "_cap_HTR_HE_IN",
+  "_cap_HTR_HE_OUT",
+  "_cap_HTR_LOX_IN",
+  "_cap_HXA_H2_IN",
+  "_cap_HXA_H2_OUT",
+  "_cap_HXA_HE_IN",
+  "_cap_HXA_HE_OUT",
+  "_cap_HXB_H2_IN",
+  "_cap_HXB_H2_OUT",
+  "_cap_HXB_HE_IN",
+  "_cap_HXB_HE_OUT",
+  "_cap_LOX_PUMP_IN",
+  "_cap_LOX_PUMP_OUT",
+  "_cap_LOX_RING_IN",
+  "_cap_LOX_TANK",
+  "_cap_LOX_TURB_IN",
+  "_cap_LOX_TURB_OUT",
+  "_cap_PLUG_H2_IN",
+  "_cap_TURB_HE_IN",
+  "_cap_TURB_HE_OUT"
+ ],
+ "left_out": []
+}

@@ -1,0 +1,1054 @@
+{
+ "air pipe front": {
+  "match": "^lines_air_\\d_front$",
+  "purpose": "Takes squeezed air from the compressor to its shut-off valve.",
+  "how_it_fits": "Butt-welded to a compressor outlet in front and to the valve ring behind; without it the chambers get no air.",
+  "why_this_design": "A gentle slope instead of two sharp corners, because the chamber ring sits further out than the compressor outlet.",
+  "rejected": [
+   {
+    "option": "one straight pipe",
+    "why_not": "the two ends are not at the same distance from the axis"
+   }
+  ],
+  "material_why": "This nickel alloy keeps its strength when hot and welds without cracking.",
+  "dimensions": {
+   "wall_mm": 2,
+   "bore_mm": 50,
+   "count": 6
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 1,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "core"
+   ],
+   "bench": ""
+  }
+ },
+ "air valve body": {
+  "match": "^lines_air_\\d_valve$",
+  "purpose": "The ring in which the air disc turns.",
+  "how_it_fits": "Sits between the front air pipe and the bellows and carries the gearbox.",
+  "why_this_design": "A short ring fits in the short space between compressor and chambers.",
+  "rejected": [
+   {
+    "option": "poppet valve",
+    "why_not": "it would make the air turn twice and needs far more length"
+   }
+  ],
+  "material_why": "Nickel alloy, because the squeezed air is hot: titanium would be lighter but weakens at this heat.",
+  "dimensions": {
+   "bore_mm": 50,
+   "length_mm": 46,
+   "count": 6
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 2,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "lines_air_1_front"
+   ],
+   "bench": "air valve"
+  }
+ },
+ "air valve moving parts": {
+  "match": "^lines_air_\\d_(disc|shaft|gear|pinion)$",
+  "purpose": "Turn the air on and off.",
+  "how_it_fits": "The disc sits on the shaft, the shaft in two bronze bearings, and the gears join shaft and motor.",
+  "why_this_design": "A thin disc on a shaft leaves the pipe almost open when it stands edge-on.",
+  "rejected": [
+   {
+    "option": "sliding gate",
+    "why_not": "it needs a pocket as large as the pipe beside it"
+   }
+  ],
+  "material_why": "Hard, smooth metals where parts turn or touch; a heat-proof nickel alloy for the disc in the air stream.",
+  "dimensions": {
+   "disc_radius_mm": 24.6,
+   "clearance_mm": 0.4,
+   "shaft_diameter_mm": 8,
+   "count": 6
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 3,
+   "arrives_from": "local +z",
+   "seats_on": [
+    "lines_air_1_valve"
+   ],
+   "bench": "air valve"
+  }
+ },
+ "air valve bearings and seal": {
+  "match": "^lines_air_\\d_(bush_\\d|seal)$",
+  "purpose": "Let the shaft turn freely and keep hot air inside.",
+  "how_it_fits": "Pressed into the valve ring round the shaft.",
+  "why_this_design": "Plain sleeves are small and need no oil supply.",
+  "rejected": [
+   {
+    "option": "ball bearings",
+    "why_not": "too large for this thin ring, and the shaft only makes quarter turns"
+   }
+  ],
+  "material_why": "Graphite slides without oil and stands the hot air; a plastic seal or a bronze sleeve would not.",
+  "dimensions": {
+   "bore_mm": 8,
+   "count": 6
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 4,
+   "arrives_from": "local +z",
+   "seats_on": [
+    "lines_air_1_valve"
+   ],
+   "bench": "air valve"
+  }
+ },
+ "air valve drive": {
+  "match": "^lines_air_\\d_(gearbox|motor)$",
+  "purpose": "Turns the valve shaft when the controller asks for it.",
+  "how_it_fits": "The gearbox covers the gears and is screwed to the plate on the valve ring; the motor stands on top.",
+  "why_this_design": "Electric drive, because six small gas lines would not fit between the pods.",
+  "rejected": [
+   {
+    "option": "gas-driven piston",
+    "why_not": "every valve would need its own gas line in a very tight space"
+   }
+  ],
+  "material_why": "Hard-coated aluminium for the box, steel for the motor shell.",
+  "dimensions": {
+   "count": 6
+  },
+  "conditions_wanted": [
+   "speed",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 5,
+   "arrives_from": "local +z",
+   "seats_on": [
+    "lines_air_1_valve"
+   ],
+   "bench": "air valve"
+  }
+ },
+ "air bellows": {
+  "match": "^lines_air_\\d_(bellows|braid)$",
+  "purpose": "Take up small movements between compressor and chambers.",
+  "how_it_fits": "Between the valve ring and the rear air pipe; without them heat growth would crack the pipes.",
+  "why_this_design": "Thin folds bend easily; the woven sleeve stops them from bulging.",
+  "rejected": [
+   {
+    "option": "rigid pipe",
+    "why_not": "both ends are fixed to parts that grow by different amounts"
+   }
+  ],
+  "material_why": "Strong nickel alloy for the folds, steel wire for the sleeve.",
+  "dimensions": {
+   "wall_mm": 0.9,
+   "bore_mm": 50,
+   "folds": 5,
+   "length_mm": 42,
+   "count": 6
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 6,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "lines_air_1_valve"
+   ],
+   "bench": ""
+  }
+ },
+ "air pipe rear": {
+  "match": "^lines_air_\\d_rear$",
+  "purpose": "Brings the air into the ring round the chambers.",
+  "how_it_fits": "Welded to the bellows in front and to the air ring behind.",
+  "why_this_design": "Ends parallel to the axis so that it meets the ring squarely; one closed boss is ready for a pressure sensor.",
+  "rejected": [
+   {
+    "option": "flanged end",
+    "why_not": "there is no room for a spanner between the pods and the ring"
+   }
+  ],
+  "material_why": "This nickel alloy keeps its strength when hot and welds without cracking.",
+  "dimensions": {
+   "wall_mm": 2,
+   "bore_mm": 50,
+   "count": 6
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 7,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "chambers_ring_air"
+   ],
+   "bench": ""
+  }
+ },
+ "helium couplings": {
+  "match": "^lines_he_(hot|cold)_link_(flange_\\d|bellows)$",
+  "purpose": "Join the cooler to the heater, and the helium pump to the cooler.",
+  "how_it_fits": "Each fills the gap between two fixed flanges; without the folds the bolts would carry all heat growth.",
+  "why_this_design": "Two flanges and three folds: everything that fits in the space.",
+  "rejected": [
+   {
+    "option": "plain spacer ring",
+    "why_not": "it would leave no give between two fixed bodies"
+   },
+   {
+    "option": "longer bellows",
+    "why_not": "the gap is fixed by the pod and the cooler wall"
+   }
+  ],
+  "material_why": "This nickel alloy keeps its strength when hot and welds without cracking.",
+  "dimensions": {
+   "bore_mm": 70,
+   "gap_mm": 60.0,
+   "wall_mm": 0.9,
+   "folds": 3
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 8,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "cooler",
+    "heat"
+   ],
+   "bench": ""
+  }
+ },
+ "hot helium drops": {
+  "match": "^lines_he_drop_\\d(_braid)?$",
+  "purpose": "Lead very hot helium into and out of the turbine.",
+  "how_it_fits": "Welded between turbine and pod; without them the turbine would be pulled sideways as it warms up.",
+  "why_this_design": "The shortest possible path, all of it flexible.",
+  "rejected": [
+   {
+    "option": "long bend outside the pods",
+    "why_not": "it would lose heat and pressure on the way to the turbine"
+   }
+  ],
+  "material_why": "Nickel alloy, because this is the hottest helium in the engine.",
+  "dimensions": {
+   "bore_mm": 70,
+   "length_mm": 85,
+   "folds": 6,
+   "wall_mm": 0.9,
+   "count": 2
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 9,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "core",
+    "heat"
+   ],
+   "bench": ""
+  }
+ },
+ "helium cross pipe": {
+  "match": "^lines_he_ba$",
+  "purpose": "Carries helium from exchanger B to exchanger A.",
+  "how_it_fits": "Bolted to both exchangers and held on two struts; it passes just outside an air duct.",
+  "why_this_design": "One steady arc with a flange at each end, so it can be lifted off sideways.",
+  "rejected": [
+   {
+    "option": "straight pipe between the pods",
+    "why_not": "an air duct lies between them"
+   }
+  ],
+  "material_why": "This nickel alloy keeps its strength when hot and welds without cracking.",
+  "dimensions": {
+   "wall_mm": 3.0,
+   "bore_mm": 64.0,
+   "length_mm": 772
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 10,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "heat"
+   ],
+   "bench": ""
+  }
+ },
+ "helium return pipe": {
+  "match": "^lines_he_ac$",
+  "purpose": "Brings cool helium back to the pump.",
+  "how_it_fits": "Bolted to exchanger A and to the helium pump; it swings forward where the air duct is lower.",
+  "why_this_design": "The forward swing keeps it inside the engine's outer limit.",
+  "rejected": [
+   {
+    "option": "straight arc at the port position",
+    "why_not": "the duct has already swept outward there and the pipe would stick out"
+   }
+  ],
+  "material_why": "Stainless steel stays tough when it is very cold and welds well.",
+  "dimensions": {
+   "wall_mm": 3.0,
+   "bore_mm": 56.0,
+   "length_mm": 806
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 11,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "heat",
+    "pumps"
+   ],
+   "bench": ""
+  }
+ },
+ "plug cooling pipe": {
+  "match": "^lines_plug$",
+  "purpose": "Brings hydrogen to the walls of the central plug.",
+  "how_it_fits": "Runs inward behind exchanger B, then backward beside a core link.",
+  "why_this_design": "It goes inward beside the exchanger, not behind it, because the gap between exchanger and oxygen ring is narrower than the pipe.",
+  "rejected": [
+   {
+    "option": "straight inward at the port angle",
+    "why_not": "a check found it cutting into the exchanger and a core link"
+   }
+  ],
+  "material_why": "This nickel alloy keeps its strength when hot and welds without cracking.",
+  "dimensions": {
+   "wall_mm": 3.0,
+   "bore_mm": 30.0,
+   "length_mm": 615
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 12,
+   "arrives_from": "local -x, before the chamber rings go on",
+   "seats_on": [
+    "thrust",
+    "lines_sup"
+   ],
+   "bench": ""
+  }
+ },
+ "main oxygen pipe": {
+  "match": "^lines_lox[12]$",
+  "purpose": "Carries oxygen from the pump to the ring that feeds the chambers.",
+  "how_it_fits": "Broken by the main valve in the middle; it dives inward behind the pump.",
+  "why_this_design": "Polished and bare, with few joints, because oxygen systems must be clean.",
+  "rejected": [
+   {
+    "option": "path between pump and duct",
+    "why_not": "a strut leaves too little space there"
+   }
+  ],
+  "material_why": "Stainless steel stays tough when it is very cold and welds well.",
+  "dimensions": {
+   "wall_mm": 3.0,
+   "bore_mm": 38.0,
+   "length_mm": 264
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 13,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "pumps",
+    "chambers"
+   ],
+   "bench": ""
+  }
+ },
+ "poppet valve bodies": {
+  "match": "^lines_(fuel|lox)_valve_(body|bonnet)$",
+  "purpose": "Hold the main valves and lead the flow through the seat.",
+  "how_it_fits": "Welded into the pipe; the cover is bolted on top and carries the stem.",
+  "why_this_design": "The flow rises through a round seat, so the pressure is spread evenly round the head.",
+  "rejected": [
+   {
+    "option": "ball valve",
+    "why_not": "a poppet opens more gently and seals on one simple ring"
+   },
+   {
+    "option": "butterfly",
+    "why_not": "it always leaves a disc in the way and leaks more"
+   }
+  ],
+  "material_why": "Light aluminium alloy for cold hydrogen; nickel alloy for oxygen because it is hard to set alight.",
+  "dimensions": {
+   "bore_mm": 40,
+   "bolts": 6,
+   "count": 2
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 14,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "lines_h2_main1",
+    "lines_lox1"
+   ],
+   "bench": "main valve"
+  }
+ },
+ "poppet valve trim": {
+  "match": "^lines_(fuel|lox)_valve_(seat|poppet|bush|bellows)$",
+  "purpose": "Open and close the main flow.",
+  "how_it_fits": "The head lifts off its ring; the guide keeps it straight and the folds seal the stem.",
+  "why_this_design": "Folds seal the stem without rubbing.",
+  "rejected": [
+   {
+    "option": "rubbing stem seal only",
+    "why_not": "it would get hard and leak in the cold"
+   }
+  ],
+  "material_why": "Bronze seat and guide against a titanium stem: soft against hard, so they do not seize.",
+  "dimensions": {
+   "seat_bore_mm": 37,
+   "stem_diameter_mm": 12,
+   "lift_shown_mm": 5.5,
+   "count": 2
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 15,
+   "arrives_from": "local +z",
+   "seats_on": [
+    "lines_fuel_valve_body"
+   ],
+   "bench": "main valve"
+  }
+ },
+ "poppet valve actuator": {
+  "match": "^lines_(fuel|lox)_valve_(piston|piston_ring|cylinder|spring|cap|sensor)$",
+  "purpose": "Lift the valve head, and shut it again by spring.",
+  "how_it_fits": "The cylinder stands on the valve cover; the piston sits on the stem.",
+  "why_this_design": "The spring closes the valve if the gas pressure is lost.",
+  "rejected": [
+   {
+    "option": "electric motor",
+    "why_not": "it would stay where it is when the power fails"
+   }
+  ],
+  "material_why": "Coated aluminium cylinder, nickel alloy spring, slippery ring.",
+  "dimensions": {
+   "cylinder_bore_mm": 57.2,
+   "clearance_mm": 0.4,
+   "count": 2
+  },
+  "conditions_wanted": [
+   "pressure",
+   "load"
+  ],
+  "assembly": {
+   "order": 16,
+   "arrives_from": "local +z",
+   "seats_on": [
+    "lines_fuel_valve_bonnet"
+   ],
+   "bench": "main valve"
+  }
+ },
+ "ball valve shell": {
+  "match": "^lines_(h2|lox)_inlet_(body|cap)$",
+  "purpose": "Hold the drilled ball at the pump inlet.",
+  "how_it_fits": "Bolted straight onto the pump; without it the tank could not be shut off.",
+  "why_this_design": "Split across the ball, so the ball and both seats can be put in.",
+  "rejected": [
+   {
+    "option": "one-piece shell",
+    "why_not": "the ball could never get inside"
+   }
+  ],
+  "material_why": "Light aluminium alloy that stays tough when cold; titanium cap.",
+  "dimensions": {
+   "bore_mm": 76,
+   "joint_screws": 12,
+   "count": 2
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 17,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "pumps"
+   ],
+   "bench": "tank valve"
+  }
+ },
+ "ball and seats": {
+  "match": "^lines_(h2|lox)_inlet_(ball|seat_\\d)$",
+  "purpose": "Shut the tank off or leave a completely open hole.",
+  "how_it_fits": "The ball is held between two soft rings.",
+  "why_this_design": "Open, it is as wide as the pipe, so the pump inlet is not starved.",
+  "rejected": [
+   {
+    "option": "butterfly",
+    "why_not": "the disc would stir up the flow just before the pump"
+   }
+  ],
+  "material_why": "Polished steel ball on soft, slippery seats.",
+  "dimensions": {
+   "ball_radius_mm": 54.0,
+   "bore_mm": 76,
+   "count": 2
+  },
+  "conditions_wanted": [
+   "pressure",
+   "load"
+  ],
+  "assembly": {
+   "order": 18,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "lines_h2_inlet_body"
+   ],
+   "bench": "tank valve"
+  }
+ },
+ "ball valve actuator": {
+  "match": "^lines_(h2|lox)_inlet_(stem|bush|packing|housing|pinion|rack|end_\\d|spring_\\d|sensor)$",
+  "purpose": "Turn the ball by a quarter turn.",
+  "how_it_fits": "The stem fits a square slot in the ball; a toothed piston turns it.",
+  "why_this_design": "Lies flat beside the valve, because there is no height left under the outer limit.",
+  "rejected": [
+   {
+    "option": "tall cylinder with a crank",
+    "why_not": "it would stick out beyond the engine's outer limit"
+   }
+  ],
+  "material_why": "Bronze and steel where parts turn, coated aluminium for the housing.",
+  "dimensions": {
+   "cylinder_bore_mm": 41,
+   "stem_diameter_mm": 18,
+   "count": 2
+  },
+  "conditions_wanted": [
+   "load",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 19,
+   "arrives_from": "local +y",
+   "seats_on": [
+    "lines_h2_inlet_body"
+   ],
+   "bench": "tank valve"
+  }
+ },
+ "tank connection": {
+  "match": "^lines_(h2|lox)_inlet_(bellows|tank_flange|tie_\\d)$",
+  "purpose": "Connect the pipe from the vehicle's tank and let it move a little.",
+  "how_it_fits": "The folds sit on the valve cap; four rods stop them from being stretched.",
+  "why_this_design": "Folds with rods: free to bend, not free to grow longer.",
+  "rejected": [
+   {
+    "option": "rigid flange",
+    "why_not": "movement of the tank pipe would load the pump"
+   }
+  ],
+  "material_why": "Nickel alloy folds, titanium flange, steel rods.",
+  "dimensions": {
+   "bore_mm": 76,
+   "folds": 4,
+   "rods": 4,
+   "count": 2
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 20,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "lines_h2_inlet_cap"
+   ],
+   "bench": "tank valve"
+  }
+ },
+ "main hydrogen pipe": {
+  "match": "^lines_h2_main[12]$",
+  "purpose": "Carries hydrogen from the pump to the first heat exchanger.",
+  "how_it_fits": "Broken by the main fuel valve; crosses two air ducts and is held on a strut.",
+  "why_this_design": "One family with the other arcs, each in its own plane, so any one can be taken off.",
+  "rejected": [
+   {
+    "option": "route under the engine",
+    "why_not": "it is longer and crosses more pipes"
+   }
+  ],
+  "material_why": "Stainless steel stays tough when it is very cold and welds well.",
+  "dimensions": {
+   "wall_mm": 3.0,
+   "bore_mm": 40.0,
+   "length_mm": 614
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 21,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "pumps",
+    "heat"
+   ],
+   "bench": ""
+  }
+ },
+ "hydrogen cross pipe": {
+  "match": "^lines_h2_ab$",
+  "purpose": "Carries hydrogen between the two heat exchangers.",
+  "how_it_fits": "Bolted at both ends beside the helium pipe.",
+  "why_this_design": "Runs beside the helium pipe at a lower height.",
+  "rejected": [
+   {
+    "option": "pipe inside the pods",
+    "why_not": "it could not be reached for repair"
+   }
+  ],
+  "material_why": "Stainless steel stays tough when it is very cold and welds well.",
+  "dimensions": {
+   "wall_mm": 3.0,
+   "bore_mm": 40.0,
+   "length_mm": 731
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 22,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "heat"
+   ],
+   "bench": ""
+  }
+ },
+ "hydrogen manifold": {
+  "match": "^lines_sup[23]?$",
+  "purpose": "Shares warm hydrogen between two turbines, the chamber cooling, the plug and the bypass burners.",
+  "how_it_fits": "Three welded lengths with flanges at the exchanger and at both turbines.",
+  "why_this_design": "It gets thinner after the branches, and the branches leave at a slant, so the flow stays even.",
+  "rejected": [
+   {
+    "option": "separate pipes from the exchanger",
+    "why_not": "five flanges do not fit on one pod"
+   }
+  ],
+  "material_why": "This nickel alloy keeps its strength when hot and welds without cracking.",
+  "dimensions": {
+   "wall_mm": 3.0,
+   "bore_mm": 52.0,
+   "length_mm": 2062,
+   "end_bore_mm": 34.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 23,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "heat",
+    "pumps"
+   ],
+   "bench": ""
+  }
+ },
+ "turbine outlet pipes": {
+  "match": "^lines_exh_(h2|lox|m)$",
+  "purpose": "Join the flows from both pump turbines and lead them to the heater.",
+  "how_it_fits": "Two mirrored arcs meet over the heater and cross above the supply pipe, which dips under them.",
+  "why_this_design": "Equal arms, so neither turbine pushes against the other.",
+  "rejected": [
+   {
+    "option": "both pipes at one height",
+    "why_not": "they must cross the supply pipe somewhere"
+   }
+  ],
+  "material_why": "This nickel alloy keeps its strength when hot and welds without cracking.",
+  "dimensions": {
+   "wall_mm": 3.0,
+   "bore_mm": 48.0,
+   "length_mm": 806,
+   "merged_bore_mm": 48.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 24,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "pumps",
+    "heat"
+   ],
+   "bench": ""
+  }
+ },
+ "chamber cooling pipe": {
+  "match": "^lines_cool$",
+  "purpose": "Brings hydrogen to the ring that cools the chamber walls.",
+  "how_it_fits": "Runs between two chambers, just outside the thrust ring.",
+  "why_this_design": "The space between two chambers is the only straight way back.",
+  "rejected": [
+   {
+    "option": "path inside the chamber circle",
+    "why_not": "the plug fills that space"
+   }
+  ],
+  "material_why": "This nickel alloy keeps its strength when hot and welds without cracking.",
+  "dimensions": {
+   "wall_mm": 2.5,
+   "bore_mm": 39.0,
+   "length_mm": 784
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 25,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "lines_sup2",
+    "chambers"
+   ],
+   "bench": ""
+  }
+ },
+ "bypass fuel ring": {
+  "match": "^lines_fuel_ring_\\d$",
+  "purpose": "Shares hydrogen between the six bypass burners.",
+  "how_it_fits": "Three arcs welded end to end, resting on the six burner inlets.",
+  "why_this_design": "Three arcs, because a closed ring could not pass over the engine's outer parts.",
+  "rejected": [
+   {
+    "option": "closed ring",
+    "why_not": "it could not be fitted over the burners"
+   },
+   {
+    "option": "ring at radius 600 mm",
+    "why_not": "it would run through the air ducts"
+   }
+  ],
+  "material_why": "Stainless steel stays tough when it is very cold and welds well.",
+  "dimensions": {
+   "bore_mm": 12,
+   "wall_mm": 2,
+   "ring_radius_mm": 634.5,
+   "count": 3
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 26,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "bypass"
+   ],
+   "bench": ""
+  }
+ },
+ "oxygen trim valve": {
+  "match": "^lines_trim_\\w+$",
+  "purpose": "Sets exactly how much oxygen the heater gets.",
+  "how_it_fits": "Welded into the small oxygen branch.",
+  "why_this_design": "A tapered needle changes the flow gently and a step motor places it exactly.",
+  "rejected": [
+   {
+    "option": "on-off valve",
+    "why_not": "the heater would then be either too cold or too hot"
+   }
+  ],
+  "material_why": "Bronze and hard steel where parts slide, nickel alloy round the oxygen.",
+  "dimensions": {
+   "bore_mm": 16.0,
+   "seat_bore_mm": 10
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 27,
+   "arrives_from": "local +z",
+   "seats_on": [
+    "lines_lox1",
+    "lines_ctl2"
+   ],
+   "bench": "trim valve"
+  }
+ },
+ "heater oxygen pipe": {
+  "match": "^lines_ctl2$",
+  "purpose": "Carries the metered oxygen to the heater.",
+  "how_it_fits": "Passes under the turbine outlet pipe and ends in a small flange.",
+  "why_this_design": "The smallest main pipe, because the flow is small.",
+  "rejected": [
+   {
+    "option": "feed from the oxygen ring",
+    "why_not": "the pressure there changes with the main valve"
+   }
+  ],
+  "material_why": "Stainless steel stays tough when it is very cold and welds well.",
+  "dimensions": {
+   "wall_mm": 2.0,
+   "bore_mm": 16.0,
+   "length_mm": 354
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 28,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "heat"
+   ],
+   "bench": ""
+  }
+ },
+ "hot gas link": {
+  "match": "^lines_gas_(flange|link)$",
+  "purpose": "Carries hot, hydrogen-rich gas from the heater to the fuel ring.",
+  "how_it_fits": "Bolted to the heater and welded to the ring, with only a hair's breadth to the oxygen ring.",
+  "why_this_design": "Shallow folds, because bolt heads and the oxygen ring leave little height.",
+  "rejected": [
+   {
+    "option": "deep folds",
+    "why_not": "they would touch the bolt heads"
+   }
+  ],
+  "material_why": "Nickel alloy, because this is the hottest pipe.",
+  "dimensions": {
+   "bore_mm": 64,
+   "wall_mm": 2,
+   "folds": 3
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 29,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "heat",
+    "chambers"
+   ],
+   "bench": ""
+  }
+ },
+ "insulating sleeves": {
+  "match": "^lines_wrap_\\w+$",
+  "purpose": "Keep the very cold hydrogen cold.",
+  "how_it_fits": "Two halves lie round the pipe and end short of every flange and weld.",
+  "why_this_design": "Halves can be put on after the pipe is welded.",
+  "rejected": [
+   {
+    "option": "one closed sleeve",
+    "why_not": "it cannot slide round a bend and past a flange"
+   }
+  ],
+  "material_why": "Foil over foam where the hydrogen is coldest, woven glass near the exchangers.",
+  "dimensions": {
+   "thickness_mm": [
+    3.5,
+    4.0
+   ]
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 30,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "lines_h2_main1",
+    "lines_h2_ab"
+   ],
+   "bench": ""
+  }
+ },
+ "sleeve bands": {
+  "match": "^lines_band_\\w+$",
+  "purpose": "Hold the sleeves on the pipe.",
+  "how_it_fits": "Thin straps round both halves.",
+  "why_this_design": "The strap opens at its screw, so it goes on from the side.",
+  "rejected": [
+   {
+    "option": "glue",
+    "why_not": "it would crack in the cold"
+   }
+  ],
+  "material_why": "Stainless steel stays tough when it is very cold and welds well.",
+  "dimensions": {
+   "width_mm": 9
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 31,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "lines_wrap_h2_main1_1_a"
+   ],
+   "bench": ""
+  }
+ },
+ "pipe brackets": {
+  "match": "^lines_(bracket_(ring_)?\\d+_(arm|strap|cap)|rim_saddle_(base|strap))$",
+  "purpose": "Hold the pipes so they cannot shake.",
+  "how_it_fits": "Clamped round a thrust strut below and round the pipe above.",
+  "why_this_design": "Three pieces, so both the strut and the pipe can stay in place while it is fitted.",
+  "rejected": [
+   {
+    "option": "brackets on the air ducts",
+    "why_not": "the ducts are thin and get hot"
+   },
+   {
+    "option": "welded lugs on the struts",
+    "why_not": "the struts are carbon fibre"
+   }
+  ],
+  "material_why": "Titanium is light and stiff; the strap is steel.",
+  "dimensions": {
+   "strut_diameter_mm": 36,
+   "count": 19
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 32,
+   "arrives_from": "outward from the engine axis",
+   "seats_on": [
+    "thrust_strut_tube_01"
+   ],
+   "bench": ""
+  }
+ },
+ "sealing rings": {
+  "match": "^lines_seal_\\w+$",
+  "purpose": "Stop leaks at every bolted joint.",
+  "how_it_fits": "Lies in a groove in the pipe flange and is squeezed by the bolts.",
+  "why_this_design": "An open metal ring springs back when parts grow or shrink.",
+  "rejected": [
+   {
+    "option": "rubber ring",
+    "why_not": "it cannot stand very cold or very hot flows"
+   }
+  ],
+  "material_why": "Springy nickel alloy.",
+  "dimensions": {
+   "height_mm": 2.2
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 2,
+   "arrives_from": "with its flange",
+   "seats_on": [
+    "any port flange"
+   ],
+   "bench": ""
+  }
+ },
+ "flange bolts": {
+  "match": "^lines_bolt_\\w+$",
+  "purpose": "Press the two flanges together.",
+  "how_it_fits": "Pass through the pipe flange into its neighbour.",
+  "why_this_design": "Many small bolts squeeze the ring more evenly than a few large ones.",
+  "rejected": [
+   {
+    "option": "clamp ring",
+    "why_not": "it needs a round, free edge, and neighbouring ports are too close"
+   }
+  ],
+  "material_why": "Strong steel made for bolts that get cold and hot.",
+  "dimensions": {
+   "diameters_mm": [
+    6,
+    8
+   ]
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 34,
+   "arrives_from": "outward along the port axis",
+   "seats_on": [
+    "any port flange"
+   ],
+   "bench": ""
+  }
+ }
+}

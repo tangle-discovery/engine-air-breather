@@ -1,0 +1,34 @@
+{
+ "label": "thrust",
+ "step_mm": 0.8,
+ "lines": 1911174,
+ "crossings": 5237176,
+ "stretches": 3984487,
+ "odd_lines": 0,
+ "chains": [
+  {
+   "fluid": "hydrogen",
+   "segment": "thrust: plug cooling",
+   "probes": [
+    "PLUG_H2_IN"
+   ],
+   "ok": true,
+   "region": 726685,
+   "volume_cm3": 3143.8
+  }
+ ],
+ "problems": [],
+ "passed": true,
+ "linked_by_hand": [],
+ "seconds": 21.4,
+ "peak_MB": 402,
+ "modules": [
+  "thrust"
+ ],
+ "parts": 142,
+ "virtual_plugs": [
+  "_cap_PLUG_H2_IN",
+  "_plug_base"
+ ],
+ "left_out": []
+}

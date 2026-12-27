@@ -1,0 +1,189 @@
+{
+ "thrust_ring": {
+  "material_why": "It is the largest single piece in the load path, so weight counts most here. Titanium carries the load at about half the weight of steel, and the ring sits in front of the flames, in the cool part of the engine.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "strut_sleeve": {
+  "purpose": "Grips the front end of the carbon tube and gives it a metal thread.",
+  "how_it_fits": "It holds the tube from inside and outside at once and takes the screw thread of the adjusting eye. Without it the eye would have nothing to screw into, because a thread cut into carbon fibre pulls out.",
+  "material_why": "Titanium shrinks and grows less with temperature than steel or aluminium, so it strains the glued joint with the carbon tube less, and it does not corrode against carbon as aluminium does.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "strut_rodend": {
+  "why_this_design": "Turning the eye in its thread changes the length of the strut by fractions of a millimetre. A nut against the sleeve then stops it from turning back.",
+  "material_why": "The whole strut load passes through a slim screw thread here. This steel is harder and more wear-resistant in a thread than titanium, which tends to seize against titanium.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "strut_eye": {
+  "purpose": "Joins the rear end of the carbon tube to the thrust ring.",
+  "how_it_fits": "Its eye sits between two ears of the thrust ring and turns on a pin; its sleeve is glued to the tube. If it broke, the ring would lose one of its twelve props and twist.",
+  "material_why": "Same titanium as the front sleeve, for the same reason: it is light, does not corrode against carbon, and strains the glued joint little.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "strut_foot": {
+  "how_it_fits": "Four bolts clamp it to the rear wall of the cooler casing, and its two ears hold the front pin. Without it the strut would push with a point on a wall that is only strong when the load is spread.",
+  "material_why": "The ears around the pin are thin and take the full strut load on a small area. This steel resists being pressed out of shape there better than titanium would.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "strut_pins": {
+  "purpose": "Hold both ends of every strut and let them turn slightly.",
+  "how_it_fits": "Each pin passes one ear and the eye of the strut, then screws into the far ear. Without the pins the struts would fall out, and with bolts clamped tight the struts would bend as the engine warms up.",
+  "material_why": "A pin is cut across by its load in two places. Steel takes about twice the shear of titanium at this size, so the pins can stay slim.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "link_eye": {
+  "purpose": "Gives each link a joint on the back of the turbine casing.",
+  "how_it_fits": "It screws into a lug at the back of the turbine casing, and a link rod is pinned to it. Without it the rod could not be fixed to the casing except by welding.",
+  "why_this_design": "A separate screwed eye can be turned to the right angle and can be replaced without touching the casing.",
+  "material_why": "It is screwed into a hot nickel-alloy casing. This steel grows with heat at nearly the same rate, so the thread stays tight.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "link_rod": {
+  "how_it_fits": "Pinned to an eye on the turbine casing in front and to one on the plug's front wall behind. Without the six rods the long turbine end would hang free and could shake.",
+  "material_why": "It only has to be stiff and light. Titanium also passes little heat from the warm turbine casing to the plug.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "link_pins": {
+  "purpose": "Hold both ends of each link between turbine and plug.",
+  "how_it_fits": "A pin slides through the fork and the eye from the side and screws into the far leg of the fork. Without it the rod drops out and the turbine end is no longer steadied.",
+  "why_this_design": "All twelve joints use the same pin, and it goes in from the side, where there is room for a hand.",
+  "material_why": "The load is small, but the pin rubs in its hole as the engine moves. Hard steel wears far less than titanium there.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_shell": {
+  "purpose": "Carries the push of the gas on the plug forward into the thrust ring.",
+  "how_it_fits": "Bolted to the thrust ring in front and to the hydrogen ring of the copper half behind. Without it the plug would have no connection to the engine and its push would be lost.",
+  "material_why": "Its rear edge touches the hot half of the plug and its front edge a cool titanium ring. Nickel alloy stays strong over that whole range.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_bolts": {
+  "purpose": "Clamp the plug to the thrust ring.",
+  "how_it_fits": "They pass the front flange of the plug between the chambers, where the ring is widest. The gas presses the plug on, so they mainly stop it from coming loose or rattling when the engine is off.",
+  "why_this_design": "Twelve equal bolts sit in the twelve gaps between the chambers. Any other number would put a bolt behind a chamber, where no tool reaches.",
+  "material_why": "Ordinary fastener steel for the space industry: strong in small sizes and does not rust.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_jacket": {
+  "purpose": "Closes the back of the cooling channels and backs up the soft copper.",
+  "how_it_fits": "It sits tightly inside the copper wall, and the ring frames press against its inside. Without it the hydrogen would leak out of the open channels and the copper would dent under the gas pressure.",
+  "why_this_design": "A thin shell that follows every scallop of the copper supports it everywhere. Slots at both ends let the hydrogen into and out of every channel.",
+  "material_why": "Copper goes soft when warm; this nickel alloy does not. It also stays tough in hydrogen and can be welded to the feed ring.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_manifold": {
+  "purpose": "Shares the hydrogen out evenly between all the cooling channels.",
+  "how_it_fits": "Fits inside the front of the jacket and is also the flange for the joint to the front shell. Without it some channels would get less hydrogen than others and the copper over them would burn.",
+  "why_this_design": "The ring is roomy compared with the channels it feeds, so the pressure is nearly the same all the way round and each channel takes the same share.",
+  "material_why": "It has six welded pipe stubs. This nickel alloy is one of the easiest to weld and does not turn brittle in hydrogen as readily as harder grades.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_screws": {
+  "purpose": "Join the front shell and the copper-walled half of the plug.",
+  "how_it_fits": "The screws pass the flange of the front shell into the hydrogen ring behind. Without them the plug would be two loose halves with a hot gap between them.",
+  "why_this_design": "They sit on the inside, away from the flames, and share one washer ring so that no loose washer can fall into the plug.",
+  "material_why": "They stay tight although the joint warms up, because this steel grows at nearly the same rate as the nickel alloy it clamps.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_distributor": {
+  "purpose": "Takes the hydrogen in at one place and splits it six ways.",
+  "how_it_fits": "Its inlet passes through the front wall, and six stubs lead to the branch pipes. Without it one side of the copper wall would be fed first and the far side would run hot.",
+  "material_why": "A welded ring of thin tube needs a metal that welds without cracking and does not suffer from warm hydrogen. This nickel alloy does both.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_leg": {
+  "why_this_design": "The double bend lets each pipe give way when it and the hot wall grow by different amounts.",
+  "how_it_fits": "Welded to a stub of the inlet ring in front and to the ring under the copper wall behind. Without the six branches no hydrogen would reach the wall, and the copper would overheat.",
+  "material_why": "These pipes are bent and are flexed each time the engine warms and cools. This nickel alloy stands that better than stainless steel.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part",
+   "why_this_design": "made specific to this part"
+  }
+ },
+ "plug_bulkhead": {
+  "how_it_fits": "Screwed to a ledge in the front shell and to the centre tube, and the six links are bolted to it. Without it the front of the plug could go oval and the links would have nothing to hold.",
+  "why_this_design": "Large round holes save weight and let the space inside breathe. Ribs run between them from the hub to the rim, straight along the load.",
+  "material_why": "It is a wide, thin, cool wall that must be stiff, which is where titanium saves the most weight.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_centre_tube": {
+  "purpose": "Ties the base of the plug to its front wall along the middle.",
+  "how_it_fits": "Runs through the hubs of both spoked frames, from the front wall to the base plate. Without it the pressure behind the base would push the thin plate out like a drum skin.",
+  "why_this_design": "A tube on the axis is the shortest way for that load. Being hollow, it also lets an inspection camera reach the inside of the plug.",
+  "material_why": "It lies in the middle of the plug, well away from the hot wall, so light titanium can be used.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_frames": {
+  "purpose": "Keep the thin plug wall round.",
+  "how_it_fits": "Each one is cut to the scalloped inside of the jacket and slides in from the wide end until it wedges. Without the frames the pressure of twelve jets would push the wall in between them.",
+  "why_this_design": "Two of the five have spokes to the centre tube, near where the jets land hardest. The others are light rings with holes, because round shapes need little help to stay round.",
+  "material_why": "They touch only the cool inside of the jacket. Titanium is stiff for its weight, and five frames add up.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_dish": {
+  "purpose": "Closes a small chamber behind the base plate, where the used hydrogen gathers.",
+  "how_it_fits": "Its rim touches the jacket and its hub touches the centre tube. Without it the warm hydrogen would fill the whole plug instead of leaving through the base plate.",
+  "why_this_design": "A dished wall holds pressure with less metal than a flat one, because it is mostly pulled and hardly bent.",
+  "material_why": "It is formed from thin sheet and welded at its rim, which this nickel alloy allows; it also stands the warm hydrogen.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_base": {
+  "how_it_fits": "Screwed to the end of the jacket, with the small chamber in front of it. Without it the hydrogen would leave in one lump through the open end and the base would be left to the hot gas.",
+  "material_why": "It looks straight into the hot gas behind the engine and is cooled only by the hydrogen that seeps through it. This nickel alloy keeps its strength at red heat.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_cover": {
+  "material_why": "It sits in the same hot spot as the base plate, so it is made of the same nickel alloy and grows with it.",
+  "how_it_fits": "Eight small screws hold it to the base plate and the centre tube. Without it hot gas could run up the hollow tube into the plug.",
+  "why_this_design": "It is small, so an inspection camera can go up the tube and look out through its side holes without opening the plug.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ },
+ "plug_probe": {
+  "how_it_fits": "They pass through the front wall, both spoked frames and the base plate. Without them nobody would know how much the cut-off end of the plug pushes, which is the main question about a plug like this.",
+  "material_why": "Thin long tubes that end in hot gas: this nickel alloy is drawn into fine tube easily and does not scale when hot.",
+  "override": {
+   "material_why": "the builder's sentence is the same for many kinds; this one is about this part"
+  }
+ }
+}

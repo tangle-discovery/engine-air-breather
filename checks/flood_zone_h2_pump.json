@@ -1,0 +1,379 @@
+{
+ "label": "h2_pump in pumps",
+ "step_mm": 0.5,
+ "lines": 263120,
+ "crossings": 3083970,
+ "stretches": 1414006,
+ "odd_lines": 0,
+ "chains": [
+  {
+   "fluid": "hydrogen",
+   "segment": "pumps: H2 pump",
+   "probes": [
+    "H2_PUMP_IN",
+    "H2_PUMP_OUT"
+   ],
+   "ok": false,
+   "region": 0,
+   "volume_cm3": 32904.5
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "pumps: H2 pump turbine",
+   "probes": [
+    "H2_TURB_IN",
+    "H2_TURB_OUT"
+   ],
+   "ok": false,
+   "region": 0,
+   "volume_cm3": 32904.5
+  }
+ ],
+ "problems": [
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "pumps: H2 pump",
+   "probe": "H2_PUMP_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2725.2,
+     342.3,
+     173.7
+    ],
+    "opening_mm": "about 4.0",
+    "where": "x=2725 r=384 t=27 deg",
+    "nearest_parts": [
+     "pumps_h2_volute (0.19 mm)",
+     "pumps_h2_piston (2.39 mm)",
+     "pumps_h2_impeller_2 (8.9 mm)",
+     "pumps_h2_shaft (9.62 mm)"
+    ],
+    "route": [
+     [
+      2710.0,
+      433.8,
+      250.2
+     ],
+     [
+      2715.4,
+      392.4,
+      207.8
+     ],
+     [
+      2727.4,
+      348.8,
+      162.4
+     ],
+     [
+      2753.9,
+      354.9,
+      116.9
+     ],
+     [
+      2840.1,
+      354.9,
+      116.9
+     ],
+     [
+      2926.7,
+      354.9,
+      116.9
+     ],
+     [
+      3013.4,
+      354.9,
+      116.9
+     ],
+     [
+      3100.0,
+      354.9,
+      116.9
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "pumps: H2 pump",
+   "probe": "H2_PUMP_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2727.2,
+     349.3,
+     172.5
+    ],
+    "opening_mm": "about 4.0",
+    "where": "x=2727 r=390 t=26 deg",
+    "nearest_parts": [
+     "pumps_h2_piston (0.39 mm)",
+     "pumps_h2_volute (2.19 mm)",
+     "pumps_h2_shaft (10.66 mm)",
+     "pumps_h2_bearing_housing (10.79 mm)"
+    ],
+    "route": [
+     [
+      2710.0,
+      433.8,
+      250.2
+     ],
+     [
+      2715.4,
+      392.4,
+      207.8
+     ],
+     [
+      2727.4,
+      349.0,
+      162.0
+     ],
+     [
+      2754.4,
+      354.9,
+      116.9
+     ],
+     [
+      2840.6,
+      354.9,
+      116.9
+     ],
+     [
+      2927.2,
+      354.9,
+      116.9
+     ],
+     [
+      3013.4,
+      354.9,
+      116.9
+     ],
+     [
+      3100.0,
+      354.9,
+      116.9
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "pumps: H2 pump",
+   "probe": "H2_PUMP_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2725.2,
+     355.9,
+     170.0
+    ],
+    "opening_mm": "about 4.0",
+    "where": "x=2725 r=394 t=26 deg",
+    "nearest_parts": [
+     "pumps_h2_volute (0.19 mm)",
+     "pumps_h2_piston (2.39 mm)",
+     "pumps_h2_impeller_2 (9.13 mm)",
+     "pumps_h2_bearing_housing (12.79 mm)"
+    ],
+    "route": [
+     [
+      2710.0,
+      433.8,
+      250.2
+     ],
+     [
+      2715.4,
+      392.4,
+      207.8
+     ],
+     [
+      2727.4,
+      348.8,
+      162.4
+     ],
+     [
+      2753.9,
+      354.9,
+      116.9
+     ],
+     [
+      2840.1,
+      354.9,
+      116.9
+     ],
+     [
+      2926.7,
+      354.9,
+      116.9
+     ],
+     [
+      3013.4,
+      354.9,
+      116.9
+     ],
+     [
+      3100.0,
+      354.9,
+      116.9
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "more",
+   "fluid": "hydrogen",
+   "segment": "pumps: H2 pump",
+   "probe": "H2_PUMP_IN",
+   "joined_with": "outside",
+   "text": "still joined after 3 holes were closed"
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "pumps: H2 pump turbine",
+   "probe": "H2_TURB_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2948.9,
+     388.3,
+     219.9
+    ],
+    "opening_mm": "about 2.5",
+    "where": "x=2949 r=446 t=30 deg",
+    "nearest_parts": [
+     "pumps_h2_wheel_2 (0.28 mm)",
+     "pumps_h2_exhaust (7.13 mm)",
+     "pumps_h2_stator (7.9 mm)",
+     "pumps_h2_tip_ring_2 (11.49 mm)"
+    ],
+    "route": [
+     [
+      2890.0,
+      433.8,
+      250.2
+     ],
+     [
+      2955.2,
+      383.6,
+      217.2
+     ],
+     [
+      2894.1,
+      346.9,
+      197.7
+     ],
+     [
+      2786.8,
+      350.4,
+      180.7
+     ],
+     [
+      2728.4,
+      353.7,
+      126.0
+     ],
+     [
+      2843.6,
+      354.9,
+      116.9
+     ],
+     [
+      2971.8,
+      354.9,
+      116.9
+     ],
+     [
+      3100.0,
+      354.9,
+      116.9
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "pumps: H2 pump turbine",
+   "probe": "H2_TURB_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3099.5,
+     344.6,
+     116.7
+    ],
+    "opening_mm": "wider than 8 (no narrow place found; the point is where the route first sees the outside)",
+    "where": "x=3100 r=364 t=19 deg",
+    "nearest_parts": [],
+    "route": [
+     [
+      2990.0,
+      433.8,
+      250.2
+     ],
+     [
+      2937.8,
+      418.6,
+      241.4
+     ],
+     [
+      2910.4,
+      415.3,
+      207.2
+     ],
+     [
+      2911.5,
+      406.1,
+      162.1
+     ],
+     [
+      2911.5,
+      362.3,
+      126.9
+     ],
+     [
+      2959.8,
+      344.6,
+      116.7
+     ],
+     [
+      3029.6,
+      344.6,
+      116.7
+     ],
+     [
+      3100.0,
+      344.6,
+      116.7
+     ]
+    ]
+   },
+   "note": "too wide to plug, so holes behind it are not searched"
+  }
+ ],
+ "passed": false,
+ "linked_by_hand": [],
+ "seconds": 156.7,
+ "peak_MB": 322,
+ "modules": [
+  "pumps"
+ ],
+ "parts": 136,
+ "virtual_plugs": [
+  "_cap_CIRC_IN",
+  "_cap_CIRC_OUT",
+  "_cap_H2_PUMP_IN",
+  "_cap_H2_PUMP_OUT",
+  "_cap_H2_TURB_IN",
+  "_cap_H2_TURB_OUT",
+  "_cap_LOX_PUMP_IN",
+  "_cap_LOX_PUMP_OUT",
+  "_cap_LOX_TURB_IN",
+  "_cap_LOX_TURB_OUT"
+ ],
+ "left_out": []
+}

@@ -1,0 +1,646 @@
+{
+ "h2_shaft": {
+  "material_why": "One end stands in liquid hydrogen and the other in warm turbine gas. This nickel alloy stays tough at the cold end and strong at the warm one, so one piece can do both.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "piston": {
+  "material_why": "It is small but spins as fast as the turbine, and the pressure on its two sides differs a lot. This nickel alloy takes that pull without bending.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "turbine_casing": {
+  "material_why": "It holds warm hydrogen at high pressure. This nickel alloy keeps the wall thin there, and hydrogen does not make it brittle as quickly as hard steels.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "nozzle": {
+  "material_why": "The gas is fastest between these vanes, so their thin rear edges wear first. Nickel alloy keeps them sharp when warm.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "turbine_wheel": {
+  "material_why": "The wheel pulls on itself as it spins, more than any other part of the pump. This nickel alloy is among the strongest metals that stay strong when warm.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "stator": {
+  "material_why": "It has thin vanes in warm, fast hydrogen and is clamped between two hot rings, so it is made of the same nickel alloy as the casing around it.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "wheel_spacer": {
+  "material_why": "It is squeezed between the two turbine wheels and spins with them. The same nickel alloy as the wheels lets all three grow by the same amount.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "why_this_design": "Spacer and seal are one part, which keeps the shaft short. A short shaft bends less at this speed."
+ },
+ "exhaust": {
+  "material_why": "The gas is still warm and under pressure when it leaves. This nickel alloy is the same as that of the casing it bolts to, so the joint stays tight.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "lox_shaft": {
+  "material_why": "It touches liquid oxygen at one end and warm hydrogen at the other. This nickel alloy is hard to set alight in oxygen and stays strong when warm.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "circ_shaft": {
+  "material_why": "It is hollow and carries magnets, three wheels and the drive between two bearings. A strong nickel alloy lets it stay slim enough to fit inside the motor.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "h2_return_wall": {
+  "material_why": "It is a thick ring by its shape, so light metal matters; aluminium also keeps its toughness in liquid hydrogen.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "h2_volute": {
+  "material_why": "It is the largest casting of the pump and sits in liquid hydrogen. Aluminium keeps it light and gets no more brittle in the cold.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "motor_can": {
+  "material_why": "It is a wide tube round the whole motor. Aluminium keeps it light, and the helium inside is no hotter than hot tap water.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "motor_cap": {
+  "material_why": "It holds a bearing and closes the motor in cool helium. Aluminium is light, and it passes the heat of the bearing on to the gas.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "circ_front_casing": {
+  "material_why": "Its ring passage has a complicated inner shape that is best cast, and the helium is cool here. Aluminium casts well and is light.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "vanes": {
+  "material_why": "Each ring has many thin vanes but little load, in cool helium. Light aluminium is easy to cut into this shape.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "circ_inlet_casing": {
+  "material_why": "Cool helium comes back here at a pressure the thick cast wall holds easily. Aluminium keeps this large part light.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "turbine_nut": {
+  "material_why": "It stays tight while the shaft warms up, because this steel grows with heat at nearly the same rate as the nickel alloy shaft.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "why_this_design": "Slots round the edge take a tool and a locking tab. Being the last part on the shaft, it can be reached through the rear cover."
+ },
+ "bracket_bolts": {
+  "material_why": "The whole pod hangs on four of them. This steel is about as strong as a bolt can be without becoming brittle.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "how_it_fits": "Four per pod, one through each foot of the bracket. Without them the bracket, and the whole pod with it, would come off the wall.",
+  "why_this_design": "They have the same size as the bolts of the other pods, so the wall has only one kind of threaded hole."
+ },
+ "trunnions": {
+  "material_why": "The hinge pin is cut across by the weight of the pod and by every shake. Strong steel keeps it slim.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "lox_rear_nut": {
+  "material_why": "A steel nut on a nickel alloy shaft does not seize, so it can be opened again after long use.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "plugs": {
+  "material_why": "They are screwed in and out many times. Strong steel threads stand that without tearing.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "how_it_fits": "Each is screwed into a raised pad on a casing. Without them the openings for looking inside would leak.",
+  "why_this_design": "The ring on its head takes a safety wire, so it cannot turn itself out when the pump shakes."
+ },
+ "small_clamp_bolts": {
+  "material_why": "They are thin and pull hard; this steel holds that and does not rust in the damp around cold pumps.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "why_this_design": "The nut is drawn together with its bolt, so each pair is shown as one part. Two bolts per clamp squeeze both sides evenly."
+ },
+ "windings": {
+  "material_why": "Copper conducts electricity better than any other affordable metal, so the coils stay cool.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "terminal_stud": {
+  "material_why": "All the current of the motor passes through three thin studs. Copper lets it through with little heat.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "why_this_design": "There are three studs, one for each of the three currents that make the field turn round."
+ },
+ "sensors": {
+  "material_why": "A stainless steel case keeps the sensing tip clean and free of rust in hydrogen, oxygen and helium alike.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "why_this_design": "All of them share one shape and one thread, so one kind of spare fits everywhere on the three machines.",
+  "rejected": [
+   {
+    "option": "Sensors on the pipes only",
+    "why_not": "They would notice a problem later, because the pipes are away from the bearings and the turbine."
+   }
+  ]
+ },
+ "speed_sensor": {
+  "material_why": "A stainless steel case protects the small coil and does not disturb its magnetic field much.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "why_this_design": "It counts the teeth that pass by without touching them, so nothing wears even at full speed."
+ },
+ "links": {
+  "material_why": "It is thin, and it is pulled and pushed with every shake of the pod. Strong steel lets it stay slim between band and strut.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "link_pins": {
+  "material_why": "The pin turns a little in its hole each time the pod moves. Hard steel wears slowly there.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "purpose": "Join each end of a link to its ear.",
+  "how_it_fits": "One sits at each end of every link, through fork and ear. Without it the link would drop out and the back of the pod would swing."
+ },
+ "lox_edge_seals": {
+  "material_why": "Bronze is soft, so it gives way if the shaft touches it, and it is hard to set alight in oxygen.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "lox_drains": {
+  "material_why": "Stainless steel stays clean and rust-free, and nothing loose may get between oxygen and hydrogen seals.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "lox_helium_rings": {
+  "material_why": "Graphite, a form of carbon, can run against metal without oil, and helium does not attack it even when it gets hot.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "brg_ball": {
+  "material_why": "The balls are made of silicon nitride, a ceramic. It is light and hard, and it does not stick to steel when there is no oil.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "h2_spacer": {
+  "material_why": "It is made of titanium like the wheels on both sides of it, so all three shrink together in the cold.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "why_this_design": "It is a plain ring, because its length sets where the first wheel runs, and a plain ring is easy to grind exactly."
+ },
+ "front_cover": {
+  "material_why": "For hydrogen it is light titanium. For oxygen it is nickel alloy, because titanium can catch fire in oxygen.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "purpose": "Closes the front end of the pump."
+ },
+ "rear_cover": {
+  "material_why": "It is made of the metal of the casing it closes, nickel alloy on the two turbines and aluminium on the helium pump, so both grow alike.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "why_this_design": "It is a shallow dome with ribs. A dome is pushed out evenly by the pressure, so it can be thin."
+ },
+ "terminal_insulator": {
+  "material_why": "Silicon nitride is a dense ceramic: it stops electric current, lets no helium through and does not crack easily.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "front_nut": {
+  "why_this_design": "Slots round its edge take a tool and a locking tab. The tab stops it from working loose when the shaft speeds up and slows down."
+ },
+ "brg_cage": {
+  "purpose": "Keeps the bearing balls evenly apart.",
+  "why_this_design": "It is a thin ring with one pocket for each ball. The pockets are a little wider than the balls, so nothing jams when parts shrink in the cold."
+ },
+ "h2_rear_nut": {
+  "why_this_design": "One part does two jobs, holding the bearing and giving the sensor teeth to count. That keeps the shaft short and stiff."
+ },
+ "h2_seal_spacer": {
+  "why_this_design": "It is a plain ring with eight holes round its edge, so leaked hydrogen finds a hole wherever it gets through."
+ },
+ "joint_bolts": {
+  "purpose": "Clamp two casings tightly together."
+ },
+ "magnet_sleeve": {
+  "how_it_fits": "It is a tight tube round the six magnets. Without it they would fly outwards at speed and wreck the motor.",
+  "why_this_design": "The wall is kept thin, because everything between magnets and coils weakens the pull of the motor.",
+  "rejected": [
+   {
+    "option": "A steel tube",
+    "why_not": "The changing magnetic field would make currents in it, and they would heat it."
+   }
+  ]
+ },
+ "floating seal ring": {
+  "match": "pumps_h2_seal_\\d",
+  "split": true,
+  "parent": "h2_seals",
+  "purpose": "Stops hydrogen from creeping along the shaft.",
+  "how_it_fits": "Two of them lie loose round the shaft, with a spacer between. Without them cold hydrogen would stream towards the warm turbine and its pressure would be wasted.",
+  "why_this_design": "They are not fixed, so they float and follow the shaft when it moves a little. That allows a much smaller gap than a fixed ring.",
+  "material_why": "Graphite, a form of carbon, can touch the spinning shaft for a moment without harming it.",
+  "rejected": [
+   {
+    "option": "A seal that rubs on the shaft",
+    "why_not": "At this speed it would burn away."
+   },
+   {
+    "option": "A fixed ring",
+    "why_not": "It needs a wider gap, because the shaft moves, and so leaks more."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "bore_mm": "bore",
+   "count": "count"
+  }
+ },
+ "knife-edge shaft seal": {
+  "match": "pumps_h2_labyrinth",
+  "split": true,
+  "parent": "h2_seals",
+  "purpose": "Makes the warm turbine gas lose its push before it can leak along the shaft.",
+  "how_it_fits": "It stands in the bearing housing next to the turbine. Without it warm gas would blow on the carbon rings and into the cold pump.",
+  "why_this_design": "A row of sharp rings leaves one narrow gap after another. The gas swirls behind each edge and loses pressure step by step, with nothing touching.",
+  "material_why": "Bronze is soft: if the shaft touches an edge, the edge gives way and the shaft stays whole.",
+  "rejected": [
+   {
+    "option": "More carbon rings instead",
+    "why_not": "They would sit in the warm gas, where they wear faster."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "bore_mm": "bore",
+   "count": "count"
+  }
+ },
+ "motor front cap": {
+  "match": "pumps_circ_motor_cap",
+  "split": true,
+  "parent": "motor_cap",
+  "purpose": "Closes the front of the motor and holds the front bearing.",
+  "how_it_fits": "It is fixed to the front end of the motor housing. Without it the shaft would have no support in front, and helium would blow through the coils.",
+  "why_this_design": "Ribs run from the bearing seat to the rim, so the seat stays in the middle even when the shaft pushes sideways.",
+  "material_why": "Aluminium is light and passes the heat of the bearing on to the cool helium.",
+  "rejected": [
+   {
+    "option": "The bearing seat as part of the motor housing",
+    "why_not": "The rotor could then not be put in from the front."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "streamlined nose": {
+  "match": "pumps_circ_nose",
+  "split": true,
+  "parent": "motor_cap",
+  "purpose": "Lets the helium close smoothly behind the end of the motor.",
+  "how_it_fits": "It covers the shaft end on the front cap. Without it the helium would swirl behind the flat end and lose some of the pressure just gained.",
+  "why_this_design": "It is round and short, like the back of a drop, because there is little length before the outlet.",
+  "material_why": "It carries no load at all, so light aluminium is enough.",
+  "rejected": [
+   {
+    "option": "A flat end",
+    "why_not": "The stream would break away at the edge."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "rotor magnet": {
+  "match": "pumps_circ_magnet_\\d",
+  "split": true,
+  "parent": "magnets",
+  "purpose": "Is dragged round by the moving field of the coils and so turns the shaft.",
+  "how_it_fits": "Six of them sit round the shaft between two end rings, inside a tight sleeve. Without them the field would have nothing to pull.",
+  "why_this_design": "Permanent magnets need no current in the turning part, so it stays cool and needs no sliding contacts.",
+  "material_why": "They are shown in magnetic steel, because the material list has no magnet alloy. A real motor would use a stronger magnet material.",
+  "rejected": [
+   {
+    "option": "A rotor with copper bars",
+    "why_not": "It heats up inside, where cooling is hardest."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "magnet end ring": {
+  "match": "pumps_circ_end_ring_\\d",
+  "split": true,
+  "parent": "magnets",
+  "purpose": "Keeps the magnets from sliding along the shaft.",
+  "how_it_fits": "One at each end of the six magnets, tight on the shaft. Without them the magnets would creep out of the field and the motor would lose force.",
+  "why_this_design": "A plain ring also gives a place to take away a little metal, so that the rotor runs without shaking.",
+  "material_why": "Stainless steel of this kind is hardly magnetic, so it does not lead the field past the coils.",
+  "rejected": [
+   {
+    "option": "A step on the shaft",
+    "why_not": "It could hold one end only, and the magnets have to go on from the other."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "bore_mm": "bore",
+   "count": "count"
+  }
+ },
+ "bearing shim": {
+  "match": "pumps_lox_brg_shim",
+  "split": true,
+  "parent": "lox_bearing_rings",
+  "purpose": "Sets the exact position of the rear bearing.",
+  "how_it_fits": "It lies between the bearing and its seat in the seal housing. If it were too thick or too thin, all seal gaps along the shaft would shift.",
+  "why_this_design": "Its thickness is chosen at the end, when all other parts are there. One thin ring then takes up all their small errors.",
+  "material_why": "Stainless steel can be ground very thin and flat, and it does not rust.",
+  "rejected": [
+   {
+    "option": "Making the seat in the housing exact",
+    "why_not": "A mistake would scrap the housing and not just a ring."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "bore_mm": "bore",
+   "count": "count"
+  }
+ },
+ "bearing retaining sleeve": {
+  "match": "pumps_lox_brg_retainer",
+  "split": true,
+  "parent": "lox_bearing_rings",
+  "purpose": "Holds the rear bearing in its seat.",
+  "how_it_fits": "It presses on the outer ring of the bearing from the turbine side. Without it the bearing would walk out of its seat when the turbine pushes.",
+  "why_this_design": "It is long, because it also fills the space up to the next part, so no extra ring is needed.",
+  "material_why": "Stainless steel stays clean and grows at about the same rate as the bearing it presses on.",
+  "rejected": [
+   {
+    "option": "A spring clip",
+    "why_not": "It could not take the push of the turbine."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "bore_mm": "bore",
+   "count": "count"
+  }
+ },
+ "vane stack clamp ring": {
+  "match": "pumps_circ_stack_ring",
+  "split": true,
+  "parent": "circ_small_rings",
+  "purpose": "Presses the three vane rings together.",
+  "how_it_fits": "It lies between the last vane ring and the casing that is bolted on behind. Without it the vane rings could turn or rattle in the smooth bore.",
+  "why_this_design": "It is a separate ring, so its thickness can be matched to the stack, which is never exactly as long as planned.",
+  "material_why": "Stainless steel does not get squashed by the constant pressure, as aluminium slowly would.",
+  "rejected": [
+   {
+    "option": "Letting the casing press directly",
+    "why_not": "Either the stack would be loose or the casing joint would not close."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "bore_mm": "bore",
+   "count": "count"
+  }
+ },
+ "wheel seat ring": {
+  "match": "pumps_circ_wheel_seat",
+  "split": true,
+  "parent": "circ_small_rings",
+  "purpose": "Sets the position of the first wheel on the shaft.",
+  "how_it_fits": "It sits on the shaft in front of the first wheel. Without it the wheel would sit too far forward and rub on the motor.",
+  "why_this_design": "A ring can be ground to length, while a step on the shaft cannot be moved once it is cut.",
+  "material_why": "Stainless steel takes the squeeze of the shaft nut without being pressed flat.",
+  "rejected": [
+   {
+    "option": "A step cut on the shaft",
+    "why_not": "Its place could not be corrected later."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "bore_mm": "bore",
+   "count": "count"
+  }
+ },
+ "motor shaft seal": {
+  "match": "pumps_circ_shaft_seal",
+  "split": true,
+  "parent": "circ_small_rings",
+  "purpose": "Keeps dust and swirling helium out of the motor.",
+  "how_it_fits": "It surrounds the shaft where it leaves the motor. Without it the fast helium behind the wheels would blow into the rotor and slow it down.",
+  "why_this_design": "Sharp rings with small gaps are enough, because both sides are filled with the same helium and a small leak does no harm.",
+  "material_why": "Bronze gives way if the shaft ever touches it.",
+  "rejected": [
+   {
+    "option": "A tight rubbing seal",
+    "why_not": "It would wear and heat up for no gain."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "bore_mm": "bore",
+   "count": "count"
+  }
+ },
+ "rear shaft spacer": {
+  "match": "pumps_circ_rear_spacer",
+  "split": true,
+  "parent": "circ_small_rings",
+  "purpose": "Passes the squeeze of the shaft nut on to the wheels.",
+  "how_it_fits": "It sits between the last wheel and the rear bearing. Without it the wheels would slide back along the shaft.",
+  "why_this_design": "It is a tube, not a solid step, so the parts in front of it can be slid onto the shaft first.",
+  "material_why": "Titanium matches the wheels it presses on, so they grow and shrink together.",
+  "rejected": [
+   {
+    "option": "A longer hub on the last wheel",
+    "why_not": "The three wheels would then not be the same part."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "bore_mm": "bore",
+   "count": "count"
+  }
+ },
+ "rear bearing retaining ring": {
+  "match": "pumps_circ_rear_retainer",
+  "split": true,
+  "parent": "circ_small_rings",
+  "purpose": "Holds the rear bearing in its seat.",
+  "how_it_fits": "It is fixed in the inlet casing against the outer ring of the bearing. Without it the end push of the wheels would drive the bearing out.",
+  "why_this_design": "A flat ring leaves the middle open for the shaft and its nut.",
+  "material_why": "Stainless steel is hard enough to press on a bearing ring without wearing.",
+  "rejected": [
+   {
+    "option": "A lip in the casing on both sides",
+    "why_not": "The bearing would then have no way in."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "bore_mm": "bore",
+   "count": "count"
+  }
+ },
+ "rear nut spacer": {
+  "match": "pumps_circ_rear_sleeve",
+  "split": true,
+  "parent": "circ_small_rings",
+  "purpose": "Fills the step between the bearing and the nut.",
+  "how_it_fits": "It sits on the shaft between the rear bearing and its nut. Without it the nut would run out of thread before it touches the bearing.",
+  "why_this_design": "It is as wide as the inner ring of the bearing, so the squeeze goes only through that ring.",
+  "material_why": "Stainless steel stands the constant squeeze and does not rust.",
+  "rejected": [
+   {
+    "option": "A nut with a long collar",
+    "why_not": "The toothed nut would no longer be the same as in the other pumps."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "bore_mm": "bore",
+   "count": "count"
+  }
+ },
+ "band, upper half": {
+  "match": "pumps_\\w+_band_top",
+  "split": true,
+  "parent": "band",
+  "purpose": "Closes the strap that holds the back of the pod.",
+  "how_it_fits": "It lies over the machined seat of the casing and is screwed to the lower half. Without it the pod could jump out of its cradle.",
+  "why_this_design": "It is thin and springy, so the casing can grow with heat without being crushed.",
+  "material_why": "Titanium is springy, light and passes little heat.",
+  "rejected": [
+   {
+    "option": "One closed ring",
+    "why_not": "It could not go on past the pipe flanges."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "band, lower half": {
+  "match": "pumps_\\w+_band_bottom",
+  "split": true,
+  "parent": "band",
+  "purpose": "Cradles the back of the pod and passes its load to two links.",
+  "how_it_fits": "It carries the casing from below, and two ears on it hold the links. Without it the back of the pod would swing on its pipes.",
+  "why_this_design": "It is thicker than the upper half and has ears, because all the load goes through this half.",
+  "material_why": "Titanium carries the load in a slim shape and passes little heat to the links.",
+  "rejected": [
+   {
+    "option": "Lugs cast on the casing",
+    "why_not": "Each casing would need its own; the band fits all three pods."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "strut clamp body": {
+  "match": "pumps_\\w+_clamp_\\d_body",
+  "split": true,
+  "parent": "strut_clamps",
+  "purpose": "Grips an engine strut and gives the link something to hold.",
+  "how_it_fits": "It closes round the strut together with its cap and has an ear for the link. Without it the back of the pod would have nothing to hang from.",
+  "why_this_design": "It holds by friction over a wide face, so the strut needs no hole.",
+  "material_why": "Aluminium is softer than the strut and cannot cut into its fibres.",
+  "rejected": [
+   {
+    "option": "An ear fixed to the strut",
+    "why_not": "The struts are carbon fibre and carry the engine's push; a hole would weaken them."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "strut clamp cap": {
+  "match": "pumps_\\w+_clamp_\\d_cap",
+  "split": true,
+  "parent": "strut_clamps",
+  "purpose": "Closes the clamp round the engine strut.",
+  "how_it_fits": "Two bolts pull it against the clamp body. Without it the body would lie loose on the strut.",
+  "why_this_design": "A small gap stays between cap and body, so the bolts squeeze the strut and not each other.",
+  "material_why": "The same aluminium as the body, so both halves press evenly.",
+  "rejected": [
+   {
+    "option": "A hinged clamp with one bolt",
+    "why_not": "The hinge has play and lets the clamp rattle."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "count": "count"
+  }
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "label": "exchanger_b in heat",
+ "step_mm": 0.5,
+ "lines": 263120,
+ "crossings": 30821176,
+ "stretches": 4346090,
+ "odd_lines": 0,
+ "chains": [
+  {
+   "fluid": "helium",
+   "segment": "heat: exchanger B helium",
+   "probes": [
+    "HXB_HE_IN",
+    "HXB_HE_OUT"
+   ],
+   "ok": true,
+   "region": 37527,
+   "volume_cm3": 5177.7
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "heat: exchanger B hydrogen",
+   "probes": [
+    "HXB_H2_IN",
+    "HXB_H2_OUT"
+   ],
+   "ok": false,
+   "region": 0,
+   "volume_cm3": 27152.4
+  }
+ ],
+ "problems": [
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "heat: exchanger B hydrogen",
+   "probe": "HXB_H2_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2543.3,
+     345.2,
+     -199.6
+    ],
+    "opening_mm": "about 2.5",
+    "where": "x=2543 r=399 t=330 deg",
+    "nearest_parts": [
+     "heat_hxb_head_front (0.65 mm)"
+    ],
+    "route": [
+     [
+      2570.0,
+      433.6,
+      -250.6
+     ],
+     [
+      2570.0,
+      384.6,
+      -222.3
+     ],
+     [
+      2558.4,
+      345.2,
+      -199.6
+     ],
+     [
+      2535.8,
+      314.5,
+      -181.8
+     ],
+     [
+      2535.8,
+      265.1,
+      -153.3
+     ],
+     [
+      2535.8,
+      221.6,
+      -146.7
+     ],
+     [
+      2535.8,
+      193.1,
+      -196.0
+     ],
+     [
+      2535.8,
+      164.9,
+      -245.0
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "heat: exchanger B hydrogen",
+   "probe": "HXB_H2_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2812.1,
+     286.7,
+     -173.9
+    ],
+    "opening_mm": "about 1.0",
+    "where": "x=2812 r=335 t=329 deg",
+    "nearest_parts": [
+     "heat_hxb_coil_11_1 (0.4 mm)",
+     "heat_hxb_coil_10_5 (3.37 mm)",
+     "heat_hxb_sleeve (3.97 mm)",
+     "heat_hxb_coil_11_6 (6.63 mm)"
+    ],
+    "route": [
+     [
+      2570.0,
+      433.6,
+      -250.6
+     ],
+     [
+      2665.0,
+      377.7,
+      -256.4
+     ],
+     [
+      2767.4,
+      285.7,
+      -221.8
+     ],
+     [
+      2871.1,
+      336.0,
+      -136.5
+     ],
+     [
+      2974.8,
+      411.0,
+      -201.7
+     ],
+     [
+      3076.1,
+      369.3,
+      -212.9
+     ],
+     [
+      3079.7,
+      243.3,
+      -140.1
+     ],
+     [
+      3079.7,
+      164.9,
+      -245.0
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "heat: exchanger B hydrogen",
+   "probe": "HXB_H2_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2812.3,
+     296.8,
+     -158.4
+    ],
+    "opening_mm": "about 1.0",
+    "where": "x=2812 r=336 t=332 deg",
+    "nearest_parts": [
+     "heat_hxb_coil_11_6 (0.68 mm)",
+     "heat_hxb_coil_10_5 (3.4 mm)",
+     "heat_hxb_sleeve (4.44 mm)",
+     "heat_hxb_coil_9_1 (7.03 mm)"
+    ],
+    "route": [
+     [
+      2570.0,
+      433.6,
+      -250.6
+     ],
+     [
+      2656.4,
+      369.6,
+      -260.4
+     ],
+     [
+      2759.7,
+      282.4,
+      -212.4
+     ],
+     [
+      2863.7,
+      346.4,
+      -135.6
+     ],
+     [
+      2968.7,
+      409.4,
+      -213.5
+     ],
+     [
+      3075.8,
+      374.1,
+      -225.5
+     ],
+     [
+      3076.2,
+      247.3,
+      -152.3
+     ],
+     [
+      3076.2,
+      164.9,
+      -245.0
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "more",
+   "fluid": "hydrogen",
+   "segment": "heat: exchanger B hydrogen",
+   "probe": "HXB_H2_IN",
+   "joined_with": "outside",
+   "text": "still joined after 3 holes were closed"
+  }
+ ],
+ "passed": false,
+ "linked_by_hand": [],
+ "seconds": 118.3,
+ "peak_MB": 509,
+ "modules": [
+  "heat"
+ ],
+ "parts": 84,
+ "virtual_plugs": [
+  "_cap_HTR_GAS_OUT",
+  "_cap_HTR_H2_IN",
+  "_cap_HTR_HE_IN",
+  "_cap_HTR_HE_OUT",
+  "_cap_HTR_LOX_IN",
+  "_cap_HXA_H2_IN",
+  "_cap_HXA_H2_OUT",
+  "_cap_HXA_HE_IN",
+  "_cap_HXA_HE_OUT",
+  "_cap_HXB_H2_IN",
+  "_cap_HXB_H2_OUT",
+  "_cap_HXB_HE_IN",
+  "_cap_HXB_HE_OUT",
+  "_plug_heater_burner"
+ ],
+ "left_out": []
+}

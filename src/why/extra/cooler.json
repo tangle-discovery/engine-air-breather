@@ -1,0 +1,14 @@
+{
+ "hatch_shield": {
+  "material_why": "Zirconia is a ceramic that passes very little heat, so the metal hatch behind it stays far cooler than the air in front.",
+  "override": {
+   "material_why": "made true and specific to this part"
+  }
+ },
+ "case_bolt": {
+  "why_this_design": "Forty-eight bolts of one size sit in one circle. Many bolts keep the wide, thin rim from opening between them."
+ },
+ "lift_eye": {
+  "why_this_design": "A simple eye on a thick foot takes a hook from any direction, and it can be unscrewed when the engine is in place."
+ }
+}

@@ -1,0 +1,601 @@
+{
+ "casing": {
+  "match": "^byp_\\d_casing$",
+  "purpose": "Holds the pressure around the flame and carries every burner part.",
+  "how_it_fits": "Clamped to the curved duct in front and screwed to the nozzle behind. Without it nothing around the flame has a wall or a support.",
+  "why_this_design": "The front widens gently so the air slows before it meets the fuel. The rear is a plain straight bore so that the inner parts can slide in one after another. Ring ribs stiffen the thin wall.",
+  "rejected": [
+   {
+    "option": "A step inside to locate the liner",
+    "why_not": "The first version had one, and the flame holder and spray bars could then no longer slide in from the rear."
+   }
+  ],
+  "material_why": "This nickel alloy stays strong when hot.",
+  "dimensions": {
+   "wall_mm": 2.5,
+   "bore_mm": 168.0,
+   "front_bore_mm": 130.0,
+   "ribs": 6
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "load"
+  ],
+  "assembly": {
+   "order": 1,
+   "arrives_from": "bench",
+   "seats_on": [],
+   "bench": "bypass burner"
+  }
+ },
+ "spray_bars": {
+  "match": "^byp_\\d_spray_bars$",
+  "purpose": "Spreads hydrogen evenly across the air stream.",
+  "how_it_fits": "Its rim sits against a shoulder in the casing and its six bars line up with six holes from the fuel ring. Without it the fuel would stay near the wall.",
+  "why_this_design": "Bars reach into the stream because air at the centre would otherwise get no fuel. The holes face sideways so each jet crosses the air.",
+  "rejected": [
+   {
+    "option": "Bars pushed in from outside through the casing",
+    "why_not": "In one piece with a centre body they could not be put in; as separate bars they would add six joints that could leak to the outside."
+   }
+  ],
+  "material_why": "The nickel alloy tolerates hot air on the outside and cool hydrogen inside.",
+  "dimensions": {
+   "bars": 6,
+   "hole_mm": 1.6,
+   "holes": 72,
+   "passage_mm": 4.8,
+   "rim_length_mm": 20.0
+  },
+  "conditions_wanted": [
+   "temperature",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 2,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "casing"
+   ],
+   "bench": "bypass burner"
+  }
+ },
+ "flame_holder": {
+  "match": "^byp_\\d_flame_holder$",
+  "purpose": "Keeps the flame in place in fast air.",
+  "how_it_fits": "Its rim is stacked between the spray bars and the liner. Without it the air would blow the flame out of the back.",
+  "why_this_design": "The V shape leaves calm, swirling air behind it where the flame can stay. Two rings and six arms pass the flame across the whole duct.",
+  "rejected": [
+   {
+    "option": "Fingers welded to the casing",
+    "why_not": "They could not be taken out for replacement, and this is one of the hottest parts."
+   }
+  ],
+  "material_why": "Nickel alloy for strength in hot gas.",
+  "dimensions": {
+   "rings": 2,
+   "arms": 6,
+   "sheet_mm": 1.5,
+   "rim_length_mm": 26.0
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 3,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "spray_bars"
+   ],
+   "bench": "bypass burner"
+  }
+ },
+ "liner": {
+  "match": "^byp_\\d_liner$",
+  "purpose": "Keeps the flame off the outer wall.",
+  "how_it_fits": "Centred by a slotted collar at each end and held endwise by the nozzle. Without it the casing would carry pressure and full flame heat at once.",
+  "why_this_design": "Air flows through the gap behind it and out through the holes. The waves stiffen the thin sheet, and the holes with the gap behind them damp noise.",
+  "rejected": [
+   {
+    "option": "A smooth sheet",
+    "why_not": "A thin smooth tube buckles more easily and has no give when it heats up faster than the casing."
+   }
+  ],
+  "material_why": "This nickel alloy forms and welds well as thin sheet and resists oxidation.",
+  "dimensions": {
+   "wall_mm": 1.2,
+   "holes": 180,
+   "hole_mm": 4.6,
+   "waves": 9,
+   "length_mm": 298.0
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 4,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "flame_holder"
+   ],
+   "bench": "bypass burner"
+  }
+ },
+ "nozzle": {
+  "match": "^byp_\\d_nozzle$",
+  "purpose": "Turns hot pressurised gas into thrust.",
+  "how_it_fits": "Screwed to the rear of the casing; it also closes in the liner. Without it the gas would leave slowly.",
+  "why_this_design": "It narrows, then widens, and its outlet changes from round to a curved slot that follows the circle of rocket chambers. The slanted end makes the side towards the chambers longer.",
+  "rejected": [
+   {
+    "option": "A round, square-cut outlet",
+    "why_not": "It leaves gaps between the round outlets and the chamber circle and does not follow the engine's shape."
+   }
+  ],
+  "material_why": "Weldable nickel alloy; its surface colours show where it runs hottest.",
+  "dimensions": {
+   "wall_mm": 2.8,
+   "inlet_bore_mm": 168.0,
+   "throat_height_mm": 104.0,
+   "outlet_width_mm": 184.0,
+   "outlet_height_mm": 110.0,
+   "screws": 20
+  },
+  "conditions_wanted": [
+   "temperature",
+   "pressure",
+   "load"
+  ],
+  "assembly": {
+   "order": 5,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "casing"
+   ],
+   "bench": "bypass burner"
+  }
+ },
+ "fuel_ring": {
+  "match": "^byp_\\d_fuel_ring$",
+  "purpose": "Feeds all six spray bars from one pipe.",
+  "how_it_fits": "Its six feet sit on flat pads on the casing. Without it each bar would need its own supply pipe.",
+  "why_this_design": "The pipe gets thinner away from the inlet because less fuel is left in it. It is open on the engine side, where the fuel gas ring passes close by.",
+  "rejected": [
+   {
+    "option": "A closed ring",
+    "why_not": "There is less room on the engine side, and an open ring can also grow freely when its temperature changes."
+   }
+  ],
+  "material_why": "Stainless steel keeps its toughness with cold hydrogen and is easy to weld.",
+  "dimensions": {
+   "inlet_bore_mm": 12.0,
+   "wall_mm": 1.8,
+   "feet": 6
+  },
+  "conditions_wanted": [
+   "pressure"
+  ],
+  "assembly": {
+   "order": 6,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "casing"
+   ],
+   "bench": "bypass burner"
+  }
+ },
+ "silver_blanket": {
+  "match": "^byp_\\d_silver_blanket_[12]$",
+  "purpose": "Shields the parts beside the burner entry from heat.",
+  "how_it_fits": "Two halves close around the widening front of the casing and are laced together. Without them the nearby fuel gas ring and the duct would heat each other.",
+  "why_this_design": "Two equal halves can be put on after the pipes. It is thinner on the side facing the fuel gas ring, where space is short.",
+  "rejected": [
+   {
+    "option": "One closed sleeve",
+    "why_not": "It could not pass over the joint and the fuel ring."
+   }
+  ],
+  "material_why": "A shiny silver face reflects heat.",
+  "dimensions": {
+   "thickness_min_mm": 1.8,
+   "thickness_max_mm": 6.0,
+   "halves": 2
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 7,
+   "arrives_from": "local +z",
+   "seats_on": [
+    "casing"
+   ],
+   "bench": "bypass burner"
+  }
+ },
+ "igniter": {
+  "match": "^byp_\\d_igniter$",
+  "purpose": "Lights the burner.",
+  "how_it_fits": "Bolted to a pad on the casing with its tip in a hole of the liner. Without it the fuel would not start to burn.",
+  "why_this_design": "It sits just behind the flame holder, where the air is calm.",
+  "rejected": [
+   {
+    "option": "An igniter in front of the flame holder",
+    "why_not": "The air is too fast there for a small flame to survive."
+   }
+  ],
+  "material_why": "Stainless steel body; the cooler outer end carries the cable.",
+  "dimensions": {
+   "count_per_burner": 1,
+   "clearance_mm": 0.5
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 8,
+   "arrives_from": "local, straight out from its pad",
+   "seats_on": [
+    "casing"
+   ],
+   "bench": "bypass burner"
+  }
+ },
+ "flame_sensor": {
+  "match": "^byp_\\d_flame_sensor$",
+  "purpose": "Tells the control system that the burner is alight.",
+  "how_it_fits": "Bolted to its own pad and looks through a hole in the liner. Without it unburned fuel could pass unnoticed.",
+  "why_this_design": "It looks at the calm zone behind the flame holder. Fins on its body shed heat before it reaches the cable.",
+  "rejected": [
+   {
+    "option": "Only a temperature sensor",
+    "why_not": "Metal warms slowly, so it would report a lost flame late."
+   }
+  ],
+  "material_why": "Bronze carries heat away from the sensing end well.",
+  "dimensions": {
+   "count_per_burner": 1,
+   "clearance_mm": 0.5
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 9,
+   "arrives_from": "local, straight out from its pad",
+   "seats_on": [
+    "casing"
+   ],
+   "bench": "bypass burner"
+  }
+ },
+ "support": {
+  "match": "^byp_\\d_support$",
+  "purpose": "Passes the push of the burner into the engine frame.",
+  "how_it_fits": "A saddle under the casing with a foot bolted to the thrust ring. Without it the long duct would carry the burner's weight and thrust.",
+  "why_this_design": "Three webs run from the foot to the saddle, with space between them for the two bolts.",
+  "rejected": [
+   {
+    "option": "A closed ring clamp",
+    "why_not": "It could not pass over the fuel pads and the rear flange, so it was split into a saddle and a strap."
+   }
+  ],
+  "material_why": "Titanium is strong for its weight and carries heat poorly, which protects the thrust ring.",
+  "dimensions": {
+   "bore_mm": 173.0,
+   "width_mm": 26.0,
+   "bolts": 2
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 10,
+   "arrives_from": "local -y",
+   "seats_on": [
+    "casing"
+   ],
+   "bench": "bypass burner"
+  }
+ },
+ "support_strap": {
+  "match": "^byp_\\d_support_strap$",
+  "purpose": "Closes the support around the burner.",
+  "how_it_fits": "Fits over the casing, with two screws into the saddle. Without it the burner could lift out of the saddle.",
+  "why_this_design": "A thin band with raised edges is stiff but light, and a small gap at the ends leaves room for tightening.",
+  "rejected": [
+   {
+    "option": "Welding the saddle to the casing",
+    "why_not": "The burner could then not be taken off the bracket."
+   }
+  ],
+  "material_why": "Same titanium as the saddle, so both grow equally.",
+  "dimensions": {
+   "bore_mm": 173.0,
+   "screws": 2
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 11,
+   "arrives_from": "local +y",
+   "seats_on": [
+    "support"
+   ],
+   "bench": "bypass burner"
+  }
+ },
+ "neck": {
+  "match": "^byp_\\d_neck$",
+  "purpose": "Carries the spare air past the pumps and outward around the rocket chambers.",
+  "how_it_fits": "Joins the flexible section to the burner. Without it the spare air has no way to the burner.",
+  "why_this_design": "A long gentle S-bend loses less pressure than two elbows. Two guide plates are made in one piece with it, and ring ribs stiffen the thin wall.",
+  "rejected": [
+   {
+    "option": "Guide plates made as a loose insert",
+    "why_not": "A curved insert cannot be slid into a curved pipe, so they became part of the duct."
+   }
+  ],
+  "material_why": "This nickel alloy welds well and copes with hot intake air.",
+  "dimensions": {
+   "wall_mm": 2.0,
+   "bore_mm": 130.0,
+   "ribs": 7,
+   "guide_plates": 2,
+   "guide_plate_mm": 3.2,
+   "sideways_shift_mm": 62.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 12,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "casing"
+   ],
+   "bench": "bypass duct"
+  }
+ },
+ "joint_clamp": {
+  "match": "^byp_\\d_joint_clamp_[12]$",
+  "purpose": "Holds the duct and the burner together.",
+  "how_it_fits": "Its V-shaped groove squeezes two tapered rims against each other. Without it the joint would open.",
+  "why_this_design": "Two equal halves with two screws take far less time to open than a ring of bolts and need less room.",
+  "rejected": [
+   {
+    "option": "A bolted flange",
+    "why_not": "It would be wider and heavier, and the nearby fuel ring leaves little space for a tool."
+   }
+  ],
+  "material_why": "Stainless steel is tough and slides well on the rims.",
+  "dimensions": {
+   "halves": 2,
+   "screws": 2,
+   "width_mm": 19.0
+  },
+  "conditions_wanted": [
+   "load",
+   "pressure"
+  ],
+  "assembly": {
+   "order": 13,
+   "arrives_from": "local +z",
+   "seats_on": [
+    "neck",
+    "casing"
+   ],
+   "bench": "bypass duct"
+  }
+ },
+ "gold_blanket": {
+  "match": "^byp_\\d_gold_blanket_[12]$",
+  "purpose": "Keeps the heat of the air inside the duct.",
+  "how_it_fits": "Two halves close around the straight part and are laced together. Without them the pumps beside the duct would be warmed.",
+  "why_this_design": "Only the straight part next to the pumps is wrapped. The bend stays bare so that its welds and sensors can be inspected.",
+  "rejected": [
+   {
+    "option": "Wrapping the whole duct",
+    "why_not": "It would hide the welds and sensors and add weight where nothing nearby needs protection."
+   }
+  ],
+  "material_why": "Gold reflects heat very well and does not tarnish.",
+  "dimensions": {
+   "thickness_min_mm": 1.8,
+   "thickness_max_mm": 6.3999999999999995,
+   "halves": 2
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 14,
+   "arrives_from": "local +z",
+   "seats_on": [
+    "neck"
+   ],
+   "bench": "bypass duct"
+  }
+ },
+ "harness": {
+  "match": "^byp_\\d_harness$",
+  "purpose": "Brings the temperature readings of the duct to one plug.",
+  "how_it_fits": "Clipped to four ribs, with a branch to each of four sensors. Without it the control system could not see how hot the duct is.",
+  "why_this_design": "It rests on the ribs, so it stays clear of the hot wall.",
+  "rejected": [
+   {
+    "option": "Four separate cables",
+    "why_not": "Each would need its own clips and plug."
+   }
+  ],
+  "material_why": "Glass-fibre sleeving does not melt near hot metal.",
+  "dimensions": {
+   "clips": 4,
+   "sensors": 4
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 15,
+   "arrives_from": "local, straight out from its clips",
+   "seats_on": [
+    "neck"
+   ],
+   "bench": "bypass duct"
+  }
+ },
+ "bellows": {
+  "match": "^byp_\\d_bellows$",
+  "purpose": "Lets the duct change length and move a little.",
+  "how_it_fits": "Welded between the front flange and the curved duct. Without it heat growth would push on the air cooler.",
+  "why_this_design": "Several shallow folds share the movement. They are kept low so that the flange bolts can be drawn out past them.",
+  "rejected": [
+   {
+    "option": "Higher folds",
+    "why_not": "The first version had them, and they blocked the way of the flange bolts."
+   }
+  ],
+  "material_why": "This nickel alloy bends many times without cracking.",
+  "dimensions": {
+   "wall_mm": 0.8,
+   "folds": 7,
+   "fold_height_mm": 6.2,
+   "bore_mm": 130.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 16,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "neck"
+   ],
+   "bench": "bypass duct"
+  }
+ },
+ "flange": {
+  "match": "^byp_\\d_flange$",
+  "purpose": "Joins the duct to the air cooler.",
+  "how_it_fits": "Bolted to the cooler. Its inner sleeve runs through the flexible section, and three pins slide in lugs on the duct. Without it the duct has no front joint.",
+  "why_this_design": "The sleeve keeps fast air away from the folds. The pins hold the duct in line but let it slide. The rim is cut away between bolts to save weight.",
+  "rejected": [
+   {
+    "option": "No sleeve",
+    "why_not": "Air rushing over open folds makes them vibrate."
+   }
+  ],
+  "material_why": "This nickel alloy keeps its bolt grip when warm.",
+  "dimensions": {
+   "bore_mm": 130.0,
+   "thickness_mm": 10.0,
+   "bolts": 12,
+   "pins": 3,
+   "pin_clearance_mm": 0.7
+  },
+  "conditions_wanted": [
+   "pressure",
+   "load"
+  ],
+  "assembly": {
+   "order": 17,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "bellows"
+   ],
+   "bench": "bypass duct"
+  }
+ },
+ "seal": {
+  "match": "^byp_\\d_seal$",
+  "purpose": "Stops air leaking from the front joint.",
+  "how_it_fits": "Lies in a groove of the front flange and is pressed against the cooler. Without it air would leak between the two flat faces.",
+  "why_this_design": "Its open C shape is springy, so it keeps touching when the joint moves slightly.",
+  "rejected": [
+   {
+    "option": "A rubber ring",
+    "why_not": "Rubber hardens and fails in hot intake air."
+   }
+  ],
+  "material_why": "Springy nickel alloy keeps its shape when hot.",
+  "dimensions": {
+   "height_mm": 3.0,
+   "count_per_duct": 1
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 18,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "flange"
+   ],
+   "bench": "bypass duct"
+  }
+ },
+ "front_bolt": {
+  "match": "^byp_\\d_bolt_\\d\\d$",
+  "purpose": "Clamps the front flange to the air cooler.",
+  "how_it_fits": "Passes through the flange into the cooler's port. Without the bolts the joint opens under pressure.",
+  "why_this_design": "Twelve small bolts press the seal more evenly than a few large ones.",
+  "rejected": [
+   {
+    "option": "Wide flanged heads",
+    "why_not": "They would hit the flexible section when the bolts are drawn out."
+   }
+  ],
+  "material_why": "This steel keeps its grip when warm.",
+  "dimensions": {
+   "count_per_duct": 12,
+   "diameter_mm": 8,
+   "circle_mm": 158.0
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 19,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "flange"
+   ],
+   "bench": ""
+  }
+ },
+ "support_bolt": {
+  "match": "^byp_\\d_support_bolt_[12]$",
+  "purpose": "Fastens the burner support to the thrust ring.",
+  "how_it_fits": "Passes through the foot of the bracket into the ring. Without them the burner's push has no way into the frame.",
+  "why_this_design": "Placed on both sides of the middle web so that a tool can reach them from the rear.",
+  "rejected": [
+   {
+    "option": "One larger bolt",
+    "why_not": "The bracket could then turn around it."
+   }
+  ],
+  "material_why": "This steel is strong and keeps its grip when warm.",
+  "dimensions": {
+   "count_per_duct": 2,
+   "diameter_mm": 8
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 20,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "support"
+   ],
+   "bench": ""
+  }
+ }
+}

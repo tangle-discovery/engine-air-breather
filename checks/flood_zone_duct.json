@@ -1,0 +1,128 @@
+{
+ "label": "duct in bypass",
+ "step_mm": 0.6,
+ "lines": 201828,
+ "crossings": 2874340,
+ "stretches": 1042796,
+ "odd_lines": 0,
+ "chains": [
+  {
+   "fluid": "air",
+   "segment": "bypass: duct 1",
+   "probes": [
+    "BYP_0",
+    "nozzle exit"
+   ],
+   "ok": false,
+   "region": 0,
+   "volume_cm3": 90740.8
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "bypass: burner fuel 1",
+   "probes": [
+    "BYPFUEL_0"
+   ],
+   "ok": true,
+   "region": 164468,
+   "volume_cm3": 42.1
+  }
+ ],
+ "problems": [
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "bypass: duct 1",
+   "probe": "BYP_0",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3789.4,
+     424.3,
+     -1.1
+    ],
+    "opening_mm": "wider than 10 (no narrow place found; the point is where the route first sees the outside)",
+    "where": "x=3789 r=424 t=360 deg",
+    "nearest_parts": [],
+    "route": [
+     [
+      2709.8,
+      477.7,
+      0.1
+     ],
+     [
+      2849.5,
+      457.3,
+      0.1
+     ],
+     [
+      3020.4,
+      475.9,
+      0.1
+     ],
+     [
+      3187.7,
+      464.5,
+      0.1
+     ],
+     [
+      3336.2,
+      456.7,
+      -1.1
+     ],
+     [
+      3489.2,
+      447.1,
+      -1.1
+     ],
+     [
+      3627.6,
+      424.3,
+      -1.1
+     ],
+     [
+      3790.0,
+      424.3,
+      -1.1
+     ]
+    ]
+   },
+   "note": "too wide to plug, so holes behind it are not searched"
+  }
+ ],
+ "passed": false,
+ "linked_by_hand": [],
+ "seconds": 49.1,
+ "peak_MB": 264,
+ "modules": [
+  "bypass"
+ ],
+ "parts": 35,
+ "virtual_plugs": [
+  "_cap_BYPFUEL_0",
+  "_cap_BYPFUEL_1",
+  "_cap_BYPFUEL_2",
+  "_cap_BYPFUEL_3",
+  "_cap_BYPFUEL_4",
+  "_cap_BYPFUEL_5",
+  "_cap_BYP_0",
+  "_cap_BYP_1",
+  "_cap_BYP_2",
+  "_cap_BYP_3",
+  "_cap_BYP_4",
+  "_cap_BYP_5",
+  "_plug_bypass_1",
+  "_plug_bypass_2",
+  "_plug_bypass_3",
+  "_plug_bypass_4",
+  "_plug_bypass_5",
+  "_plug_bypass_6",
+  "_plug_spray_1",
+  "_plug_spray_2",
+  "_plug_spray_3",
+  "_plug_spray_4",
+  "_plug_spray_5",
+  "_plug_spray_6"
+ ],
+ "left_out": []
+}

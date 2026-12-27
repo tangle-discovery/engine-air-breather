@@ -1,0 +1,1313 @@
+{
+ "air valve disc": {
+  "match": "lines_air_\\d_disc",
+  "split": true,
+  "parent": "air valve moving parts",
+  "purpose": "Lets the squeezed air through when it stands edge-on, and stops it when it stands across the pipe.",
+  "how_it_fits": "It sits on its shaft in the middle of the valve ring and nearly touches the bore all round. Without it the compressor could not be cut off from the chambers, and rocket gas could flow back into it.",
+  "why_this_design": "A thin disc turned by a quarter takes almost no length and leaves the pipe nearly open. A small gap to the bore keeps it from jamming when it warms up; for air a slight leak is harmless.",
+  "material_why": "It stands in the middle of the hot compressed air, warm on both sides with nothing to cool it. This nickel alloy hardly loses strength there.",
+  "rejected": [
+   {
+    "option": "A sliding gate",
+    "why_not": "It needs a pocket beside the pipe as large as the pipe itself, and there is no room between the pods."
+   },
+   {
+    "option": "A titanium disc",
+    "why_not": "Lighter, but a thin titanium edge in hot fast air that rubs on metal can catch fire."
+   }
+  ],
+  "dimensions": {
+   "across_mm": "size:0",
+   "typical_thickness_mm": "wall",
+   "count": "count"
+  }
+ },
+ "air valve shaft": {
+  "match": "lines_air_\\d_shaft",
+  "split": true,
+  "parent": "air valve moving parts",
+  "purpose": "Turns the disc from outside the pipe.",
+  "how_it_fits": "It runs right across the pipe through the disc, turns in two bronze sleeves and ends in the large gear. Without it the disc would hang loose in the air stream.",
+  "why_this_design": "It is one straight rod held on both sides of the pipe, so the push of the air on the closed disc is shared by two bearings and the rod does not bend.",
+  "material_why": "Hard bearing steel keeps a smooth surface where it turns in the bronze sleeves and does not wear a groove.",
+  "rejected": [
+   {
+    "option": "Two short stubs welded to the disc",
+    "why_not": "They would have to line up perfectly to turn freely; one rod is straight by itself."
+   },
+   {
+    "option": "A shaft held on one side only",
+    "why_not": "The closed disc would push its free end over until the edge rubbed on the bore."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "diameter_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "air valve large gear": {
+  "match": "lines_air_\\d_gear",
+  "split": true,
+  "parent": "air valve moving parts",
+  "purpose": "Turns the valve shaft slowly and with strength.",
+  "how_it_fits": "Fixed on the end of the valve shaft inside the gearbox, with its teeth in the small motor gear. Without it the little motor would be too weak to turn the disc against the air.",
+  "why_this_design": "Large wheel, small wheel: the motor turns many times for a quarter turn of the disc, so its small twist becomes a large one. Holes in the wheel save weight.",
+  "material_why": "Gear teeth press on a thin line of metal. Bearing steel is hard enough not to dent there.",
+  "rejected": [
+   {
+    "option": "A motor straight on the shaft",
+    "why_not": "It would have to be far bigger to give the same twist, and would stand out into the pod beside it."
+   }
+  ],
+  "dimensions": {
+   "diameter_mm": "size:0",
+   "width_mm": "size:2",
+   "holes": "holes",
+   "count": "count"
+  }
+ },
+ "air valve motor gear": {
+  "match": "lines_air_\\d_pinion",
+  "split": true,
+  "parent": "air valve moving parts",
+  "purpose": "Passes the turning of the motor to the large gear.",
+  "how_it_fits": "It is the end of the motor's own shaft and meets the large gear inside the gearbox. Without it the motor would spin and the valve would not move.",
+  "why_this_design": "Shaft and gear are cut from one piece, because a gear this small would be weakened by a hole through its middle.",
+  "material_why": "It turns far more often than the large gear, so its teeth wear first; hard bearing steel slows that down.",
+  "rejected": [
+   {
+    "option": "A separate gear pushed onto the shaft",
+    "why_not": "There is too little metal left between the shaft hole and the roots of the teeth."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "diameter_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "air valve shaft bearing": {
+  "match": "lines_air_\\d_bush_\\d",
+  "split": true,
+  "parent": "air valve bearings and seal",
+  "purpose": "Carries the turning shaft in the valve ring.",
+  "how_it_fits": "One sleeve is pressed into the ring at each side of the pipe, and the shaft turns inside. Without the sleeves the steel shaft would grind on the titanium ring and seize.",
+  "why_this_design": "The shaft only ever makes quarter turns, slowly, so a plain sleeve is enough and needs no oil.",
+  "material_why": "Bronze against hard steel slides well even when dry, and the cheap sleeve wears instead of the shaft.",
+  "rejected": [
+   {
+    "option": "Ball bearings",
+    "why_not": "Too thick for this slim ring, and small swings leave the balls always on the same spots."
+   }
+  ],
+  "dimensions": {
+   "bore_mm": "bore",
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "air valve shaft seal": {
+  "match": "lines_air_\\d_seal",
+  "split": true,
+  "parent": "air valve bearings and seal",
+  "purpose": "Keeps the squeezed air from leaking out along the shaft.",
+  "how_it_fits": "It sits round the shaft just outside the inner bearing, below the gearbox. Without it hot air would blow through the gears and the motor.",
+  "why_this_design": "A soft sleeve squeezed around the shaft follows it as it turns and closes the gap completely.",
+  "material_why": "This plastic (PTFE) is slippery, so the shaft turns easily in it, and it stands more heat than rubber.",
+  "rejected": [
+   {
+    "option": "Metal folds instead of a sliding seal",
+    "why_not": "They allow sliding, but not turning, which is what this shaft does."
+   }
+  ],
+  "dimensions": {
+   "bore_mm": "bore",
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "air valve gearbox": {
+  "match": "lines_air_\\d_gearbox",
+  "split": true,
+  "parent": "air valve drive",
+  "purpose": "Covers the two gears and holds them at the right distance.",
+  "how_it_fits": "Screwed to a flat pad on the valve ring, with the motor standing on top. Without it the gears would drift apart, slip, and collect dirt.",
+  "why_this_design": "One small closed box for both gears; its outline follows them closely because the pod beside it is near.",
+  "material_why": "Aluminium is light and easy to cut to this shape, and its hard dark skin resists scratches. The box sits outside the hot pipe.",
+  "rejected": [
+   {
+    "option": "Open gears on the pipe",
+    "why_not": "Loose wire or dirt could jam them, and nothing would hold the grease."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "height_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "air valve motor": {
+  "match": "lines_air_\\d_motor",
+  "split": true,
+  "parent": "air valve drive",
+  "purpose": "Opens and closes the air valve when the controller asks for it.",
+  "how_it_fits": "It stands on the gearbox, and its shaft is the small gear. Without the six motors nothing could switch the engine from breathing air to running as a rocket.",
+  "why_this_design": "An electric motor needs only a cable. It also holds the disc at any angle, so the air can be reduced and not only shut off.",
+  "material_why": "A steel shell guides the motor's own magnetism and protects the windings.",
+  "rejected": [
+   {
+    "option": "A piston driven by gas",
+    "why_not": "Each of the six valves would need its own small gas line in a very tight space."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "air bellows": {
+  "match": "lines_air_\\d_bellows",
+  "split": true,
+  "parent": "air bellows",
+  "purpose": "Takes up small movements between the compressor and the chambers.",
+  "how_it_fits": "Welded between the valve ring and the rear air pipe. Without it the pipes would crack, because the compressor and the chamber ring warm up and grow by different amounts.",
+  "why_this_design": "A thin wall bent into folds gives way like a concertina, but still holds the pressure all round.",
+  "material_why": "Folds are bent again and again. This springy nickel alloy stands that while warm.",
+  "rejected": [
+   {
+    "option": "A rigid pipe",
+    "why_not": "Both ends are fixed to parts that move against each other; one of the welds would tear."
+   },
+   {
+    "option": "A sliding sleeve joint",
+    "why_not": "It needs a rubbing seal, which would leak hot air beside the hydrogen pipes."
+   }
+  ],
+  "dimensions": {
+   "bore_mm": "hole",
+   "outside_mm": "size:0",
+   "wall_mm": "wall",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "air bellows sleeve": {
+  "match": "lines_air_\\d_braid",
+  "split": true,
+  "parent": "air bellows",
+  "purpose": "Stops the thin bellows from bulging or stretching.",
+  "how_it_fits": "Woven wire laid over the folds and held at both ends. Without it the pressure would pull the folds out straight like a paper lantern.",
+  "why_this_design": "A weave is strong along its wires but still lets the bellows bend sideways.",
+  "material_why": "Fine stainless wire is strong, does not rust and can be woven.",
+  "rejected": [
+   {
+    "option": "A solid outer tube",
+    "why_not": "It would stop the bellows from bending, which is its only task."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "thickness_mm": "wall",
+   "count": "count"
+  }
+ },
+ "helium link flange": {
+  "match": "lines_he_(hot|cold)_link_flange_\\d",
+  "split": true,
+  "parent": "helium couplings",
+  "purpose": "Joins the short flexible helium link to its neighbour.",
+  "how_it_fits": "Each link has one at both ends: one bolts to the cooler, the other to the heater or the helium pump. Without them the link would have to be welded in place and the pods could never be taken off.",
+  "why_this_design": "Eight bolts and a groove for a metal ring fit on this small plate. The plate is thick, because a thin one would bend between the bolts and leak.",
+  "material_why": "It is squeezed by bolts while 100 bar of helium tries to pry it open; this nickel alloy stays stiff when hot.",
+  "rejected": [
+   {
+    "option": "A clamp ring over two rims",
+    "why_not": "The fixed ports on the cooler and the pods have bolt holes, so the link has to match them."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "thickness_mm": "size:2",
+   "holes": "holes",
+   "count": "count"
+  }
+ },
+ "helium link bellows": {
+  "match": "lines_he_(hot|cold)_link_bellows",
+  "split": true,
+  "parent": "helium couplings",
+  "purpose": "Lets the cooler and the pods move a little without pushing on each other.",
+  "how_it_fits": "Welded between the two flanges of the link. Without its folds the bolts would have to carry all the heat growth, and the joint would open.",
+  "why_this_design": "Three folds are all that fits: the gap between cooler and pod is only a hand's width, two flanges included.",
+  "material_why": "The folds must be thin to bend and strong to hold the helium. This nickel alloy does both and can be welded to the flanges.",
+  "rejected": [
+   {
+    "option": "A plain spacer ring",
+    "why_not": "It leaves no give between two bodies that are both bolted down."
+   },
+   {
+    "option": "A longer bellows",
+    "why_not": "It would be softer, but the distance is fixed by the cooler wall and the pod."
+   }
+  ],
+  "dimensions": {
+   "bore_mm": "hole",
+   "outside_mm": "size:0",
+   "wall_mm": "wall",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "hot helium bellows": {
+  "match": "lines_he_drop_\\d",
+  "split": true,
+  "parent": "hot helium drops",
+  "purpose": "Leads the hottest helium into and out of the turbine.",
+  "how_it_fits": "Welded between the turbine casing and the pod straight above it. Without its give the turbine would be pulled sideways as everything warms up, and its blades would rub.",
+  "why_this_design": "This is the shortest possible path, and all of it is flexible. A longer pipe would lose heat that the turbine needs.",
+  "material_why": "It carries helium at red heat under high pressure; this nickel alloy holds its strength there better than any steel.",
+  "rejected": [
+   {
+    "option": "A long bend round the outside of the pods",
+    "why_not": "It would give way easily too, but loses heat and pressure on its way to the turbine."
+   }
+  ],
+  "dimensions": {
+   "bore_mm": "hole",
+   "wall_mm": "wall",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "hot helium bellows sleeve": {
+  "match": "lines_he_drop_\\d_braid",
+  "split": true,
+  "parent": "hot helium drops",
+  "purpose": "Keeps the hot helium bellows from bulging and stretching.",
+  "how_it_fits": "Woven wire over the folds, fixed at both ends. Without it the pressure would pull the bellows lengthways and push the turbine and the pod apart.",
+  "why_this_design": "The wires cross at an angle, so they lock when pulled but let the pipe bend.",
+  "material_why": "Stainless steel wire can be woven fine and keeps enough strength when it is hot.",
+  "rejected": [
+   {
+    "option": "Tie rods beside the bellows",
+    "why_not": "There is no room for rods and their brackets between turbine and pod."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "thickness_mm": "wall",
+   "count": "count"
+  }
+ },
+ "main valve body": {
+  "match": "lines_(fuel|lox)_valve_body",
+  "split": true,
+  "parent": "poppet valve bodies",
+  "purpose": "Leads the flow up through a round seat and out again.",
+  "how_it_fits": "Welded into the pipe on both sides, with the valve cover bolted on top. Without it the pumps could not be shut off from the engine.",
+  "why_this_design": "The flow rises through the seat from below, so it presses evenly all round the valve head and cannot tilt it.",
+  "material_why": "The hydrogen valve is light aluminium, which stays tough in extreme cold. The oxygen valve is nickel alloy, because aluminium can burn in high-pressure oxygen if a particle strikes it.",
+  "rejected": [
+   {
+    "option": "A ball valve",
+    "why_not": "It opens suddenly; a lifting head opens gently, which spares the turbines."
+   },
+   {
+    "option": "A turning disc in the pipe",
+    "why_not": "It always stays in the way of the flow and leaks more when shut."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "typical_wall_mm": "wall",
+   "count": "count"
+  }
+ },
+ "main valve cover": {
+  "match": "lines_(fuel|lox)_valve_bonnet",
+  "split": true,
+  "parent": "poppet valve bodies",
+  "purpose": "Closes the top of the valve and keeps the stem in line.",
+  "how_it_fits": "Six screws hold it to the valve body, and the stem runs through its middle. Without it the head and the seat could not be put in or replaced.",
+  "why_this_design": "It is the lid for repairs: with it off, the head, the guide and the seat lift out in one line.",
+  "material_why": "Titanium is light and holds the full pressure in a thin plate. It also passes little cold on to the drive above.",
+  "rejected": [
+   {
+    "option": "A body closed for good by a weld",
+    "why_not": "The seat wears in time and could then not be changed."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "height_mm": "size:2",
+   "typical_thickness_mm": "wall",
+   "count": "count"
+  }
+ },
+ "main valve seat": {
+  "match": "lines_(fuel|lox)_valve_seat",
+  "split": true,
+  "parent": "poppet valve trim",
+  "purpose": "Gives the valve head a smooth ring to close against.",
+  "how_it_fits": "Pressed into the valve body below the head. Without it the head would close on the body itself, and one scratch would ruin the whole valve.",
+  "why_this_design": "A separate ring can be made very smooth and can be exchanged when it is worn.",
+  "material_why": "Bronze is softer than the titanium head, so it moulds itself to the head, and it is hard to set alight in oxygen.",
+  "rejected": [
+   {
+    "option": "A plastic ring",
+    "why_not": "It would seal better at first but turns hard and brittle in the cold."
+   }
+  ],
+  "dimensions": {
+   "bore_mm": "bore",
+   "outside_mm": "size:0",
+   "height_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "main valve head and stem": {
+  "match": "lines_(fuel|lox)_valve_poppet",
+  "split": true,
+  "parent": "poppet valve trim",
+  "purpose": "Lifts to let the flow through and drops to stop it.",
+  "how_it_fits": "The head rests on the seat, and the stem runs up through the guide to the piston. Without it the valve would be only a bent pipe.",
+  "why_this_design": "Head and stem are one piece, so nothing can come loose and be swept into the chambers. The head is rounded below so that the flow parts smoothly.",
+  "material_why": "Titanium is light, so the spring can close it quickly, and it stays tough in the cold.",
+  "rejected": [
+   {
+    "option": "A head screwed onto the stem",
+    "why_not": "A thread in a fast, shaking flow can work loose."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "head_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "main valve stem bellows": {
+  "match": "lines_(fuel|lox)_valve_bellows",
+  "split": true,
+  "parent": "poppet valve trim",
+  "purpose": "Seals the moving stem without any rubbing.",
+  "how_it_fits": "Fixed to the stem at one end and to the cover at the other, it folds as the stem lifts. Without it hydrogen or oxygen would leak out along the stem.",
+  "why_this_design": "Thin metal folds have no gap at all, while any sliding seal has a small one.",
+  "material_why": "The folds must bend in deep cold without cracking, which this nickel alloy does.",
+  "rejected": [
+   {
+    "option": "Only a sliding ring on the stem",
+    "why_not": "It hardens in the cold and then lets gas past."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "wall_mm": "wall",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "main valve stem guide": {
+  "match": "lines_(fuel|lox)_valve_bush",
+  "split": true,
+  "parent": "poppet valve trim",
+  "purpose": "Keeps the sliding stem straight.",
+  "how_it_fits": "A sleeve in the valve cover with the stem running through it. Without it the head would land crooked on its seat and leak on one side.",
+  "why_this_design": "It is longer than it is wide in the bore, because a short guide lets a stem tilt.",
+  "material_why": "Bronze slides on titanium without seizing, even dry and cold.",
+  "rejected": [
+   {
+    "option": "The stem running in the cover itself",
+    "why_not": "Titanium on titanium sticks and tears when it slides."
+   }
+  ],
+  "dimensions": {
+   "bore_mm": "bore",
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "main valve piston": {
+  "match": "lines_(fuel|lox)_valve_piston",
+  "split": true,
+  "parent": "poppet valve actuator",
+  "purpose": "Turns gas pressure into the lift of the valve head.",
+  "how_it_fits": "It sits on top of the stem inside the small cylinder, with the spring above it. Without it nothing could lift the head against the spring.",
+  "why_this_design": "It is wider than the valve seat, so a modest gas pressure below it beats both the spring and the pressure on the head.",
+  "material_why": "Aluminium is light, so the piston starts and stops quickly.",
+  "rejected": [
+   {
+    "option": "A flat rubber skin instead of a piston",
+    "why_not": "It allows only a short lift and turns stiff in the cold."
+   }
+  ],
+  "dimensions": {
+   "diameter_mm": "size:0",
+   "height_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "main valve piston ring": {
+  "match": "lines_(fuel|lox)_valve_piston_ring",
+  "split": true,
+  "parent": "poppet valve actuator",
+  "purpose": "Keeps the working gas on one side of the piston.",
+  "how_it_fits": "It lies in a groove round the piston and slides on the cylinder wall. Without it the gas would slip past and the piston would not move.",
+  "why_this_design": "One soft ring in a groove presses itself outwards when gas gets behind it.",
+  "material_why": "This plastic (PTFE) slides without grease; grease must not come near oxygen.",
+  "rejected": [
+   {
+    "option": "A rubber ring",
+    "why_not": "It needs grease and sticks to the wall in the cold."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "bore_mm": "bore",
+   "height_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "main valve cylinder": {
+  "match": "lines_(fuel|lox)_valve_cylinder",
+  "split": true,
+  "parent": "poppet valve actuator",
+  "purpose": "Forms the small pressure chamber in which the piston slides.",
+  "how_it_fits": "It stands on the valve cover and is closed by a cap on top. Without it the gas could not push the piston.",
+  "why_this_design": "Ribs round the outside stiffen it and lose heat. It is kept apart from the cold valve by the cover, so it does not ice up inside.",
+  "material_why": "Aluminium with a hard skin: light, and smooth enough for the plastic ring to slide on for a long time.",
+  "rejected": [
+   {
+    "option": "A cylinder cut into the valve body",
+    "why_not": "The piston would then work at the temperature of liquid hydrogen."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "height_mm": "size:2",
+   "typical_wall_mm": "wall",
+   "count": "count"
+  }
+ },
+ "main valve spring": {
+  "match": "lines_(fuel|lox)_valve_spring",
+  "split": true,
+  "parent": "poppet valve actuator",
+  "purpose": "Shuts the valve by itself when the gas pressure is lost.",
+  "how_it_fits": "Squeezed between the piston and the end cap. Without it a broken gas line would leave the valve open, with fuel or oxygen still flowing.",
+  "why_this_design": "It is already squeezed when it is fitted, so it pushes at all times. Safety must not depend on power or pressure.",
+  "material_why": "A spring must return to its length thousands of times. This nickel alloy does so in heat and in cold.",
+  "rejected": [
+   {
+    "option": "Gas to open and gas to close",
+    "why_not": "If the gas is lost, the valve stays wherever it was."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "wire_mm": "wall",
+   "count": "count"
+  }
+ },
+ "main valve end cap": {
+  "match": "lines_(fuel|lox)_valve_cap",
+  "split": true,
+  "parent": "poppet valve actuator",
+  "purpose": "Closes the cylinder and holds the spring down.",
+  "how_it_fits": "Fixed on top of the cylinder, with the lift sensor on it. Without it the spring would push the piston out of the top.",
+  "why_this_design": "A flat lid with a hole in the middle lets the sensor see the end of the stem directly.",
+  "material_why": "Titanium resists the constant push of the spring in a thin, light plate.",
+  "rejected": [
+   {
+    "option": "A cap and cylinder in one piece",
+    "why_not": "The spring and the piston could then not be put in from above."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "height_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "main valve lift sensor": {
+  "match": "lines_(fuel|lox)_valve_sensor",
+  "split": true,
+  "parent": "poppet valve actuator",
+  "purpose": "Reports how far the valve is open.",
+  "how_it_fits": "It sits on the end cap over the end of the stem. Without it the controller would know what it asked for, but not what the valve did.",
+  "why_this_design": "It reads the stem itself and not the gas pressure, because a stuck valve would still show pressure.",
+  "material_why": "A closed stainless steel can keeps moisture out when frost thaws.",
+  "rejected": [
+   {
+    "option": "A switch at each end",
+    "why_not": "It shows only open and shut, not a valve that is stuck halfway."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "tank valve body": {
+  "match": "lines_(h2|lox)_inlet_body",
+  "split": true,
+  "parent": "ball valve shell",
+  "purpose": "The strong shell round the drilled ball.",
+  "how_it_fits": "It bolts straight onto the pump inlet and carries the end cap, the drive and the stem. Without it a tank could not be shut off from its pump.",
+  "why_this_design": "It is open on one side, so that the ball and its two seats can be put in one after the other.",
+  "material_why": "This light aluminium alloy gets tougher, not brittle, in deep cold, and the pressure here is low.",
+  "rejected": [
+   {
+    "option": "A shell in one closed piece",
+    "why_not": "The ball would never get inside."
+   },
+   {
+    "option": "A separate valve further along the pipe",
+    "why_not": "It would add one more joint and a stretch of pipe before the pump."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "typical_wall_mm": "wall",
+   "count": "count"
+  }
+ },
+ "tank valve end cap": {
+  "match": "lines_(h2|lox)_inlet_cap",
+  "split": true,
+  "parent": "ball valve shell",
+  "purpose": "Closes the valve and holds the ball and its seats in place.",
+  "how_it_fits": "Screwed to the open side of the body, with the flexible inlet welded to it. Without it the ball would fall out.",
+  "why_this_design": "It presses the two soft seats against the ball by just the right amount when it is bolted flat on the body.",
+  "material_why": "Titanium is stiff for its weight, so the thin cap does not bow and let the seats go slack.",
+  "rejected": [
+   {
+    "option": "A screwed ring inside the body",
+    "why_not": "A large fine thread seizes easily, and turning it would twist the soft seats."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "height_mm": "size:2",
+   "typical_wall_mm": "wall",
+   "count": "count"
+  }
+ },
+ "tank valve ball": {
+  "match": "lines_(h2|lox)_inlet_ball",
+  "split": true,
+  "parent": "ball and seats",
+  "purpose": "Opens or shuts the way from the tank with a quarter turn.",
+  "how_it_fits": "It is held between two soft seats and turned by the stem in its slot. Without it the tank would drain through the pump whenever the engine is off.",
+  "why_this_design": "The hole through it is as wide as the pipe. When it is open the flow does not notice it, so the liquid does not start to boil just before the pump.",
+  "material_why": "Stainless steel can be polished like a mirror, stays tough in the cold and does not burn in low-pressure oxygen.",
+  "rejected": [
+   {
+    "option": "A turning disc",
+    "why_not": "It stays in the middle of the flow and stirs it up right before the pump."
+   }
+  ],
+  "dimensions": {
+   "diameter_mm": "size:0",
+   "bore_mm": "hole",
+   "count": "count"
+  }
+ },
+ "tank valve seat": {
+  "match": "lines_(h2|lox)_inlet_seat_\\d",
+  "split": true,
+  "parent": "ball and seats",
+  "purpose": "Seals softly against the polished ball.",
+  "how_it_fits": "One on each side of the ball, pressed on it by the end cap. Without them liquid would run round the outside of the ball.",
+  "why_this_design": "The face is hollowed to the shape of the ball, so it touches along a full ring.",
+  "material_why": "PTFE is one of the few plastics that stay a little soft in liquid hydrogen, and it does not react with oxygen.",
+  "rejected": [
+   {
+    "option": "Metal seats",
+    "why_not": "They need far more force to seal and would scratch the ball."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "bore_mm": "bore",
+   "height_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "tank valve stem": {
+  "match": "lines_(h2|lox)_inlet_stem",
+  "split": true,
+  "parent": "ball valve actuator",
+  "purpose": "Turns the drilled ball from outside the valve.",
+  "how_it_fits": "Its square end fits a slot in the ball, and the small gear sits on its other end. Without it the ball could not be moved.",
+  "why_this_design": "The square end is loose in the slot, so the pressure can press the ball onto its seat without bending the stem.",
+  "material_why": "All the twist goes through a thin neck; this nickel alloy is strong and stays tough in the cold.",
+  "rejected": [
+   {
+    "option": "A stem welded to the ball",
+    "why_not": "It would hold the ball off its seat, and nothing could be taken apart."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "diameter_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "tank valve stem bearing": {
+  "match": "lines_(h2|lox)_inlet_bush",
+  "split": true,
+  "parent": "ball valve actuator",
+  "purpose": "Carries the stem and lets it turn easily.",
+  "how_it_fits": "A sleeve in the body wall round the stem. Without it the side push of the gear would press the stem against the aluminium and dig in.",
+  "why_this_design": "A plain sleeve is enough for quarter turns and takes up little length.",
+  "material_why": "Bronze slides on nickel alloy without sticking and needs no grease, which would freeze.",
+  "rejected": [
+   {
+    "option": "Needle rollers",
+    "why_not": "Small rollers rust and jam when frost melts around them."
+   }
+  ],
+  "dimensions": {
+   "bore_mm": "bore",
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "tank valve stem seal": {
+  "match": "lines_(h2|lox)_inlet_packing",
+  "split": true,
+  "parent": "ball valve actuator",
+  "purpose": "Stops the liquid from leaking out along the stem.",
+  "how_it_fits": "A soft sleeve squeezed round the stem outside the bearing. Without it cold liquid would drip into the drive and freeze it.",
+  "why_this_design": "It is long and soft: a scratch on the stem then has to cross the whole length before anything leaks.",
+  "material_why": "PTFE stays slippery and slightly soft in the cold, when rubber is as hard as glass.",
+  "rejected": [
+   {
+    "option": "A rubber ring",
+    "why_not": "It would freeze hard and crack at the first turn."
+   }
+  ],
+  "dimensions": {
+   "bore_mm": "bore",
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "tank valve drive housing": {
+  "match": "lines_(h2|lox)_inlet_housing",
+  "split": true,
+  "parent": "ball valve actuator",
+  "purpose": "Holds the sliding rack that turns the stem.",
+  "how_it_fits": "Screwed flat beside the valve body, with a cover on each end. Without it the rack would have no track to slide in.",
+  "why_this_design": "It lies flat along the valve, because nothing may stick out beyond the engine's outer limit here.",
+  "material_why": "Aluminium with a hard dark skin: light, and hard-wearing where the piston slides.",
+  "rejected": [
+   {
+    "option": "A tall cylinder with a crank",
+    "why_not": "It would stand out above the engine's outline."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "height_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "tank valve gear": {
+  "match": "lines_(h2|lox)_inlet_pinion",
+  "split": true,
+  "parent": "ball valve actuator",
+  "purpose": "Turns straight movement into a quarter turn.",
+  "how_it_fits": "Fixed on the stem, with its teeth in the rack. Without it the sliding piston could not turn the ball.",
+  "why_this_design": "It is small, so a short stroke of the rack is enough for the whole quarter turn.",
+  "material_why": "A few teeth carry all the force; hard bearing steel keeps them from bending or chipping.",
+  "rejected": [
+   {
+    "option": "A lever and pin",
+    "why_not": "Its force changes with the angle and is weakest at the ends, just where the ball is hardest to turn."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "width_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "tank valve rack": {
+  "match": "lines_(h2|lox)_inlet_rack",
+  "split": true,
+  "parent": "ball valve actuator",
+  "purpose": "A double piston whose teeth turn the ball.",
+  "how_it_fits": "Gas pushes it along the housing, and its middle part has teeth that turn the small gear. Without it the gas pressure would have nothing to push on.",
+  "why_this_design": "A piston at each end keeps it straight, so the teeth stay in mesh along the whole stroke.",
+  "material_why": "Titanium is light, so it moves fast, and it is strong enough for the teeth at this slow, rare movement.",
+  "rejected": [
+   {
+    "option": "One piston and a separate toothed bar",
+    "why_not": "The joint between them would wear and make the ball stop short."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "piston_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "tank valve drive end cover": {
+  "match": "lines_(h2|lox)_inlet_end_\\d",
+  "split": true,
+  "parent": "ball valve actuator",
+  "purpose": "Closes one end of the drive cylinder.",
+  "how_it_fits": "One at each end, pressing on a return spring. Without it the gas would escape and the spring would fly out.",
+  "why_this_design": "Both ends are alike. The cover also limits the stroke, so the ball stops exactly open or shut.",
+  "material_why": "It only sees modest gas pressure, so light aluminium is enough.",
+  "rejected": [
+   {
+    "option": "A closed end cut from the solid",
+    "why_not": "The bore could then not be finished right through, and the piston could go in from one side only."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "height_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "tank valve return spring": {
+  "match": "lines_(h2|lox)_inlet_spring_\\d",
+  "split": true,
+  "parent": "ball valve actuator",
+  "purpose": "Pushes the piston back when the gas is released.",
+  "how_it_fits": "Sits between the piston and the end cover. Without it a lost gas line would leave the tank open.",
+  "why_this_design": "It has few, thick turns, because there is hardly any length left beside the piston.",
+  "material_why": "This nickel alloy keeps its spring force when the valve is icy cold.",
+  "rejected": [
+   {
+    "option": "One long spring on one side",
+    "why_not": "It would make the drive longer than the space under the outer limit."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "wire_mm": "wall",
+   "count": "count"
+  }
+ },
+ "tank valve turn sensor": {
+  "match": "lines_(h2|lox)_inlet_sensor",
+  "split": true,
+  "parent": "ball valve actuator",
+  "purpose": "Tells the controller whether the ball is open or shut.",
+  "how_it_fits": "Mounted over the end of the stem. Without it the pump could be started against a closed valve and run dry.",
+  "why_this_design": "It reads the stem and not the piston, so it also notices worn or broken teeth.",
+  "material_why": "A stainless steel case stays tight when frost forms and melts on it.",
+  "rejected": [
+   {
+    "option": "Reading the gas pressure in the drive",
+    "why_not": "Pressure can be there while the ball is stuck."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "tank inlet bellows": {
+  "match": "lines_(h2|lox)_inlet_bellows",
+  "split": true,
+  "parent": "tank connection",
+  "purpose": "Lets the vehicle's tank pipe move a little without straining the pump.",
+  "how_it_fits": "Welded between the valve cap and the tank flange. Without it every movement of the tank pipe would bend the pump on its mounts.",
+  "why_this_design": "Four shallow folds with rods round them: free to bend sideways, but unable to grow longer.",
+  "material_why": "It must bend while filled with liquid at its coldest; this nickel alloy stays springy there.",
+  "rejected": [
+   {
+    "option": "A rubber or plastic hose",
+    "why_not": "It would freeze stiff and crack."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "bore_mm": "hole",
+   "wall_mm": "wall",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "tank flange": {
+  "match": "lines_(h2|lox)_inlet_tank_flange",
+  "split": true,
+  "parent": "tank connection",
+  "purpose": "The face where the vehicle's tank pipe arrives.",
+  "how_it_fits": "Welded to the outer end of the bellows and held by four rods. Without it there would be no standard place to connect a tank.",
+  "why_this_design": "A flat ring with bolt holes is the simplest joint that can be opened many times without wear.",
+  "material_why": "Titanium keeps the overhanging end light, so the bellows does not sag.",
+  "rejected": [
+   {
+    "option": "A welded connection",
+    "why_not": "The engine could then not be taken off the vehicle."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "bore_mm": "hole",
+   "thickness_mm": "size:2",
+   "holes": "holes",
+   "count": "count"
+  }
+ },
+ "tank bellows rod": {
+  "match": "lines_(h2|lox)_inlet_tie_\\d",
+  "split": true,
+  "parent": "tank connection",
+  "purpose": "Stops the pressure inside from stretching the bellows.",
+  "how_it_fits": "Four rods run beside the folds from the valve cap to the tank flange. Without them the bellows would grow longer and push the tank pipe away.",
+  "why_this_design": "Rods hold only the length. The flange can still tilt and shift sideways, which is the movement that matters.",
+  "material_why": "A slim rod in pure pull should be strong steel; it is also free of rust in the frost.",
+  "rejected": [
+   {
+    "option": "Woven wire round the bellows",
+    "why_not": "It also stiffens the bellows against sideways movement, which is wanted here."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "head_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "trim valve body": {
+  "match": "lines_trim_body",
+  "split": true,
+  "parent": "oxygen trim valve",
+  "purpose": "Holds the small opening that sets how much oxygen the heater gets.",
+  "how_it_fits": "Welded into the thin oxygen pipe between the main oxygen line and the heater. Without it the heater would burn too hot or too cold.",
+  "why_this_design": "It is cut from one small block with three holes that join: in, out and one for the needle.",
+  "material_why": "Oxygen under pressure can set many metals alight. This nickel alloy resists that far better than steel or aluminium.",
+  "rejected": [
+   {
+    "option": "A fixed plate with a hole",
+    "why_not": "It gives one flow only, but the heater needs more or less as the engine changes speed."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "height_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "trim valve seat": {
+  "match": "lines_trim_seat",
+  "split": true,
+  "parent": "oxygen trim valve",
+  "purpose": "The round opening that the needle closes bit by bit.",
+  "how_it_fits": "A small ring in the valve body, with the needle tip in its hole. Without it fast oxygen would wear away the body itself.",
+  "why_this_design": "It is separate, because this is the one place where the oxygen is fastest and wears the metal.",
+  "material_why": "Bronze is hard to set alight in oxygen and is softer than the needle, so the cheap ring wears first.",
+  "rejected": [
+   {
+    "option": "A hole drilled straight in the body",
+    "why_not": "When it wears, the whole valve has to be cut out of the pipe."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "bore_mm": "bore",
+   "height_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "trim valve needle": {
+  "match": "lines_trim_needle",
+  "split": true,
+  "parent": "oxygen trim valve",
+  "purpose": "A tapered pin that changes the flow gently.",
+  "how_it_fits": "Its tip sits in the seat, and its other end is a screw thread in the drive nut. Without it the opening would always be full size.",
+  "why_this_design": "The taper is long and slim, so a full turn of the nut changes the opening by very little.",
+  "material_why": "Hard bearing steel keeps its point sharp in the fast flow.",
+  "rejected": [
+   {
+    "option": "A small ball or a flap",
+    "why_not": "A slight turn changes the flow a lot, so it could not be set finely."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "diameter_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "trim valve gland": {
+  "match": "lines_trim_gland",
+  "split": true,
+  "parent": "oxygen trim valve",
+  "purpose": "Guides the needle and keeps the oxygen in.",
+  "how_it_fits": "A sleeve round the needle where it leaves the valve body. Without it oxygen would leak into the motor.",
+  "why_this_design": "One soft sleeve does two tasks, guiding and sealing, in a space of a few millimetres.",
+  "material_why": "PTFE is safe in oxygen and slippery without grease.",
+  "rejected": [
+   {
+    "option": "A greased rubber ring",
+    "why_not": "Grease can catch fire in high-pressure oxygen."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "bore_mm": "bore",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "trim valve drive housing": {
+  "match": "lines_trim_yoke",
+  "split": true,
+  "parent": "oxygen trim valve",
+  "purpose": "Holds the screw drive in line with the needle.",
+  "how_it_fits": "It stands between the valve body and the motor, with the drive nut turning inside. Without it the nut would push itself away and not the needle.",
+  "why_this_design": "Its open sides keep the cold of the oxygen away from the motor and let one see the needle move.",
+  "material_why": "The forces are small, so light aluminium will do.",
+  "rejected": [
+   {
+    "option": "The motor bolted straight on the body",
+    "why_not": "The motor would freeze, and a leak would run into it."
+   }
+  ],
+  "dimensions": {
+   "width_mm": "size:0",
+   "height_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "trim valve drive nut": {
+  "match": "lines_trim_nut",
+  "split": true,
+  "parent": "oxygen trim valve",
+  "purpose": "Turns on the needle's thread and moves it in or out.",
+  "how_it_fits": "It is turned by the motor and held in the drive housing, while the needle cannot turn. Without it the motor's turning would not become a straight movement.",
+  "why_this_design": "A fine thread moves the needle a fraction of a millimetre per turn and holds it there without power.",
+  "material_why": "Bronze runs on the steel thread without seizing.",
+  "rejected": [
+   {
+    "option": "A lever",
+    "why_not": "It would need constant force to hold the needle against the oxygen."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "length_mm": "size:2",
+   "bore_mm": "bore",
+   "count": "count"
+  }
+ },
+ "trim valve motor": {
+  "match": "lines_trim_motor",
+  "split": true,
+  "parent": "oxygen trim valve",
+  "purpose": "Turns the drive nut in tiny, exact steps.",
+  "how_it_fits": "It stands on top of the drive housing. Without it the oxygen flow could be set once by hand, but not changed while running.",
+  "why_this_design": "A step motor moves by a fixed amount per electric pulse, so the controller always knows where the needle is.",
+  "material_why": "An aluminium shell carries away the heat of the windings; the parts inside are not drawn.",
+  "rejected": [
+   {
+    "option": "A gas-driven piston",
+    "why_not": "It is good at open and shut, but poor at stopping in between."
+   }
+  ],
+  "dimensions": {
+   "width_mm": "size:0",
+   "height_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "hot gas flange": {
+  "match": "lines_gas_flange",
+  "split": true,
+  "parent": "hot gas link",
+  "purpose": "Bolts the hot gas pipe to the heater.",
+  "how_it_fits": "Eight bolts hold it to the heater outlet, with a metal ring in between. Without it the heater could not be lifted out of the engine.",
+  "why_this_design": "It is thin, because the oxygen ring passes a few millimetres behind it.",
+  "material_why": "It touches the hottest gas outside the chambers. This nickel alloy stays stiff there, so the joint keeps its squeeze.",
+  "rejected": [
+   {
+    "option": "A welded joint",
+    "why_not": "The heater pod is one of the parts most likely to be taken off for inspection."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "thickness_mm": "size:2",
+   "holes": "holes",
+   "count": "count"
+  }
+ },
+ "hot gas bellows": {
+  "match": "lines_gas_link",
+  "split": true,
+  "parent": "hot gas link",
+  "purpose": "Carries the hot, hydrogen-rich gas to the fuel ring and gives way as it grows.",
+  "how_it_fits": "Welded to the flange in front and to the fuel ring behind, with only a small gap to the oxygen ring beside it. Without its give the hot pipe would push the ring off centre.",
+  "why_this_design": "Its folds are shallow, because bolt heads stand on one side and the oxygen ring on the other.",
+  "material_why": "Red-hot gas full of hydrogen attacks many metals. This nickel alloy stands it and can still be formed into folds.",
+  "rejected": [
+   {
+    "option": "Deep folds",
+    "why_not": "They would bend more easily but touch the bolt heads."
+   }
+  ],
+  "dimensions": {
+   "outside_mm": "size:0",
+   "bore_mm": "hole",
+   "wall_mm": "wall",
+   "length_mm": "size:2",
+   "count": "count"
+  }
+ },
+ "pipe bracket arm": {
+  "match": "lines_bracket_(ring_)?\\d+_arm|lines_rim_saddle_base",
+  "split": true,
+  "parent": "pipe brackets",
+  "purpose": "Carries a pipe at the right distance from a thrust strut.",
+  "how_it_fits": "Its lower end lies on the strut and its upper end cradles the pipe. Without these arms the long pipes would swing and break at their flanges.",
+  "why_this_design": "Each arm is cut to its own pipe and place, so the pipe rests in it without being bent. It is thick at the strut and thin at the pipe, like a branch.",
+  "material_why": "Titanium is stiff for its weight and lets little cold pass from the pipe to the carbon strut.",
+  "rejected": [
+   {
+    "option": "Brackets on the air ducts",
+    "why_not": "The ducts are thin-walled and hot, and they move when they warm up."
+   },
+   {
+    "option": "One standard bracket for all",
+    "why_not": "The pipes pass the struts at different heights and angles, so it would fit none of them well."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "pipe strap": {
+  "match": "lines_bracket_(ring_)?\\d+_strap|lines_rim_saddle_strap",
+  "split": true,
+  "parent": "pipe brackets",
+  "purpose": "Closes round the pipe and holds it in its bracket.",
+  "how_it_fits": "Screwed to the bracket arm over the pipe. Without it the pipe would lie loose in its cradle and hammer when the engine shakes.",
+  "why_this_design": "A thin strap grips all round without denting the pipe, and two screws free it.",
+  "material_why": "Stainless steel is tough enough to be bent thin and does not rust under frost.",
+  "rejected": [
+   {
+    "option": "A block with a hole",
+    "why_not": "The pipe would have to be threaded through it, flanges and all."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "bracket strut cap": {
+  "match": "lines_bracket_(ring_)?\\d+_cap",
+  "split": true,
+  "parent": "pipe brackets",
+  "purpose": "Holds the bracket on the thrust strut.",
+  "how_it_fits": "It closes round the strut from below and is screwed to the arm above. Without it the bracket would slide along the smooth tube.",
+  "why_this_design": "It grips by friction only, over a wide band, so the carbon strut stays whole.",
+  "material_why": "The same titanium as the arm, so both halves of the grip grow alike.",
+  "rejected": [
+   {
+    "option": "Lugs fixed to the struts",
+    "why_not": "The struts are carbon fibre; drilling or welding them is not possible without spoiling them."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "foil insulation sleeve": {
+  "match": "lines_wrap_h2_main.*",
+  "split": true,
+  "parent": "insulating sleeves",
+  "purpose": "Keeps the liquid-cold hydrogen cold on its way from the pump.",
+  "how_it_fits": "Two halves lie round the pipe and end short of every flange and weld. Without them the hydrogen would take up heat, and air itself would freeze onto the bare pipe.",
+  "why_this_design": "Two halves can be put on after the pipe is welded. Each covers only a gently bent length, because a stiff sleeve would crease in a sharp bend.",
+  "material_why": "Foam holds still gas in tiny bubbles, which hardly passes heat; the silver foil outside throws back heat that shines on it. The picture shows foam and foil as one body.",
+  "rejected": [
+   {
+    "option": "One closed sleeve",
+    "why_not": "It cannot slide round a bend and past a flange."
+   },
+   {
+    "option": "A pipe inside a second pipe with nothing between",
+    "why_not": "It insulates better but is heavy, stiff and very hard to repair."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "thickness_mm": "wall",
+   "count": "count"
+  }
+ },
+ "glass insulation sleeve": {
+  "match": "lines_wrap_h2_ab.*",
+  "split": true,
+  "parent": "insulating sleeves",
+  "purpose": "Keeps heat away from the hydrogen between the two heat exchangers.",
+  "how_it_fits": "Two halves lie round the pipe beside the hotter helium pipe. Without them the two pipes would pass heat to each other in the wrong place.",
+  "why_this_design": "It is woven and soft, so it follows the bend of this pipe better than foam would.",
+  "material_why": "Woven glass fibre does not burn or melt beside the hot helium pipe, where foam would shrivel.",
+  "rejected": [
+   {
+    "option": "The same foam as on the cold pipe",
+    "why_not": "It would not last next to a pipe with hot helium in it."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "thickness_mm": "wall",
+   "count": "count"
+  }
+ },
+ "sealing rings": {
+  "how_it_fits": "It lies in a groove in the pipe flange and is squeezed by the bolts against the neighbour. Without it helium, hydrogen or oxygen would leak out between two flat metal faces, however tight the bolts.",
+  "why_this_design": "The ring is hollow and open on the inside like a C. The pressure gets into it and presses it harder on both faces, and it springs back when parts shrink in the cold.",
+  "material_why": "It has to spring back after being squeezed, in deep cold at one joint and at red heat at another. This nickel alloy does both, so one type of ring serves all joints."
+ },
+ "flange bolts": {
+  "how_it_fits": "They pass through the pipe flange into threads in its neighbour. If they were too few or too loose, the pressure would lift the flange off its sealing ring and the joint would leak.",
+  "why_this_design": "Six or eight small bolts squeeze the ring evenly all round. The size follows the pipe: larger bolts on the wide, high-pressure pipes."
+ },
+ "helium cross pipe": {
+  "how_it_fits": "Bolted to both exchangers and held on two struts; it passes just outside an air duct. Without it the helium would stop between the exchangers and the whole cooling loop would stand still.",
+  "material_why": "The helium in it is still hot from the turbine, and the wall must hold about 70 bar. This nickel alloy is easily strong enough at that heat.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "helium return pipe": {
+  "how_it_fits": "Bolted to exchanger A and to the helium pump; it swings forward where the air duct is lower. Without it the pump would get no helium back and the loop would be broken.",
+  "why_this_design": "It is one steady arc in one plane. The forward swing is there because the duct has already swept outwards further back, and the pipe would stick out there.",
+  "material_why": "By now the helium has given up its heat and is about as cold as a winter day, so ordinary stainless steel is enough.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "hydrogen cross pipe": {
+  "how_it_fits": "Bolted at both ends beside the helium pipe. Without it the hydrogen would leave the first exchanger and never reach the second, so it would stay too cold to drive the turbines.",
+  "why_this_design": "It runs beside the helium pipe but lower, in its own plane, so each of the two can be lifted off without touching the other.",
+  "material_why": "Half-warmed hydrogen is hard on many strong steels. This soft stainless steel stays tough in it.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "main hydrogen pipe": {
+  "how_it_fits": "Broken in the middle by the main fuel valve; it crosses two air ducts and is held on a strut. Without it no hydrogen would leave the pump.",
+  "material_why": "It is filled with hydrogen near its boiling point. Most steels turn brittle there; this stainless steel does not.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "hydrogen manifold": {
+  "how_it_fits": "Three welded lengths with flanges at the second exchanger and at both turbines. Without it the turbines would get no warm hydrogen and both pumps would stop.",
+  "material_why": "It carries the warmest hydrogen in the engine at high pressure, and it has many welded branches. This nickel alloy is strong there and forgiving to weld.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "chamber cooling pipe": {
+  "how_it_fits": "Runs between two chambers, just outside the thrust ring, to the ring that feeds the chamber walls. Without it the copper walls of all twelve chambers would get no cooling and melt.",
+  "why_this_design": "The gap between two chambers is the only straight way to the rear, so the pipe is slim and uses it.",
+  "material_why": "It passes close to two hot chambers, which would soften stainless steel; this nickel alloy does not mind.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "plug cooling pipe": {
+  "how_it_fits": "Runs inwards behind exchanger B, then backwards beside a link of the turbine casing. Without it the copper wall of the plug would get no hydrogen and overheat.",
+  "material_why": "It is bent sharply twice and welded at its end inside the engine, where nobody can easily repair it. This nickel alloy bends and welds without cracking.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "turbine outlet pipes": {
+  "how_it_fits": "Two mirrored arcs from the two pump turbines meet above the heater and cross over the supply pipe. If one were blocked, its turbine would have no way out for its gas and its pump would stop.",
+  "why_this_design": "Both arms are equally long, so neither turbine has to push against the other's flow. The shared last piece is short.",
+  "material_why": "Warm hydrogen under pressure flows here, and three pipes are welded together at one point. This nickel alloy keeps such welds sound.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "bypass fuel ring": {
+  "how_it_fits": "Three arcs, joined end to end, rest on the inlets of the six burners. Without it the spare air would leave the engine unburned and give little push.",
+  "material_why": "It is a thin pipe with little load; stainless steel bends easily into the long arcs and does not mind warm hydrogen at this small flow.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "main oxygen pipe": {
+  "how_it_fits": "Broken in the middle by the main oxygen valve; behind the pump it dives inwards to the ring in front of the chambers. Without it the rocket would have fuel but nothing to burn it with.",
+  "material_why": "Stainless steel stays tough in liquid oxygen, and its smooth, clean inside gives a stray particle nothing to strike.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "heater oxygen pipe": {
+  "how_it_fits": "Passes under the turbine outlet pipe and ends in a small flange on the heater. Without it the heater could not burn any hydrogen and the helium would stay too cool to drive the turbine.",
+  "why_this_design": "It is the thinnest of the main pipes because it carries only a small share of the oxygen. It takes the short way under the larger pipe.",
+  "material_why": "Clean, smooth stainless steel is a safe and simple choice for a small, cold oxygen line.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "air valve body": {
+  "how_it_fits": "It sits between the front air pipe and the bellows and carries the disc, the shaft and the gearbox. Without it there would be no way to shut the air pipe.",
+  "why_this_design": "A short ring is all that fits between the compressor and the chambers. Flat pads on it carry the gearbox and the bearings."
+ },
+ "air pipe front": {
+  "material_why": "The air has been squeezed and is as hot as a baking oven or hotter. This nickel alloy keeps its strength there and welds straight onto the compressor outlet.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "air pipe rear": {
+  "how_it_fits": "Welded to the bellows in front and to the air ring behind. Without it the squeezed air would end at the valve and never reach the chambers.",
+  "material_why": "It is welded to a ring that sits right in front of the hot chambers, so it is made of a nickel alloy that stands heat and is easy to weld.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "insulating sleeves": {
+  "how_it_fits": "Two halves lie round the pipe and end short of every flange and weld. Without them the hydrogen would take up heat from the engine, and air would freeze onto the bare pipe.",
+  "why_this_design": "Two halves can be put on after the pipe is welded. Each covers only a straight or gently bent length, because a stiff sleeve would crease in a sharp bend."
+ },
+ "sleeve bands": {
+  "purpose": "Hold the two halves of a sleeve tightly on the pipe.",
+  "how_it_fits": "Thin straps run round both halves of a sleeve. Without them the halves would gape, and damp air would get under them and turn to ice.",
+  "why_this_design": "The strap opens at its screw, so it goes on from the side. It is wide enough not to cut into the soft sleeve.",
+  "material_why": "A thin strap that sits in frost and thaw has to be rust-free; stainless steel is, and it can be bent this thin.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "passed": true,
+ "cases": [
+  {
+   "case": "good bent pipe",
+   "expected": [
+    "clean"
+   ],
+   "got": [
+    "clean"
+   ],
+   "caught_or_clean": true,
+   "detail": "volume 10.8 cm3, exact 11.2 or so"
+  },
+  {
+   "case": "pipe with two drilled holes, 1.6 and 2.4 mm",
+   "expected": [
+    "leak to outside"
+   ],
+   "got": [
+    "leak to outside"
+   ],
+   "caught_or_clean": true,
+   "detail": "2 holes reported, 0.7 and 1.0 mm from where they were drilled"
+  },
+  {
+   "case": "  both holes located within 3 mm",
+   "expected": true,
+   "got": "True",
+   "caught_or_clean": true,
+   "detail": ""
+  },
+  {
+   "case": "pipe with a blocked passage",
+   "expected": [
+    "not reached"
+   ],
+   "got": [
+    "not reached"
+   ],
+   "caught_or_clean": true,
+   "detail": "reported 4.2 mm from the blockage; nearest ['plug_left_in (0.0 mm)', 'pipe (0.74 mm)']"
+  },
+  {
+   "case": "two bores with a 4 mm wall between",
+   "expected": [
+    "clean"
+   ],
+   "got": [
+    "clean"
+   ],
+   "caught_or_clean": true,
+   "detail": ""
+  },
+  {
+   "case": "the same with a 2 mm cross hole",
+   "expected": [
+    "fluids joined"
+   ],
+   "got": [
+    "fluids joined"
+   ],
+   "caught_or_clean": true,
+   "detail": "reported 1.6 mm from the cross hole"
+  },
+  {
+   "case": "probe put inside metal",
+   "expected": [
+    "probe in metal"
+   ],
+   "got": [
+    "probe in metal"
+   ],
+   "caught_or_clean": true,
+   "detail": "sleeve (0.0 mm)"
+  },
+  {
+   "case": "0.2 mm running gap round a shaft (by design not seen)",
+   "expected": [
+    "clean"
+   ],
+   "got": [
+    "clean"
+   ],
+   "caught_or_clean": true,
+   "detail": "seals and running gaps are outside what this test can see"
+  },
+  {
+   "case": "cooler tube: bore 1.5, wall 0.3, step 0.2",
+   "expected": [
+    "clean"
+   ],
+   "got": [
+    "clean"
+   ],
+   "caught_or_clean": true,
+   "detail": "volume 0.0 cm3"
+  },
+  {
+   "case": "the same tube with a 0.9 mm hole",
+   "expected": [
+    "leak to outside"
+   ],
+   "got": [
+    "leak to outside"
+   ],
+   "caught_or_clean": true,
+   "detail": "[[12.2, 5.7, -2.6]]"
+  },
+  {
+   "case": "two boxes face to face",
+   "expected": [
+    0,
+    1
+   ],
+   "got": [
+    0,
+    1
+   ],
+   "caught_or_clean": true,
+   "detail": "(overlaps, contacts)"
+  },
+  {
+   "case": "two boxes overlapping by 100 mm3",
+   "expected": [
+    [
+     "b",
+     "c",
+     100.0
+    ]
+   ],
+   "got": [
+    [
+     "b",
+     "c",
+     100.0
+    ]
+   ],
+   "caught_or_clean": true,
+   "detail": ""
+  },
+  {
+   "case": "a floating part",
+   "expected": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "d"
+    ]
+   ],
+   "got": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "d"
+    ]
+   ],
+   "caught_or_clean": true,
+   "detail": ""
+  },
+  {
+   "case": "a contact missed by 0.12 mm",
+   "expected": [
+    0,
+    0.12
+   ],
+   "got": [
+    0,
+    0.12
+   ],
+   "caught_or_clean": true,
+   "detail": "(contacts, gap)"
+  },
+  {
+   "case": "wall tapering from 2 to 1 mm",
+   "expected": true,
+   "got": true,
+   "caught_or_clean": true,
+   "detail": "thinnest 1.0 mm at [-3.5, 5.0, -6.6]"
+  },
+  {
+   "case": "rotor 0.1 mm from its casing",
+   "expected": 1,
+   "got": 1,
+   "caught_or_clean": true,
+   "detail": "[('rotor', 'case', 0.1)]"
+  },
+  {
+   "case": "rotor 0.4 mm from its casing",
+   "expected": 0,
+   "got": 0,
+   "caught_or_clean": true,
+   "detail": "smallest 0.4 mm"
+  }
+ ]
+}

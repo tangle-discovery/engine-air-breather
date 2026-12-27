@@ -1,0 +1,1432 @@
+{
+ "status": "calculated, not tested",
+ "metrics": {
+  "ambient_temperature": {
+   "value": 222.54409,
+   "unit": "K",
+   "source": "atm",
+   "status": "calculated, not tested"
+  },
+  "ambient_pressure": {
+   "value": 2188.287647,
+   "unit": "Pa",
+   "source": "atm",
+   "status": "calculated, not tested"
+  },
+  "flight_speed": {
+   "value": 1495.274167,
+   "unit": "m/s",
+   "source": "atm",
+   "status": "calculated, not tested"
+  },
+  "dynamic_pressure": {
+   "value": 38295.033823,
+   "unit": "Pa",
+   "source": "atm",
+   "status": "calculated, not tested"
+  },
+  "cone_shock_angle": {
+   "value": 20.027668,
+   "unit": "deg",
+   "source": "tm",
+   "status": "calculated, not tested"
+  },
+  "cone_surface_mach": {
+   "value": 3.83558,
+   "unit": "-",
+   "source": "tm",
+   "status": "calculated, not tested"
+  },
+  "shock_radius_at_lip": {
+   "value": 399.875377,
+   "unit": "mm",
+   "source": "tm",
+   "status": "calculated, not tested"
+  },
+  "lip_radius": {
+   "value": 400.0,
+   "unit": "mm",
+   "source": "layout",
+   "status": "calculated, not tested"
+  },
+  "air_captured": {
+   "value": 25.746694,
+   "unit": "kg/s",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "free-stream tube of the lip radius; full capture because the cone shock meets the lip"
+  },
+  "stagnation_temperature": {
+   "value": 1253.051331,
+   "unit": "K",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "real-gas air (heat capacity rises with temperature); the constant-heat formula gives 1335 K"
+  },
+  "ideal_total_pressure": {
+   "value": 1273814.556883,
+   "unit": "Pa",
+   "source": "isen",
+   "status": "calculated, not tested"
+  },
+  "recovery_lower_bound": {
+   "value": 0.135704,
+   "unit": "-",
+   "source": "tm",
+   "status": "calculated, not tested",
+   "note": "cone shock then one normal shock at cone-surface Mach number"
+  },
+  "recovery_upper_bound": {
+   "value": 0.512649,
+   "unit": "-",
+   "source": "rec",
+   "status": "calculated, not tested"
+  },
+  "plenum_pressure": {
+   "value": 382144.367065,
+   "unit": "Pa",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "assumed recovery 0.30"
+  },
+  "mach_plane_A": {
+   "value": 0.101097,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested"
+  },
+  "core_air": {
+   "value": 12.873347,
+   "unit": "kg/s",
+   "source": "-",
+   "status": "calculated, not tested"
+  },
+  "bypass_air": {
+   "value": 12.873347,
+   "unit": "kg/s",
+   "source": "-",
+   "status": "calculated, not tested"
+  },
+  "bypass_mach_plane_B": {
+   "value": 0.226627,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "six ducts at the cooler's rear wall"
+  },
+  "bypass_mach_if_all_air": {
+   "value": 0.51043,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "if the core takes nothing (core shut)"
+  },
+  "cooler_tubes": {
+   "value": 18432.0,
+   "unit": "-",
+   "source": "geometry: src/cooler.py",
+   "status": "calculated, not tested"
+  },
+  "cooler_tube_length": {
+   "value": 0.67361,
+   "unit": "m",
+   "source": "geometry: src/cooler.py",
+   "status": "calculated, not tested"
+  },
+  "cooler_tube_bore": {
+   "value": 1.4,
+   "unit": "mm",
+   "source": "geometry: src/cooler.py",
+   "status": "calculated, not tested"
+  },
+  "cooler_tube_wall": {
+   "value": 0.3,
+   "unit": "mm",
+   "source": "geometry: src/cooler.py",
+   "status": "calculated, not tested"
+  },
+  "cooler_outer_area": {
+   "value": 78.01188,
+   "unit": "m2",
+   "source": "geometry: src/cooler.py",
+   "status": "calculated, not tested"
+  },
+  "cooler_total_tube_length": {
+   "value": 12.415976,
+   "unit": "km",
+   "source": "geometry: src/cooler.py",
+   "status": "calculated, not tested"
+  },
+  "cooler_rows_crossed": {
+   "value": 33.364628,
+   "unit": "-",
+   "source": "geometry: src/cooler.py",
+   "status": "calculated, not tested"
+  },
+  "cooler_air_reynolds": {
+   "value": 960.344703,
+   "unit": "-",
+   "source": "zuk",
+   "status": "calculated, not tested"
+  },
+  "cooler_air_coefficient": {
+   "value": 435.242677,
+   "unit": "W/m2K",
+   "source": "zuk",
+   "status": "calculated, not tested"
+  },
+  "cooler_helium_reynolds": {
+   "value": 10382.181223,
+   "unit": "-",
+   "source": "zuk",
+   "status": "calculated, not tested"
+  },
+  "cooler_helium_coefficient": {
+   "value": 4808.251638,
+   "unit": "W/m2K",
+   "source": "gni",
+   "status": "calculated, not tested"
+  },
+  "cooler_UA": {
+   "value": 29838.251034,
+   "unit": "W/K",
+   "source": "zuk",
+   "status": "calculated, not tested"
+  },
+  "cooler_NTU": {
+   "value": 2.07945,
+   "unit": "-",
+   "source": "ntu",
+   "status": "calculated, not tested"
+  },
+  "cooler_effectiveness": {
+   "value": 0.7932,
+   "unit": "-",
+   "source": "ntu",
+   "status": "calculated, not tested"
+  },
+  "cooler_heat": {
+   "value": 10505901.934385,
+   "unit": "W",
+   "source": "ntu",
+   "status": "calculated, not tested"
+  },
+  "cooler_air_out_temperature": {
+   "value": 520.879771,
+   "unit": "K",
+   "source": "ntu",
+   "status": "calculated, not tested"
+  },
+  "cooler_helium_out_temperature": {
+   "value": 667.527022,
+   "unit": "K",
+   "source": "ntu",
+   "status": "calculated, not tested"
+  },
+  "cooler_air_pressure_drop": {
+   "value": 2426.236486,
+   "unit": "Pa",
+   "source": "eu",
+   "status": "calculated, not tested"
+  },
+  "cooler_helium_tube_pressure_drop": {
+   "value": 39201.800933,
+   "unit": "Pa",
+   "source": "gni",
+   "status": "calculated, not tested",
+   "note": "friction and one velocity head at each end; headers not included"
+  },
+  "cooler_helium_needed_for_balanced_flow": {
+   "value": 2.765994,
+   "unit": "kg/s",
+   "source": "ntu",
+   "status": "calculated, not tested",
+   "note": "helium flow at which both streams have equal heat capacity"
+  },
+  "cooler_header_helium_speed": {
+   "value": 274.432179,
+   "unit": "m/s",
+   "source": "-",
+   "status": "calculated, not tested",
+   "note": "at the open end of 24 hot headers, all stages in line"
+  },
+  "throat_area": {
+   "value": 21714.688422,
+   "unit": "mm2",
+   "source": "geometry: layout.py",
+   "status": "calculated, not tested"
+  },
+  "air_mode_chamber_pressure": {
+   "value": 1006799.836149,
+   "unit": "Pa",
+   "source": "rocket",
+   "status": "calculated, not tested"
+  },
+  "air_mode_chamber_temperature": {
+   "value": 2363.341934,
+   "unit": "K",
+   "source": "rocket",
+   "status": "calculated, not tested"
+  },
+  "compressor_pressure_ratio": {
+   "value": 2.946044,
+   "unit": "-",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "compressor_out_temperature": {
+   "value": 742.504326,
+   "unit": "K",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "compressor_power": {
+   "value": 3022480.931787,
+   "unit": "W",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "turbine_power_needed": {
+   "value": 3022480.931787,
+   "unit": "W",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "turbine_out_temperature": {
+   "value": 852.89563,
+   "unit": "K",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "turbine_pressure_ratio": {
+   "value": 1.366782,
+   "unit": "-",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "circulator_power": {
+   "value": 1934928.35682,
+   "unit": "W",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "circulator_in_temperature": {
+   "value": 267.835836,
+   "unit": "K",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "heater_heat_air_mode": {
+   "value": 8792283.926144,
+   "unit": "W",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "heat_to_hydrogen_air_mode": {
+   "value": 18210633.285563,
+   "unit": "W",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "hydrogen_flow_air_mode": {
+   "value": 1.681661,
+   "unit": "kg/s",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "fuel_to_stoichiometric_ratio": {
+   "value": 2.254561,
+   "unit": "-",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "loop_heat_balance_error": {
+   "value": -0.0,
+   "unit": "-",
+   "source": "turbo",
+   "status": "calculated, not tested",
+   "note": "heat and work in minus out; zero by construction"
+  },
+  "specific_impulse_note_air": {
+   "value": null,
+   "unit": "-",
+   "source": "-",
+   "status": "calculated, not tested",
+   "note": "no air-breathing thrust is claimed: intake drag and nozzle flow are not calculated"
+  },
+  "main_shaft_speed": {
+   "value": 19373.711417,
+   "unit": "rpm",
+   "source": "turbo",
+   "status": "calculated, not tested",
+   "note": "from the assumed tip speed and the built tip radius"
+  },
+  "compressor_tip_speed": {
+   "value": 380.0,
+   "unit": "m/s",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "compressor_inlet_axial_speed": {
+   "value": 65.829504,
+   "unit": "m/s",
+   "source": "isen",
+   "status": "calculated, not tested"
+  },
+  "compressor_flow_coefficient": {
+   "value": 0.173236,
+   "unit": "-",
+   "source": "turbo",
+   "status": "calculated, not tested",
+   "note": "axial speed / tip speed; 0.4-0.7 is usual for a first stage"
+  },
+  "compressor_stage_loading": {
+   "value": 0.27099,
+   "unit": "-",
+   "source": "turbo",
+   "status": "calculated, not tested",
+   "note": "6 stages in src/core.py; below about 0.45 is usual"
+  },
+  "turbine_stage_loading": {
+   "value": 7.15181,
+   "unit": "-",
+   "source": "turbo",
+   "status": "calculated, not tested",
+   "note": "two stages, mean blade radius 92.5 mm read from src/core.py turbine(); 1-2 is usual, about 2.5 the practical limit"
+  },
+  "air_pipe_mach": {
+   "value": 0.428862,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "6 x bore 50 mm, 12.87 kg/s of air at 1.12 MPa, 743 K"
+  },
+  "chamber_air_branch_mach": {
+   "value": 0.338658,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "12 x bore 39 mm, 12.87 kg/s of air at 1.12 MPa, 743 K"
+  },
+  "helium_hot_pipe_mach": {
+   "value": 0.153669,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 70 mm, 6.00 kg/s of helium at 9.40 MPa, 668 K"
+  },
+  "helium_turbine_pipe_mach": {
+   "value": 0.184592,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 70 mm, 6.00 kg/s of helium at 9.40 MPa, 950 K"
+  },
+  "helium_turbine_exit_mach": {
+   "value": 0.243008,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 70 mm, 6.00 kg/s of helium at 6.88 MPa, 853 K"
+  },
+  "rocket_chamber_temperature": {
+   "value": 3434.877082,
+   "unit": "K",
+   "source": "rocket",
+   "status": "calculated, not tested"
+  },
+  "rocket_characteristic_velocity": {
+   "value": 2298.98254,
+   "unit": "m/s",
+   "source": "rocket",
+   "status": "calculated, not tested"
+  },
+  "rocket_mass_flow": {
+   "value": 37.781389,
+   "unit": "kg/s",
+   "source": "rocket",
+   "status": "calculated, not tested"
+  },
+  "rocket_hydrogen_flow": {
+   "value": 5.397341,
+   "unit": "kg/s",
+   "source": "rocket",
+   "status": "calculated, not tested"
+  },
+  "rocket_oxygen_flow": {
+   "value": 32.384048,
+   "unit": "kg/s",
+   "source": "rocket",
+   "status": "calculated, not tested"
+  },
+  "bell_area_ratio": {
+   "value": 4.0,
+   "unit": "-",
+   "source": "geometry: layout.py",
+   "status": "calculated, not tested"
+  },
+  "bell_exit_mach": {
+   "value": 2.488019,
+   "unit": "-",
+   "source": "rocket",
+   "status": "calculated, not tested"
+  },
+  "bell_exit_pressure": {
+   "value": 192568.466752,
+   "unit": "Pa",
+   "source": "rocket",
+   "status": "calculated, not tested"
+  },
+  "vacuum_thrust_bells_only": {
+   "value": 138922.61067,
+   "unit": "N",
+   "source": "rocket",
+   "status": "calculated, not tested",
+   "note": "lower bound: twelve bells at 10 deg, nothing gained on the plug"
+  },
+  "vacuum_isp_bells_only": {
+   "value": 374.950848,
+   "unit": "s",
+   "source": "rocket",
+   "status": "calculated, not tested",
+   "note": "lower bound"
+  },
+  "plug_area_ratio": {
+   "value": 18.949779,
+   "unit": "-",
+   "source": "plug",
+   "status": "calculated, not tested",
+   "note": "circle through the outer lips (r 362 mm) over throat area"
+  },
+  "vacuum_thrust_ideal_plug": {
+   "value": 161045.95486,
+   "unit": "N",
+   "source": "rocket",
+   "status": "calculated, not tested",
+   "note": "upper bound: perfect expansion to the plug area ratio, no losses at all"
+  },
+  "vacuum_isp_ideal_plug": {
+   "value": 434.66155,
+   "unit": "s",
+   "source": "rocket",
+   "status": "calculated, not tested",
+   "note": "upper bound; losses not included"
+  },
+  "plug_exit_mach_ideal": {
+   "value": 3.558904,
+   "unit": "-",
+   "source": "plug",
+   "status": "calculated, not tested"
+  },
+  "plug_turning_angle_needed": {
+   "value": 29.489241,
+   "unit": "deg",
+   "source": "plug",
+   "status": "calculated, not tested",
+   "note": "angle between bell and axis for ideal full expansion; built: 10 deg"
+  },
+  "hydrogen_pump_power": {
+   "value": 1056380.356947,
+   "unit": "W",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "oxygen_pump_power": {
+   "value": 271657.843701,
+   "unit": "W",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "hydrogen_temperature_needed_for_pump_turbines": {
+   "value": 477.07293,
+   "unit": "K",
+   "source": "turbo",
+   "status": "calculated, not tested",
+   "note": "so that half the hydrogen can drive both pumps"
+  },
+  "heat_to_hydrogen_rocket_mode": {
+   "value": 34501180.517932,
+   "unit": "W",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "heater_oxygen_flow_rocket_mode": {
+   "value": 3.635108,
+   "unit": "kg/s",
+   "source": "rocket",
+   "status": "calculated, not tested",
+   "note": "burned with part of the hydrogen; water vapour as ideal gas"
+  },
+  "hot_gas_flow": {
+   "value": 6.333778,
+   "unit": "kg/s",
+   "source": "rocket",
+   "status": "calculated, not tested"
+  },
+  "hot_gas_molar_mass": {
+   "value": 4.731265,
+   "unit": "kg/kmol",
+   "source": "rocket",
+   "status": "calculated, not tested"
+  },
+  "hot_gas_pipe_mach": {
+   "value": 0.500781,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 64 mm, 6.33 kg/s of hot gas at 4.90 MPa, 900 K"
+  },
+  "fuel_ring_mach": {
+   "value": 0.230684,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 63 mm, 3.17 kg/s of hot gas at 4.90 MPa, 900 K"
+  },
+  "chamber_gas_branch_mach": {
+   "value": 0.294113,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "12 x bore 23 mm, 6.33 kg/s of hot gas at 4.90 MPa, 900 K"
+  },
+  "exchanger_outlet_mach": {
+   "value": 0.34379,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 52 mm, 5.40 kg/s of hydrogen at 9.40 MPa, 477 K"
+  },
+  "pump_turbine_inlet_mach": {
+   "value": 0.200523,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 34 mm, 1.35 kg/s of hydrogen at 9.00 MPa, 477 K"
+  },
+  "heater_hydrogen_inlet_mach": {
+   "value": 0.311249,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 48 mm, 2.70 kg/s of hydrogen at 5.80 MPa, 443 K"
+  },
+  "cooling_ring_inlet_mach": {
+   "value": 0.380444,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 36 mm, 2.70 kg/s of hydrogen at 9.00 MPa, 477 K"
+  },
+  "cooling_ring_mach": {
+   "value": 0.305069,
+   "unit": "-",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 28 mm, 1.35 kg/s of hydrogen at 9.00 MPa, 477 K"
+  },
+  "hydrogen_pump_inlet_speed": {
+   "value": 16.804653,
+   "unit": "m/s",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 76 mm"
+  },
+  "hydrogen_pump_outlet_speed": {
+   "value": 59.653718,
+   "unit": "m/s",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 40 mm"
+  },
+  "oxygen_pump_inlet_speed": {
+   "value": 6.958743,
+   "unit": "m/s",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 76 mm"
+  },
+  "oxygen_pump_outlet_speed": {
+   "value": 27.834973,
+   "unit": "m/s",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 38 mm"
+  },
+  "oxygen_heater_branch_speed": {
+   "value": 15.845349,
+   "unit": "m/s",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "1 x bore 16 mm"
+  },
+  "oxygen_injector_post_speed": {
+   "value": 17.283293,
+   "unit": "m/s",
+   "source": "isen",
+   "status": "calculated, not tested",
+   "note": "432 x bore 2.2 mm"
+  },
+  "hydrogen_wheel_tip_speed_needed": {
+   "value": 352.917258,
+   "unit": "m/s",
+   "source": "turbo",
+   "status": "calculated, not tested",
+   "note": "two wheels in line of radius 54 mm (built)"
+  },
+  "oxygen_wheel_tip_speed_needed": {
+   "value": 103.326861,
+   "unit": "m/s",
+   "source": "turbo",
+   "status": "calculated, not tested",
+   "note": "one wheel of radius 56 mm (built)"
+  },
+  "hydrogen_pump_speed_needed": {
+   "value": 62409.471713,
+   "unit": "rpm",
+   "source": "turbo",
+   "status": "calculated, not tested",
+   "note": "speed at which the built wheel gives the pressure"
+  },
+  "hydrogen_pump_speed": {
+   "value": 62400.0,
+   "unit": "rpm",
+   "source": "turbo",
+   "status": "calculated, not tested",
+   "note": "RPM in src/pumps.py"
+  },
+  "hydrogen_pump_pressure_rise_at_speed": {
+   "value": 9697055.939189,
+   "unit": "Pa",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "oxygen_pump_speed_needed": {
+   "value": 17619.621621,
+   "unit": "rpm",
+   "source": "turbo",
+   "status": "calculated, not tested",
+   "note": "speed at which the built wheel gives the pressure"
+  },
+  "oxygen_pump_speed": {
+   "value": 17620.0,
+   "unit": "rpm",
+   "source": "turbo",
+   "status": "calculated, not tested",
+   "note": "no RPM constant in src/pumps.py: needed speed used"
+  },
+  "oxygen_pump_pressure_rise_at_speed": {
+   "value": 6700287.766032,
+   "unit": "Pa",
+   "source": "turbo",
+   "status": "calculated, not tested"
+  },
+  "exchanger_tubes_each": {
+   "value": 481.0,
+   "unit": "-",
+   "source": "geometry: src/heat.py",
+   "status": "calculated, not tested"
+  },
+  "exchanger_area_each": {
+   "value": 2.278763,
+   "unit": "m2",
+   "source": "geometry: src/heat.py",
+   "status": "calculated, not tested"
+  },
+  "exchangers_UA_built_air": {
+   "value": 60675.883967,
+   "unit": "W/K",
+   "source": "gni",
+   "status": "calculated, not tested",
+   "note": "both exchangers; helium side as a tube bank with an assumed 35 % open area"
+  },
+  "exchangers_UA_needed_air": {
+   "value": 146736.765855,
+   "unit": "W/K",
+   "source": "ntu",
+   "status": "calculated, not tested",
+   "note": "mean temperature difference 124 K"
+  },
+  "exchangers_UA_built_rocket": {
+   "value": 86069.716206,
+   "unit": "W/K",
+   "source": "gni",
+   "status": "calculated, not tested",
+   "note": "both exchangers; helium side as a tube bank with an assumed 35 % open area"
+  },
+  "exchangers_UA_needed_rocket": {
+   "value": 138004.722072,
+   "unit": "W/K",
+   "source": "ntu",
+   "status": "calculated, not tested",
+   "note": "mean temperature difference 250 K (assumed)"
+  },
+  "stress_cooler_casing": {
+   "value": 51589489.55375,
+   "unit": "Pa",
+   "source": "stress",
+   "status": "calculated, not tested",
+   "note": "cooler casing: 0.38 MPa, bore radius 540 mm, wall 4 mm; Ti-6Al-4V, warm, yield about 550 MPa (memory value), margin factor 10.7"
+  },
+  "stress_air_ring": {
+   "value": 13200264.518397,
+   "unit": "Pa",
+   "source": "stress",
+   "status": "calculated, not tested",
+   "note": "air ring: 1.12 MPa, bore radius 29.5 mm, wall 2.5 mm; Inconel 718 at 650 C, yield about 896 MPa , margin factor 67.9"
+  },
+  "stress_oxygen_ring": {
+   "value": 65800000.0,
+   "unit": "Pa",
+   "source": "stress",
+   "status": "calculated, not tested",
+   "note": "oxygen ring: 7.00 MPa, bore radius 23.5 mm, wall 2.5 mm; Inconel 718, cold, yield about 1000 MPa (memory value), margin factor 15.2"
+  },
+  "stress_fuel_ring": {
+   "value": 61740000.0,
+   "unit": "Pa",
+   "source": "stress",
+   "status": "calculated, not tested",
+   "note": "fuel ring: 4.90 MPa, bore radius 31.5 mm, wall 2.5 mm; Inconel 718 at 650 C, yield about 896 MPa (gas is hotter), margin factor 14.5"
+  },
+  "stress_hot_helium_pipe": {
+   "value": 116666666.666667,
+   "unit": "Pa",
+   "source": "stress",
+   "status": "calculated, not tested",
+   "note": "hot helium pipe: 10.00 MPa, bore radius 35 mm, wall 3 mm; Inconel 625 at 950 K, yield about 300 MPa (memory value; creep not checked), margin factor 2.6"
+  },
+  "stress_hydrogen_pump_pipe": {
+   "value": 66666666.666667,
+   "unit": "Pa",
+   "source": "stress",
+   "status": "calculated, not tested",
+   "note": "hydrogen pump outlet pipe: 10.00 MPa, bore radius 20 mm, wall 3 mm; Inconel 625, cold, yield about 400 MPa (memory value), margin factor 6.0"
+  },
+  "stress_cooler_tube": {
+   "value": 23333333.333333,
+   "unit": "Pa",
+   "source": "stress",
+   "status": "calculated, not tested",
+   "note": "cooler tube: 10.00 MPa, bore radius 0.7 mm, wall 0.3 mm; Inconel 625 at 1100 K, yield about 250 MPa (memory value; creep not checked), margin factor 10.7"
+  },
+  "stress_chamber_jacket": {
+   "value": 161640000.0,
+   "unit": "Pa",
+   "source": "stress",
+   "status": "calculated, not tested",
+   "note": "chamber jacket (carries chamber and coolant pressure): 9.00 MPa, bore radius 44.9 mm, wall 2.5 mm; Inconel 718, cold side, yield about 1000 MPa (memory value), margin factor 6.2"
+  },
+  "strut_load": {
+   "value": 13467.517942,
+   "unit": "N",
+   "source": "stress",
+   "status": "calculated, not tested",
+   "note": "upper-bound thrust shared by 12 struts"
+  },
+  "strut_buckling_load": {
+   "value": 53257.829176,
+   "unit": "N",
+   "source": "stress",
+   "status": "calculated, not tested",
+   "note": "length 743 mm, pinned; built tube: outside 36.0 mm, mean wall 3.0 mm, Carbon fibre composite, E 70 GPa (memory value, laminate dependent)"
+  },
+  "strut_buckling_factor": {
+   "value": 3.954539,
+   "unit": "-",
+   "source": "stress",
+   "status": "calculated, not tested"
+  },
+  "strut_stress": {
+   "value": 43522080.186405,
+   "unit": "Pa",
+   "source": "stress",
+   "status": "calculated, not tested"
+  }
+ },
+ "inputs": {
+  "mach": 5.0,
+  "altitude_km": 26.0,
+  "recovery": 0.3,
+  "core_fraction": 0.5,
+  "t_he_cold": 330.0,
+  "t_he_turbine": 950.0,
+  "mdot_he": 6.0,
+  "p_he": 10000000.0,
+  "he_loop_loss": 0.12,
+  "eta_c": 0.85,
+  "eta_t": 0.87,
+  "eta_circ": 0.8,
+  "eta_pump": 0.7,
+  "eta_tp": 0.6,
+  "psi": 0.55,
+  "u_tip": 380.0,
+  "air_line_loss": 0.1,
+  "dt_hx": 60.0,
+  "pc": 4000000.0,
+  "of": 6.0,
+  "h2_heater_fraction": 0.5,
+  "p_h2_pump": 10000000.0,
+  "p_lox_pump": 7000000.0,
+  "p_h2_turb_out": 5800000.0,
+  "p_gas": 4900000.0,
+  "t_gas": 900.0,
+  "p_tank": 300000.0,
+  "t_h2_air_max": 850.0
+ },
+ "assumed": {
+  "mach": {
+   "value": 5.0,
+   "unit": "-",
+   "source": "design choice: switch-over speed named in the concept"
+  },
+  "altitude_km": {
+   "value": 26.0,
+   "unit": "km",
+   "source": "design choice: dynamic pressure near 38 kPa"
+  },
+  "recovery": {
+   "value": 0.3,
+   "unit": "-",
+   "source": "design choice: total pressure kept by the intake; must lie between the single-normal-shock and the MIL-spec bounds computed here"
+  },
+  "core_fraction": {
+   "value": 0.5,
+   "unit": "-",
+   "source": "design choice: share of the captured air that goes through the cooler and compressor; the rest goes to the six bypass burners"
+  },
+  "t_he_cold": {
+   "value": 330.0,
+   "unit": "K",
+   "source": "design choice: helium entering the cooler"
+  },
+  "t_he_turbine": {
+   "value": 950.0,
+   "unit": "K",
+   "source": "design choice: helium entering the turbine, limited by nickel alloy pipes"
+  },
+  "mdot_he": {
+   "value": 6.0,
+   "unit": "kg/s",
+   "source": "design choice: helium circulating"
+  },
+  "p_he": {
+   "value": 10000000.0,
+   "unit": "Pa",
+   "source": "design choice: helium pressure after the circulator"
+  },
+  "he_loop_loss": {
+   "value": 0.12,
+   "unit": "-",
+   "source": "design choice: pressure lost round the loop without the turbine"
+  },
+  "eta_c": {
+   "value": 0.85,
+   "unit": "-",
+   "source": "design choice: compressor efficiency"
+  },
+  "eta_t": {
+   "value": 0.87,
+   "unit": "-",
+   "source": "design choice: helium turbine efficiency"
+  },
+  "eta_circ": {
+   "value": 0.8,
+   "unit": "-",
+   "source": "design choice: circulator efficiency"
+  },
+  "eta_pump": {
+   "value": 0.7,
+   "unit": "-",
+   "source": "design choice: pump efficiency"
+  },
+  "eta_tp": {
+   "value": 0.6,
+   "unit": "-",
+   "source": "design choice: pump-turbine efficiency"
+  },
+  "psi": {
+   "value": 0.55,
+   "unit": "-",
+   "source": "design choice: pump head coefficient per stage"
+  },
+  "u_tip": {
+   "value": 380.0,
+   "unit": "m/s",
+   "source": "design choice: blade tip speed of compressor stage 1"
+  },
+  "air_line_loss": {
+   "value": 0.1,
+   "unit": "-",
+   "source": "design choice: pressure lost between compressor and chambers"
+  },
+  "dt_hx": {
+   "value": 60.0,
+   "unit": "K",
+   "source": "design choice: smallest temperature difference at the warm end of the exchangers"
+  },
+  "pc": {
+   "value": 4000000.0,
+   "unit": "Pa",
+   "source": "design choice: rocket chamber pressure"
+  },
+  "of": {
+   "value": 6.0,
+   "unit": "-",
+   "source": "design choice: rocket oxygen/hydrogen mass ratio"
+  },
+  "h2_heater_fraction": {
+   "value": 0.5,
+   "unit": "-",
+   "source": "design choice: share of the rocket hydrogen that passes the pump turbines and the heater"
+  },
+  "p_h2_pump": {
+   "value": 10000000.0,
+   "unit": "Pa",
+   "source": "design choice: hydrogen pump outlet, 2.5 x chamber pressure"
+  },
+  "p_lox_pump": {
+   "value": 7000000.0,
+   "unit": "Pa",
+   "source": "design choice: oxygen pump outlet, 1.75 x chamber pressure"
+  },
+  "p_h2_turb_out": {
+   "value": 5800000.0,
+   "unit": "Pa",
+   "source": "design choice: hydrogen after the pump turbines, enough to enter the heater"
+  },
+  "p_gas": {
+   "value": 4900000.0,
+   "unit": "Pa",
+   "source": "design choice: hot gas after the heater, 20 % above the chamber"
+  },
+  "t_gas": {
+   "value": 900.0,
+   "unit": "K",
+   "source": "design choice: hot gas leaving the heater"
+  },
+  "p_tank": {
+   "value": 300000.0,
+   "unit": "Pa",
+   "source": "design choice: tank pressure"
+  },
+  "t_h2_air_max": {
+   "value": 850.0,
+   "unit": "K",
+   "source": "design choice: highest hydrogen temperature allowed"
+  }
+ },
+ "sources": {
+  "atm": "U.S. Standard Atmosphere 1976, 20-32 km layer: 216.65 K at 20 km rising 1 K/km of geopotential height (layer values confirmed in search extracts of ITU-R P.835 and Wikipedia 'Barometric formula'); pressure from the hydrostatic equation.",
+  "tm": "Taylor & Maccoll 1933, conical shock flow; solution procedure (guess the shock angle, integrate to the cone) as described on NASA Glenn's 'Supersonic Cone Flow' page (search extract; page could not be opened).",
+  "isen": "Compressible mass flow function, NASA Glenn 'Mass Flow Choking' page: mdot = A pt/sqrt(Tt) sqrt(g/R) M [1+(g-1)/2 M^2]^-((g+1)/(2(g-1))) (formula seen in search extract).",
+  "rec": "MIL-E-5008B inlet recovery 1-0.075(M-1)^1.35, NASA Glenn inlet page (formula seen in search extract). Used only as an upper bound.",
+  "zuk": "Zukauskas 1972 tube-bank correlation, coefficients as in Incropera, Table 7.5/7.6 (numbering depends on edition): staggered, Re 1e3-2e5: C=0.35(ST/SL)^0.2, m=0.60, Pr^0.36. Below Re 1000: single cylinder, C=0.51, m=0.50 (C and m seen in search extracts except the last pair, which is from memory).",
+  "eu": "Euler-number fit for a staggered bank with pitch ratio 2 (Zukauskas & Ulinskas, as tabulated on Thermopedia 'Tube Banks, Crossflow over'). COEFFICIENTS FROM MEMORY: the page exists but could not be opened. Treat the pressure drop as +-50 %.",
+  "gni": "Gnielinski: Nu=(f/8)(Re-1000)Pr/(1+12.7 sqrt(f/8)(Pr^(2/3)-1)), f=(0.79 ln Re-1.64)^-2, valid 3000<Re<5e6 (seen in search extracts: BYU ME340 table 8.5, Waterloo ME353). Laminar below Re 2300: Nu=3.66 (textbook value).",
+  "ntu": "Effectiveness-NTU, counterflow: e=(1-exp(-NTU(1-Cr)))/(1-Cr exp(-NTU(1-Cr))), Kays & London / Incropera (formula seen in search extract). The cooler is multi-pass cross-counterflow, so this is slightly optimistic.",
+  "turbo": "Steady-flow energy equation with isentropic efficiency (any thermodynamics text). Pump: dp = psi rho U^2 per stage (head coefficient as in MIT OCW 16.512 lecture 26, search extract).",
+  "rocket": "Ideal rocket relations (Sutton & Biblarz ch. 3; equation numbers not checked): mdot = pc At/c*, F = mdot ve + (pe-pa)Ae, Isp = F/(mdot g0). Gas state from chemical equilibrium (Cantera, h2o2.yaml), shifting equilibrium in the nozzle; propellant enthalpies of the liquids from CoolProp.",
+  "plug": "Plug nozzle: Angelino, 'Approximate method for plug nozzle design', AIAA J. 2(10) 1964 (method named in several papers found; original not opened): outer lip turns the jet by the difference of Prandtl-Meyer angles.",
+  "stress": "Thin-wall hoop stress p r/t (standard; no page opened) and Euler column load pi^2 E I/L^2, pinned ends (confirmed in search extracts: Purdue CE270 ch. 8).",
+  "mat": "Inconel 718 yield 896 MPa at 650 C: Brinkman & Korth data, University of Waterloo fatigue page (search extract). Other strengths are handbook-type values from memory, not checked."
+ },
+ "limitations": [
+  "Steady-state, one-dimensional, single design points; nothing was tested.",
+  "No air-breathing thrust or fuel economy is calculated.",
+  "In rocket mode the helium loop only carries heat from the heater to the hydrogen; with no air to compress the helium turbine must be bypassed or idled, and the geometry shows no bypass for that.",
+  "In air mode the heater still needs some hydrogen and a little oxygen; that oxygen is not in the balance.",
+  "No chamber wall temperature, no plug wall temperature, no creep, fatigue, vibration or thermal stress.",
+  "Web pages could not be opened from this machine; formulas were checked against search-result extracts where marked, otherwise they are textbook knowledge from memory.",
+  "Off-design behaviour (take-off to Mach 5) is not calculated."
+ ],
+ "findings": [
+  {
+   "level": "tight",
+   "text": "cooler outer headers (bore 12.8 mm, 24 in parallel): helium at 274 m/s; the far stages would get less helium"
+  },
+  {
+   "level": "tight",
+   "text": "air mode: cooling the helium takes 1.68 kg/s hydrogen, 2.25 times what the captured air can burn; the surplus leaves unburned"
+  },
+  {
+   "level": "tight",
+   "text": "compressor inlet passage is larger than Mach 5 needs (flow coefficient 0.17); it suits low speed, where the air is thinner behind the intake, and would be far off its best point here"
+  },
+  {
+   "level": "undersized",
+   "text": "helium turbine: two stages at 188 m/s blade speed would need a stage loading of 7.2 (practical limit about 2.5): it needs 7 stages, a larger radius or a faster shaft"
+  },
+  {
+   "level": "tight",
+   "text": "plug: ideal expansion to the full lip circle needs the jets tilted 29 deg inward; they are tilted 10 deg, so the plug only recovers part of the gain between 375 and 435 s"
+  },
+  {
+   "level": "tight",
+   "text": "hot gas pipe, heater to fuel ring: bore 64 mm gives Mach 0.50; Mach 0.3 needs bore 79 mm"
+  },
+  {
+   "level": "undersized",
+   "text": "exchangers A+B, air mode: need 147 kW/K, built about 61 kW/K (4.6 m2 in both): about 2 times too small; real units would use thousands of hair-thin tubes like the cooler"
+  },
+  {
+   "level": "undersized",
+   "text": "exchangers A+B, rocket mode: need 138 kW/K, built about 86 kW/K (4.6 m2 in both): about 2 times too small; real units would use thousands of hair-thin tubes like the cooler"
+  }
+ ],
+ "states": {
+  "air:free_stream": {
+   "p_Pa": 2188,
+   "T_K": 222.5,
+   "mdot_kg_s": 25.7467,
+   "fluid": "air"
+  },
+  "air:plenum": {
+   "p_Pa": 382144,
+   "T_K": 1253.1,
+   "mdot_kg_s": 25.7467,
+   "fluid": "air"
+  },
+  "air:BYP_0": {
+   "p_Pa": 382144,
+   "T_K": 1253.1,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:BYP_1": {
+   "p_Pa": 382144,
+   "T_K": 1253.1,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:BYP_2": {
+   "p_Pa": 382144,
+   "T_K": 1253.1,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:BYP_3": {
+   "p_Pa": 382144,
+   "T_K": 1253.1,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:BYP_4": {
+   "p_Pa": 382144,
+   "T_K": 1253.1,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:BYP_5": {
+   "p_Pa": 382144,
+   "T_K": 1253.1,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:CORE_AIR_IN": {
+   "p_Pa": 379718,
+   "T_K": 520.9,
+   "mdot_kg_s": 12.8733,
+   "fluid": "air"
+  },
+  "air:HE_COLD_IN": {
+   "p_Pa": 10000000,
+   "T_K": 330.0,
+   "mdot_kg_s": 6.0,
+   "fluid": "helium"
+  },
+  "air:HE_HOT_OUT": {
+   "p_Pa": 9400000,
+   "T_K": 667.5,
+   "mdot_kg_s": 6.0,
+   "fluid": "helium"
+  },
+  "air:HTR_HE_IN": {
+   "p_Pa": 9400000,
+   "T_K": 667.5,
+   "mdot_kg_s": 6.0,
+   "fluid": "helium"
+  },
+  "air:HTR_HE_OUT": {
+   "p_Pa": 9212000,
+   "T_K": 950.0,
+   "mdot_kg_s": 6.0,
+   "fluid": "helium"
+  },
+  "air:TURB_HE_IN": {
+   "p_Pa": 9212000,
+   "T_K": 950.0,
+   "mdot_kg_s": 6.0,
+   "fluid": "helium"
+  },
+  "air:TURB_HE_OUT": {
+   "p_Pa": 6739919,
+   "T_K": 852.9,
+   "mdot_kg_s": 6.0,
+   "fluid": "helium"
+  },
+  "air:HXB_HE_IN": {
+   "p_Pa": 6739919,
+   "T_K": 852.9,
+   "mdot_kg_s": 6.0,
+   "fluid": "helium"
+  },
+  "air:CIRC_IN": {
+   "p_Pa": 6532550,
+   "T_K": 267.8,
+   "mdot_kg_s": 6.0,
+   "fluid": "helium"
+  },
+  "air:HXA_HE_OUT": {
+   "p_Pa": 6532550,
+   "T_K": 267.8,
+   "mdot_kg_s": 6.0,
+   "fluid": "helium"
+  },
+  "air:CIRC_OUT": {
+   "p_Pa": 10000000,
+   "T_K": 330.0,
+   "mdot_kg_s": 6.0,
+   "fluid": "helium"
+  },
+  "air:HXB_HE_OUT": {
+   "p_Pa": 6663201,
+   "T_K": 560.4,
+   "mdot_kg_s": 6.0,
+   "fluid": "helium"
+  },
+  "air:HXA_HE_IN": {
+   "p_Pa": 6663201,
+   "T_K": 560.4,
+   "mdot_kg_s": 6.0,
+   "fluid": "helium"
+  },
+  "air:AIR_OUT_0": {
+   "p_Pa": 1118666,
+   "T_K": 742.5,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:AIR_OUT_1": {
+   "p_Pa": 1118666,
+   "T_K": 742.5,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:AIR_OUT_2": {
+   "p_Pa": 1118666,
+   "T_K": 742.5,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:AIR_OUT_3": {
+   "p_Pa": 1118666,
+   "T_K": 742.5,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:AIR_OUT_4": {
+   "p_Pa": 1118666,
+   "T_K": 742.5,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:AIR_OUT_5": {
+   "p_Pa": 1118666,
+   "T_K": 742.5,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:AIR_IN_0": {
+   "p_Pa": 1085106,
+   "T_K": 742.5,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:AIR_IN_1": {
+   "p_Pa": 1085106,
+   "T_K": 742.5,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:AIR_IN_2": {
+   "p_Pa": 1085106,
+   "T_K": 742.5,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:AIR_IN_3": {
+   "p_Pa": 1085106,
+   "T_K": 742.5,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:AIR_IN_4": {
+   "p_Pa": 1085106,
+   "T_K": 742.5,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:AIR_IN_5": {
+   "p_Pa": 1085106,
+   "T_K": 742.5,
+   "mdot_kg_s": 2.1456,
+   "fluid": "air"
+  },
+  "air:chambers": {
+   "p_Pa": 1006800,
+   "T_K": 2363.3,
+   "mdot_kg_s": 13.7142,
+   "fluid": "combustion gas"
+  },
+  "air:HXA_H2_IN": {
+   "p_Pa": 10000000,
+   "T_K": 45.0,
+   "mdot_kg_s": 1.6817,
+   "fluid": "hydrogen"
+  },
+  "air:HXA_H2_OUT": {
+   "p_Pa": 9700000,
+   "T_K": 422.5,
+   "mdot_kg_s": 1.6817,
+   "fluid": "hydrogen"
+  },
+  "air:HXB_H2_IN": {
+   "p_Pa": 9700000,
+   "T_K": 422.5,
+   "mdot_kg_s": 1.6817,
+   "fluid": "hydrogen"
+  },
+  "air:HXB_H2_OUT": {
+   "p_Pa": 9400000,
+   "T_K": 792.9,
+   "mdot_kg_s": 1.6817,
+   "fluid": "hydrogen"
+  },
+  "rocket:H2_TANK": {
+   "p_Pa": 300000,
+   "T_K": 20.3,
+   "mdot_kg_s": 5.3973,
+   "fluid": "hydrogen"
+  },
+  "rocket:H2_PUMP_IN": {
+   "p_Pa": 300000,
+   "T_K": 20.3,
+   "mdot_kg_s": 5.3973,
+   "fluid": "hydrogen"
+  },
+  "rocket:H2_PUMP_OUT": {
+   "p_Pa": 10000000,
+   "T_K": 30.8,
+   "mdot_kg_s": 5.3973,
+   "fluid": "hydrogen"
+  },
+  "rocket:HXA_H2_IN": {
+   "p_Pa": 10000000,
+   "T_K": 30.8,
+   "mdot_kg_s": 5.3973,
+   "fluid": "hydrogen"
+  },
+  "rocket:HXB_H2_OUT": {
+   "p_Pa": 9400000,
+   "T_K": 477.1,
+   "mdot_kg_s": 5.3973,
+   "fluid": "hydrogen"
+  },
+  "rocket:H2_TURB_IN": {
+   "p_Pa": 9000000,
+   "T_K": 477.1,
+   "mdot_kg_s": 2.1466,
+   "fluid": "hydrogen"
+  },
+  "rocket:LOX_TURB_IN": {
+   "p_Pa": 9000000,
+   "T_K": 477.1,
+   "mdot_kg_s": 0.552,
+   "fluid": "hydrogen"
+  },
+  "rocket:H2_TURB_OUT": {
+   "p_Pa": 5800000,
+   "T_K": 443.3,
+   "mdot_kg_s": 2.1466,
+   "fluid": "hydrogen"
+  },
+  "rocket:LOX_TURB_OUT": {
+   "p_Pa": 5800000,
+   "T_K": 443.3,
+   "mdot_kg_s": 0.552,
+   "fluid": "hydrogen"
+  },
+  "rocket:HTR_H2_IN": {
+   "p_Pa": 5800000,
+   "T_K": 443.3,
+   "mdot_kg_s": 2.6987,
+   "fluid": "hydrogen"
+  },
+  "rocket:HTR_LOX_IN": {
+   "p_Pa": 7000000,
+   "T_K": 95.0,
+   "mdot_kg_s": 3.6351,
+   "fluid": "oxygen"
+  },
+  "rocket:HTR_GAS_OUT": {
+   "p_Pa": 4900000,
+   "T_K": 900.0,
+   "mdot_kg_s": 6.3338,
+   "fluid": "hot gas"
+  },
+  "rocket:FUEL_RING_IN": {
+   "p_Pa": 4900000,
+   "T_K": 900.0,
+   "mdot_kg_s": 6.3338,
+   "fluid": "hot gas"
+  },
+  "rocket:COOL_RING_IN": {
+   "p_Pa": 9000000,
+   "T_K": 477.1,
+   "mdot_kg_s": 2.6987,
+   "fluid": "hydrogen"
+  },
+  "rocket:LOX_TANK": {
+   "p_Pa": 300000,
+   "T_K": 90.2,
+   "mdot_kg_s": 36.0192,
+   "fluid": "oxygen"
+  },
+  "rocket:LOX_PUMP_IN": {
+   "p_Pa": 300000,
+   "T_K": 90.2,
+   "mdot_kg_s": 36.0192,
+   "fluid": "oxygen"
+  },
+  "rocket:LOX_PUMP_OUT": {
+   "p_Pa": 7000000,
+   "T_K": 95.0,
+   "mdot_kg_s": 36.0192,
+   "fluid": "oxygen"
+  },
+  "rocket:LOX_RING_IN": {
+   "p_Pa": 6650000,
+   "T_K": 95.0,
+   "mdot_kg_s": 32.384,
+   "fluid": "oxygen"
+  },
+  "rocket:chambers": {
+   "p_Pa": 4000000,
+   "T_K": 3434.9,
+   "mdot_kg_s": 37.7814,
+   "fluid": "combustion gas"
+  },
+  "rocket:bell_exit": {
+   "p_Pa": 192568,
+   "T_K": 2457.6,
+   "mdot_kg_s": 37.7814,
+   "fluid": "combustion gas"
+  }
+ },
+ "speeds": {
+  "main_shaft": 19374,
+  "hydrogen_pump": 62400,
+  "oxygen_pump": 17620
+ }
+}

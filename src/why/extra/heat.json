@@ -1,0 +1,116 @@
+{
+ "front mounting bolts": {
+  "material_why": "Each one carries a quarter of the pod across its thickness. This steel is strong enough to keep it slim, even beside the hot heater.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "bulkhead bolts": {
+  "material_why": "They are screwed into a titanium wall. A steel thread in titanium does not seize as titanium in titanium would.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "why_this_design": "Two bolts per foot sit far apart. The wider they stand, the less each one is pulled when the pod shakes."
+ },
+ "band bolts": {
+  "material_why": "They keep pulling although the band warms up, because this steel hardly loosens with heat.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "how_it_fits": "They pull the two halves of the band together round the pod. If one came loose, the pod could slide backwards on its pipes.",
+  "why_this_design": "One on each side of the pod keeps the grip even. Both are reached from outside, past the pipes."
+ },
+ "clamp bolts": {
+  "material_why": "They are the smallest bolts on the pod but must not slacken; this steel stays springy when warm.",
+  "override": {
+   "material_why": "made specific to this part"
+  },
+  "why_this_design": "One sits on each side of the strut, so both sides of the clamp are squeezed equally."
+ },
+ "rear bands": {
+  "material_why": "Titanium is springy, so the band keeps its grip while the shell inside it grows, and it passes little heat to the links.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "link pins": {
+  "purpose": "Let the links swing at both ends.",
+  "why_this_design": "A smooth pin lets the link swing a little as the hot pod grows, so it is only pulled or pushed."
+ },
+ "spark plug": {
+  "purpose": "Lights the flame in the small burner."
+ },
+ "spreader coating": {
+  "why_this_design": "A thin layer is enough, because helium flows along the other side of the cone and cools it."
+ },
+ "core nose": {
+  "why_this_design": "A smooth cone turns the gas outwards with little loss, and its tip spreads the heat over a large surface."
+ },
+ "core centre tube": {
+  "why_this_design": "It is hollow to save weight. A small hole lets helium in, so the pressure is the same inside and outside."
+ },
+ "heater sealing ring": {
+  "why_this_design": "The ring is split, so it springs outwards against the shell and can still slide when the core grows."
+ },
+ "heater bellows": {
+  "why_this_design": "Six folds share the movement, so each one bends only a little and does not crack."
+ },
+ "exchanger bellows": {
+  "why_this_design": "Folds bend easily along the axis, but they hold pressure like a tube. Five folds share the movement."
+ },
+ "foil blanket": {
+  "why_this_design": "Two halves can be taken off without removing any pipe. The quilting keeps the foil layers apart."
+ },
+ "blanket edges": {
+  "why_this_design": "A smooth band spreads the grip over the soft foil, so the foil does not tear at its edge.",
+  "rejected": [
+   {
+    "option": "bare foil edges",
+    "why_not": "they would tear the first time the blanket is taken off"
+   }
+  ]
+ },
+ "blanket lacing": {
+  "how_it_fits": "Wire runs between buttons across the seam at each side. Without it the two halves would fall off the heater when it shakes."
+ },
+ "strut clamp": {
+  "match": "heat_\\w+_strutclamp_(left|right)",
+  "split": true,
+  "parent": "strut clamps",
+  "purpose": "Grips a thrust strut so that the pod can hang from it.",
+  "how_it_fits": "It lies against the strut and has an ear for one link; its cap closes it from the other side. Without it the rear links would have nothing to hold.",
+  "why_this_design": "It grips by friction over a wide face, so the strut needs no hole. The strut carries the thrust of the engine and must stay whole.",
+  "material_why": "Titanium is light and carries little of the pod's heat into the carbon strut.",
+  "rejected": [
+   {
+    "option": "A lug fixed into the strut",
+    "why_not": "A hole in carbon fibre cuts the fibres that carry the thrust."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "count": "count"
+  }
+ },
+ "strut clamp cap": {
+  "match": "heat_\\w+_strutcap_(left|right)",
+  "split": true,
+  "parent": "strut clamps",
+  "purpose": "Closes the clamp round the thrust strut.",
+  "how_it_fits": "Two bolts pull it against the clamp. Without it the clamp would fall off the strut.",
+  "why_this_design": "It is half a ring with a flat pad at each end for the bolts. A small gap to the clamp makes sure that the strut is squeezed.",
+  "material_why": "The same titanium as the clamp, so both halves grow alike when the pod is hot.",
+  "rejected": [
+   {
+    "option": "A thin steel strap",
+    "why_not": "It would cut into the soft surface of the carbon strut."
+   }
+  ],
+  "dimensions": {
+   "length_mm": "size:0",
+   "width_mm": "size:1",
+   "count": "count"
+  }
+ }
+}

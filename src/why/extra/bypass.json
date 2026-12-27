@@ -1,0 +1,19 @@
+{
+ "harness": {
+  "why_this_design": "It lies on the ribs of the duct and not on the wall itself, so it stays clear of the hottest metal."
+ },
+ "silver_blanket": {
+  "material_why": "The silver-coloured foil throws back most of the heat that shines on it, and the layers behind it hold still air."
+ },
+ "flame_holder": {
+  "material_why": "It stands in the flame itself. This nickel alloy keeps its shape at red heat longer than steel."
+ },
+ "igniter": {
+  "purpose": "Makes the spark that lights the burner.",
+  "why_this_design": "Its tip sits just behind the flame holder, where the air is calm enough for a small flame to grow."
+ },
+ "front_bolt": {
+  "why_this_design": "Twelve small bolts press the seal more evenly than a few large ones, and their heads leave room for the folds beside them.",
+  "material_why": "The air inside the joint is hot. This steel keeps its squeeze when it warms up."
+ }
+}

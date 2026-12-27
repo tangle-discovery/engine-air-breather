@@ -1,0 +1,953 @@
+{
+ "spike tip": {
+  "purpose": "Meets the air first and starts the shock wave that slows it down.",
+  "how_it_fits": "It screws onto the holder at the front of the cone and is cooled from inside by a jet of helium. If it broke off, the shock wave would start at a blunt edge, miss the lip of the cowl and spill part of the air.",
+  "why_this_design": "It is as sharp as the hot air allows. A blunt nose makes a stronger shock that robs the air of pressure. The tip is a separate small part, so the piece that wears can be changed alone.",
+  "material_why": "At Mach 5 the air stops dead at this point and gets hotter than most metals can stand. Ceramic with carbon fibre in it keeps its shape there and does not shatter as plain ceramic does.",
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "tip holder": {
+  "how_it_fits": "It sits in the narrow end of the front cone and screws into the hollow tip. Without it the ceramic could not be fixed to metal at all, because the two grow by different amounts when hot.",
+  "why_this_design": "A long thread spreads the pull over the ceramic, which cracks under point loads. Small holes let the used helium out between tip and cone.",
+  "material_why": "It is wrapped in the hottest part of the spike. Niobium melts far above nickel alloys and is still soft enough to be cut into a thread.",
+  "rejected": [
+   {
+    "option": "Glueing the tip on",
+    "why_not": "No glue holds at this heat."
+   },
+   {
+    "option": "Bolts through the ceramic",
+    "why_not": "Every bolt hole is a place where a ceramic starts to crack."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "tip cooling jet": {
+  "how_it_fits": "It sits in the holder and points up into the hollow tip; the sliding helium pipe feeds it from behind. Without it the tip and its holder would have to survive on their own.",
+  "why_this_design": "Many small holes aim cold gas straight at the inside of the tip, where the heat comes through, instead of filling the space slowly.",
+  "material_why": "Copper alloy spreads heat quickly, so the jet head itself has no hot spot.",
+  "rejected": [
+   {
+    "option": "No cooling at all",
+    "why_not": "The tip might survive for a while, but it would wear away sooner and lose its sharpness."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "front cone section": {
+  "how_it_fits": "It joins the tip holder to the pull frame, and its rear edge has a thin gap to the next section. Without it the tip would have nothing to stand on.",
+  "why_this_design": "It is a short section of its own, because it runs hotter than the rest of the cone and must be free to grow. Its ribs are small, because a narrow cone is stiff by its shape.",
+  "material_why": "This close to the tip the skin is too hot for nickel alloys over long times. Niobium keeps its strength there; in air it needs a protective coating, which is not drawn.",
+  "rejected": [
+   {
+    "option": "The same nickel alloy as the rear sections",
+    "why_not": "It would soften near the tip, where the skin is hottest."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "middle cone section": {
+  "how_it_fits": "It rests on the pull frame in front and on the front bearing frame behind. Without it there would be a hole in the cone, and the air would swirl instead of being squeezed.",
+  "why_this_design": "A thin skin with triangular ribs inside is stiff in every direction. The gap at the joint lets it grow when hot.",
+  "material_why": "Nickel alloy keeps its strength on this part of the cone, which is hot but not as hot as the front.",
+  "rejected": [
+   {
+    "option": "Two thin skins with a honeycomb between them",
+    "why_not": "The bond between skins and honeycomb would not stand the heat."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "rear cone section": {
+  "purpose": "The widest part of the cone skin, just ahead of the shoulder.",
+  "how_it_fits": "It rests on frames at both ends, with a hair-thin gap for growth at the joint. Without it the air would enter the spike just before the narrowest point.",
+  "why_this_design": "The cone is cut into three sections, so a hot front can grow without pushing the cooler rear out of shape.",
+  "material_why": "It carries the largest push of air on the cone, over a wide span, while hot. This nickel alloy stays stiff enough in a thin skin.",
+  "rejected": [
+   {
+    "option": "One long cone from tip to shoulder",
+    "why_not": "It would warp, because its tip is far hotter than its rear."
+   }
+  ],
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "spike shoulder": {
+  "how_it_fits": "It carries the rear bulkhead inside and the sliding sleeve behind, and with the cowl it forms the narrowest gap for the air. If its shape were wrong, the shock waves would not settle and the inlet would choke.",
+  "why_this_design": "A smooth curve leads from the cone to the hub. Two rows of slanted slots suck away the slow layer of air at the wall, which would otherwise break away here.",
+  "material_why": "Hot compressed air rubs along it, and the 96 slots weaken it. This nickel alloy has strength to spare for that.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "pull frame": {
+  "how_it_fits": "It is clamped on the end of the drive tube, and the front and middle cone sections sit on its rim. Without it the drive tube would push through thin air and the spike would not move.",
+  "why_this_design": "Its wall is shaped like a funnel, so the push of the tube runs straight out into the cone skin.",
+  "material_why": "It sits inside the cone, away from the outside air. Titanium takes the push at little weight, and every gram on the spike has to be moved.",
+  "rejected": [
+   {
+    "option": "A flat disc",
+    "why_not": "It would bend like a drum skin each time the drive pushes."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "front bearing frame": {
+  "how_it_fits": "It carries the front slide bearing in its hub and the joint of two cone sections on its rim. Without it the nose of the spike would sag onto the centre tube.",
+  "why_this_design": "Twelve ribs lead the load from the rim to the hub, and holes between them save weight and let the bleed air through.",
+  "material_why": "It has to be stiff and light and is shielded from the outside heat by the cone skin, which suits titanium.",
+  "rejected": [
+   {
+    "option": "A solid disc",
+    "why_not": "It would be heavier and would block the air drawn in through the slots."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "spike ring frame": {
+  "how_it_fits": "It sits under the joint between the rear cone section and the shoulder. Without it the wide thin skin would go slightly oval under the air's push, and the gap to the cowl would no longer be even.",
+  "why_this_design": "Only the rim matters here, so the middle is left open for the centre tube, the helium pipe and the bleed air.",
+  "material_why": "A thin ring of titanium is stiff for its weight, and it is hidden from the hot air.",
+  "rejected": [
+   {
+    "option": "A closed wall",
+    "why_not": "It would weigh more and shut off the space the bleed air needs."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "rear spike bulkhead": {
+  "how_it_fits": "It fits inside the shoulder and holds the rear slide bearing. Without it the rear of the spike would have no bearing, and bleed air would blow forward into the cone.",
+  "why_this_design": "The wall is cone-shaped and ribbed, so it stays stiff when the spike is pushed sideways.",
+  "material_why": "It is one of the widest parts of the moving spike, so its weight counts; titanium keeps it light.",
+  "rejected": [
+   {
+    "option": "A flat plate",
+    "why_not": "It would flex, and the bearing in its middle would tilt and jam."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "sliding sleeve": {
+  "how_it_fits": "It is fixed in the shoulder and slides through the carbon seal in the hub. Without it a wide gap would open behind the spike each time it moves forward.",
+  "why_this_design": "It is longer than the spike's travel, so the seal always has a smooth surface to run on.",
+  "material_why": "Stainless steel can be polished very smooth, and it does not rust, so the seal is not scratched.",
+  "rejected": [
+   {
+    "option": "A folding bellows",
+    "why_not": "Its folds would lie in the way of the bleed air."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "front slide bearing": {
+  "how_it_fits": "It is held in the front bearing frame and glides on the centre tube. Without it the titanium frame would scrape along the tube and stick.",
+  "why_this_design": "It sits as far as possible from the rear bearing, so the long spike cannot tilt and wedge itself.",
+  "material_why": "Bronze slides on nickel alloy without grease and without seizing.",
+  "rejected": [
+   {
+    "option": "One long bearing instead of two",
+    "why_not": "It jams more easily when the tube bends a little."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "rear slide bearing": {
+  "how_it_fits": "It is held in the rear bulkhead and glides on the centre tube, carrying most of the spike's weight. Without it the wide end of the spike would drop onto the tube.",
+  "why_this_design": "Twelve grooves along the inside catch dust, so that grit is not dragged between the sliding faces.",
+  "material_why": "Bronze is softer than the tube, so the bearing wears and not the long tube.",
+  "rejected": [
+   {
+    "option": "Balls running in rails",
+    "why_not": "When the engine shakes, balls hammer dents into their rails and then run roughly."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "centre tube": {
+  "how_it_fits": "Both hub bulkheads hold it, and the two bearings of the spike slide on it. Without it nothing would carry or guide the spike.",
+  "why_this_design": "One wide tube is far stiffer than a rod of the same weight, and it leaves room inside for the screw, the nut and the motor.",
+  "material_why": "The spike hangs on its front end like a weight on a fishing rod. This nickel alloy keeps the tube straight although hot bleed air flows around it.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "drive tube guide": {
+  "how_it_fits": "It sits in the front end of the centre tube, with the drive tube sliding through it. Without it the long drive tube would whip from side to side.",
+  "why_this_design": "A plain ring is enough, because the drive tube moves slowly. Its edge also wipes dust off the tube.",
+  "material_why": "Bronze slides on titanium without tearing it, which steel would not.",
+  "rejected": [
+   {
+    "option": "A ball bearing",
+    "why_not": "It carries turning, not sliding, and slow sliding does not need it."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "drive tube": {
+  "how_it_fits": "It joins the drive nut behind to the pull frame in front. Without it the nut would run along the screw and the spike would stay where it is.",
+  "why_this_design": "It is hollow, so the screw can disappear inside it as the spike moves back.",
+  "material_why": "It is pushed and pulled along its length and moves with the spike, so it should be stiff and light: titanium is both.",
+  "rejected": [
+   {
+    "option": "A solid rod with the screw beside it",
+    "why_not": "The push would be off centre and would wedge the spike on its tube."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "drive lock nut": {
+  "how_it_fits": "It screws onto the front end of the drive tube and presses the pull frame against a step. Without it the spike could be pushed forward but not pulled back.",
+  "why_this_design": "One large nut can be reached from the front as long as the front cone is off, so the whole spike can be taken off with one tool.",
+  "material_why": "Hard fastener steel on a titanium thread does not seize, as titanium on titanium would.",
+  "rejected": [
+   {
+    "option": "Welding the frame to the tube",
+    "why_not": "The spike could then never be taken off again."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "drive nut": {
+  "how_it_fits": "It runs on the screw and is bolted to the drive tube. Without it the screw would only spin in place.",
+  "why_this_design": "Steel balls roll between screw and nut, and a small side tube brings them back to the start. Rolling needs far less force than sliding.",
+  "material_why": "The balls press on tiny spots with great force; hard bearing steel does not dent there.",
+  "rejected": [
+   {
+    "option": "A plain nut",
+    "why_not": "It would rub: it needs a stronger motor and wears until the spike has play."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "drive screw": {
+  "how_it_fits": "It turns in two bearings at the rear and pushes the nut along; the motor sits on its rear end. Without it the motor could not move the spike.",
+  "why_this_design": "A screw turns many quick turns of a small motor into a slow, strong and exact push.",
+  "material_why": "Its groove is the track for the balls of the nut, so it must be as hard as a bearing ring.",
+  "rejected": [
+   {
+    "option": "A gas piston",
+    "why_not": "It needs seals and a gas supply, and it cannot stop as exactly in between."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "screw bearing housing": {
+  "purpose": "Holds the two screw bearings in the middle of the centre tube.",
+  "how_it_fits": "It sits inside the rear of the centre tube and holds both screw bearings. Without it the bearings would have to fit straight into the long tube.",
+  "why_this_design": "Only this small part has to be made very exactly, not the whole tube.",
+  "material_why": "Light titanium is stiff enough for the small bearings, and it passes little heat from the tube to them.",
+  "rejected": [
+   {
+    "option": "Bearing seats cut into the tube itself",
+    "why_not": "They would lie deep inside a metre-long tube, where they are hard to cut and to measure."
+   }
+  ],
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "screw bearing inner ring": {
+  "purpose": "The turning track of the screw bearings.",
+  "how_it_fits": "It sits tightly on the drive screw and turns with it; the balls run on its outside. Without it the balls would run on the screw and ruin it.",
+  "why_this_design": "Two equal bearings sit side by side. Together they hold the screw when the spike pushes and also when it pulls.",
+  "material_why": "The balls press on a thin line all the time. This hard steel keeps its smooth track.",
+  "rejected": [
+   {
+    "option": "A track cut into the screw",
+    "why_not": "When the track wears, the whole screw would be scrap."
+   }
+  ],
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  },
+  "match": "intake_screw_bearing_inner_\\d",
+  "parent": "screw bearing 1 inner ring",
+  "dimensions": {
+   "outside_mm": "size:0",
+   "bore_mm": "bore",
+   "width_mm": "size:2",
+   "count": "count"
+  },
+  "split": true
+ },
+ "screw bearing balls": {
+  "purpose": "Let the drive screw turn easily while the spike pushes on it.",
+  "how_it_fits": "They roll between the inner ring on the screw and the outer ring in the housing. Without them the rings would grind on each other under the push of the air on the spike.",
+  "why_this_design": "The balls and the ring that spaces them are drawn as one part. They sit at a slant between the rings, so that they carry a push along the screw.",
+  "material_why": "Ceramic balls are hard and light and need little grease, which would dry out in this warm place.",
+  "rejected": [
+   {
+    "option": "A plain sleeve",
+    "why_not": "It would rub too much under the heavy push of the spike."
+   }
+  ],
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  },
+  "match": "intake_screw_bearing_balls_\\d",
+  "parent": "screw bearing 1 balls",
+  "dimensions": {
+   "outside_mm": "size:0",
+   "ball_mm": "size:2",
+   "count": "count"
+  },
+  "split": true
+ },
+ "screw bearing outer ring": {
+  "purpose": "The fixed track of the screw bearings.",
+  "how_it_fits": "It sits still in the bearing housing, with the balls running on its inside. Without it the balls would roll on soft titanium and dig in.",
+  "why_this_design": "It is open on one side, so the balls go in straight from the end.",
+  "material_why": "It takes the same pressure from the balls as the inner ring, so it is made of the same hard steel.",
+  "rejected": [
+   {
+    "option": "A track closed on both sides",
+    "why_not": "The balls could then not be put in."
+   }
+  ],
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  },
+  "match": "intake_screw_bearing_outer_\\d",
+  "parent": "screw bearing 1 outer ring",
+  "dimensions": {
+   "outside_mm": "size:0",
+   "bore_mm": "bore",
+   "width_mm": "size:2",
+   "count": "count"
+  },
+  "split": true
+ },
+ "bearing clamp": {
+  "purpose": "Keeps the two screw bearings from sliding out.",
+  "how_it_fits": "It presses on the outer ring of the last bearing and is fixed in the centre tube. Without it the push of the spike would shove both bearings out of their housing.",
+  "why_this_design": "It goes in last, so everything behind it can be put in from the open end of the tube.",
+  "material_why": "It is thin and takes the full push of the spike when it moves back, so strong steel is used.",
+  "rejected": [
+   {
+    "option": "A fixed lip in the housing",
+    "why_not": "The bearings would then have no way in."
+   }
+  ],
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "motor rotor": {
+  "purpose": "The turning half of the motor that moves the spike.",
+  "how_it_fits": "It is fixed on the rear end of the drive screw and spins inside the ring of coils. Without it the screw would have nothing to turn it.",
+  "why_this_design": "It sits straight on the screw, so no gears are needed that could wear or have play.",
+  "material_why": "It stands for a core with magnets set into it. The picture shows it in one dark colour; the magnets are not drawn one by one.",
+  "rejected": [
+   {
+    "option": "A motor beside the tube with gears",
+    "why_not": "There is no room beside the tube, and the gears would add play."
+   }
+  ],
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "motor stator": {
+  "purpose": "The fixed ring of coils that turns the drive screw.",
+  "how_it_fits": "It fits in the rear end of the centre tube, round the rotor, with a small air gap. Without it there would be no magnetic field to pull the rotor round.",
+  "why_this_design": "Eighteen slots share the coils evenly, so the motor turns smoothly and can stop at any place.",
+  "material_why": "It is mostly winding, so it is shown in copper, which carries electric current best.",
+  "rejected": [
+   {
+    "option": "A motor outside the cowl",
+    "why_not": "It would need a long turning shaft through one of the thin struts."
+   }
+  ],
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "motor cover": {
+  "how_it_fits": "It bolts to the rear end of the centre tube and carries the electric plug. Without it dust from the bleed air would settle in the narrow gap of the motor.",
+  "why_this_design": "It can be taken off from behind without moving the spike.",
+  "material_why": "Aluminium carries the heat of the coils away, and its dark hard skin gives heat off well.",
+  "rejected": [
+   {
+    "option": "A cap welded on",
+    "why_not": "The motor could then not be looked at or changed."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "position sensor": {
+  "purpose": "Measures exactly how far the spike has moved.",
+  "how_it_fits": "It is fixed to the front spider, and a rod on the spike slides inside it without touching. Without it the controller would not know where the spike is and could let the air choke.",
+  "why_this_design": "Nothing touches, so nothing wears. It measures the spike itself and not the motor.",
+  "material_why": "The case is stainless steel, because damp air gets in here when the engine cools down.",
+  "rejected": [
+   {
+    "option": "Counting the turns of the motor",
+    "why_not": "One missed turn would never be noticed, and all later positions would be wrong."
+   }
+  ],
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "position rod": {
+  "purpose": "Carries the movement of the spike into the sensor.",
+  "how_it_fits": "It is screwed to the rear bulkhead of the spike and moves inside the sensor. Without it the sensor would have nothing to measure.",
+  "why_this_design": "It is slim, with a gap all round, so it does not rub even when the spike shakes a little.",
+  "material_why": "Hard steel stays straight, and its smooth surface gives the sensor a clean signal.",
+  "rejected": [
+   {
+    "option": "A cable and a drum",
+    "why_not": "A cable stretches, and the reading would change with its temperature."
+   }
+  ],
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "sliding coolant tube": {
+  "how_it_fits": "Its rear part slides in the fixed tube, and its front end feeds the jet in the tip. Without it the helium would stop at the hub.",
+  "why_this_design": "It runs along the side of the centre tube and then curves gently to the middle behind the tip.",
+  "material_why": "It ends at the hottest part of the spike. This nickel alloy stands that and still bends easily into the long curve.",
+  "rejected": [
+   {
+    "option": "A straight tube down the middle",
+    "why_not": "The drive tube and the screw are there."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "fixed coolant tube": {
+  "how_it_fits": "It is held by the front spider and a clip, and the sliding tube moves inside it. Without it the helium supply would have to move with the spike.",
+  "why_this_design": "A tube within a tube can grow longer and shorter like a telescope, without any hose.",
+  "material_why": "It is made of the same nickel alloy as the tube that slides in it, so both grow alike and the gap between them stays the same.",
+  "rejected": [
+   {
+    "option": "A flexible hose",
+    "why_not": "It would flap about in the bleed air and rub through."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "coolant tube clip": {
+  "how_it_fits": "It clamps round the centre tube and holds the fixed coolant tube beside it. Without it the thin tube would shake like a string.",
+  "why_this_design": "It sits at a spot that no sliding bearing ever reaches.",
+  "material_why": "It is a small holder with little load, so it is made light and simple in anodised aluminium.",
+  "rejected": [
+   {
+    "option": "A clip nearer the front",
+    "why_not": "The front bearing of the spike slides over that part of the tube."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "hub nose ring": {
+  "how_it_fits": "It closes the front of the hub and covers the carbon seal, and the spike slides into it. Without it the hot air would press straight onto the seal.",
+  "why_this_design": "It is a separate ring, so the seal behind it can be changed without cutting the hub.",
+  "material_why": "Its thin front edge stands in hot compressed air. This nickel alloy keeps it from curling.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "sliding seal": {
+  "how_it_fits": "It rides on the polished sleeve, between the nose ring in front and its retainer behind. Without it compressed air would slip into the hub and be lost.",
+  "why_this_design": "It is one plain ring that needs no oil. Oil would burn here.",
+  "material_why": "Graphite slides on steel by itself, and heat does not harm it as long as the air is not glowing hot.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "seal retaining ring": {
+  "how_it_fits": "It sits inside the front of the hub skin and holds the carbon ring from behind. Without it the spike would pull the seal along with it.",
+  "why_this_design": "It is slipped in from behind after the seal, and it also bridges the joint behind the nose ring.",
+  "material_why": "It only has to hold a light ring in place, so thin titanium is enough.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "hub skin": {
+  "material_why": "It is wide and carries the whole spike and the struts, so stiffness for little weight decides. Whether titanium stays cool enough here beside the hot air has not been worked out; the bleed air inside helps.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "hub front spider": {
+  "how_it_fits": "Its rim sits in the hub skin, and the bolts of the six struts pass through it. Without it the middle of the centre tube would be free to swing and the struts would pull on a thin skin.",
+  "why_this_design": "Twelve large windows let the bleed air pass. The arms between them lie where the strut bolts pull.",
+  "material_why": "It is a wide part with much air in it; titanium makes the thin arms stiff enough.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "hub rear bulkhead": {
+  "why_this_design": "It is dished and ribbed, because a dish is stiffer than a flat plate. It bolts to a ledge from behind, so it can be put in after the drive.",
+  "material_why": "It holds the rear end of the tube on which the spike slides. Titanium gives the needed stiffness at half the weight of steel.",
+  "override": {
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "strut": {
+  "material_why": "Hot compressed air flows past on both sides, and the wall is thin to keep the strut slim. This nickel alloy keeps the thin wall strong there.",
+  "override": {
+   "material_why": "made specific to this part"
+  }
+ },
+ "bleed pipe": {
+  "how_it_fits": "Its collar rests on the rear cowl skin, and its outer end opens under the outlet fairing. Without it the air sucked in at the shoulder would fill the spike and stop flowing.",
+  "why_this_design": "It is straight, so it drops in from outside in one move, right through the hollow strut.",
+  "material_why": "It is a thin tube in hot air; this nickel alloy is easy to draw into tubes and stands that heat.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "service tube": {
+  "how_it_fits": "It rests on the cowl skin and runs down through a strut; one of the six leads helium to the tip. Without it cables and helium would lie bare inside the hot struts.",
+  "why_this_design": "All six are alike, so there is only one kind to make, and spare ways are left for later.",
+  "material_why": "Stainless steel protects what is inside from rubbing and does not rust when damp air condenses in it.",
+  "rejected": [
+   {
+    "option": "Loose cables in the strut",
+    "why_not": "They would chafe on the inside of the strut until they are bare."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "strut tie bolt": {
+  "how_it_fits": "Its head sits on the front spider and its thread in the cowl. Without it the struts would only stand between hub and cowl and could slip out.",
+  "why_this_design": "One long bolt is hidden inside each strut, so nothing disturbs the air outside.",
+  "material_why": "It is long and slim and stays tight although the strut around it warms up, because this steel is springy and strong when hot.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "coolant link pipe": {
+  "how_it_fits": "It is bolted between two flat joints: the service tube of one strut and the fixed coolant tube. Without it the helium would not get from the strut to the tip line.",
+  "why_this_design": "It is one smooth bend that goes in from behind, so it can be fitted after both of its neighbours.",
+  "material_why": "This nickel alloy bends into a tight curve without cracking and stands the warm bleed air around it.",
+  "rejected": [
+   {
+    "option": "Two sharp elbows",
+    "why_not": "Each corner costs pressure, and there would be twice as many welds."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "lip segment": {
+  "how_it_fits": "It slides onto the tongue of the lip ring. Without it the front edge would be a blunt metal ring, and a strong shock would push air away from the inlet.",
+  "why_this_design": "The edge is cut into six segments with thin gaps. Each can grow when hot, and a damaged one can be changed alone.",
+  "material_why": "The thin edge cannot be cooled and gets nearly as hot as the tip. Niobium stands that; in air it needs a coating, which is not drawn.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "lip ring": {
+  "purpose": "Carries the six lip segments in an exact circle.",
+  "how_it_fits": "Its tongue fits into the hollow of the six lip segments, and both cowl skins start behind it. Without it the segments would have nothing to hold them in a circle.",
+  "why_this_design": "It is one full ring, because the edge must be truly round: the shock from the spike has to meet it everywhere at once.",
+  "material_why": "It sits behind the hot edge, not in it, so light titanium can be used.",
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "cowl front hoop": {
+  "how_it_fits": "It bridges the inner and the outer skin just behind the lip. Without it the two thin skins would flutter and come closer together.",
+  "why_this_design": "It is bent like a channel with holes in it, which is stiffer than a flat ring of the same weight.",
+  "material_why": "Titanium keeps this large thin ring light and is stiff enough in this shape.",
+  "rejected": [
+   {
+    "option": "A solid ring",
+    "why_not": "It would be much heavier and no better at keeping the skins apart."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "cowl middle hoop": {
+  "how_it_fits": "It sits over the joint between the front and rear inner skins and joins them. Without it the inner wall would part at the seam where the air pressure rises.",
+  "why_this_design": "It does two tasks at once: it joins the skins and carries the six door drives.",
+  "material_why": "It is wide and carries six drives, so a stiff, light metal is the natural choice: titanium.",
+  "rejected": [
+   {
+    "option": "One hoop for each skin",
+    "why_not": "Two rings and a row of bolts between them would weigh more and take more room."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "cowl rear hoop": {
+  "how_it_fits": "It bridges the skins where the cowl is widest. Without it the inner skin would bulge outwards under the air pressure.",
+  "why_this_design": "It is one closed ring, because a cut ring loses most of its stiffness. That is why it goes on before the pipes that stand up through the skin.",
+  "material_why": "The larger a ring is, the more its weight counts; titanium is stiff and light.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "cowl closing ring": {
+  "how_it_fits": "It sits on the inner skin and holds the rear edges of the outer panels. Without it the space inside the cowl would be open at the back, and hot air would blow through it.",
+  "why_this_design": "Its section is a channel, which is stiff for its weight. Holes in it let the space breathe.",
+  "material_why": "It touches the warm inner skin only on a narrow edge, so titanium can be used.",
+  "rejected": [
+   {
+    "option": "A solid ring",
+    "why_not": "It would weigh several times as much for the same stiffness."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "front inner cowl skin": {
+  "how_it_fits": "It joins the lip ring to the middle hoop and forms the outer wall of the narrowest gap. Without it there would be no inlet, only a spike in the open air.",
+  "why_this_design": "It is straight and fixed, because the spike in the middle does all the changing of the gap.",
+  "material_why": "Here the air is squeezed hardest, and the wall gets hot and is pushed outwards. This nickel alloy holds that in a thin skin.",
+  "rejected": [
+   {
+    "option": "A cowl wall that moves",
+    "why_not": "It would need many hot moving parts and long seals, while the spike needs only one drive."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "rear inner cowl skin": {
+  "how_it_fits": "It slides over the struts from the front and bolts to the cooler casing behind. Without it the squeezed air would escape before it reaches the cooler.",
+  "why_this_design": "It widens slowly and steadily, so the air slows down without breaking away from the wall.",
+  "material_why": "It holds back hot air at nearly four times normal pressure over a wide area. This nickel alloy does that in a thin wall.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "bleed door": {
+  "how_it_fits": "It hangs on open hinges in the front skin and is held shut by its rod. Without it air that the engine cannot swallow would push the shock wave out of the inlet.",
+  "why_this_design": "Six small doors sit just behind the narrowest point, spread evenly, so the air is not disturbed on one side only.",
+  "material_why": "Its inner face is part of the hot wall of the inlet, so it is made of the same nickel alloy as the skin around it.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "door rod": {
+  "purpose": "Pushes one bleed door open and holds it shut.",
+  "how_it_fits": "One end is pinned to the door, and the other end is held by the drive. Without it the door would swing open under the air pressure.",
+  "why_this_design": "It is short and straight, because a straight rod does not bend when it is pushed.",
+  "material_why": "Stainless steel does not rust and is easily strong enough for a small door.",
+  "rejected": [
+   {
+    "option": "A bent lever",
+    "why_not": "It would flex and let the door flutter."
+   }
+  ],
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "door drive": {
+  "purpose": "Moves one of the six bleed doors.",
+  "how_it_fits": "It is bolted to the middle hoop and pushes the rod of one door. Without it the door would be stuck and spare air could not leave.",
+  "why_this_design": "Each door has its own drive. If one fails, the other five still work.",
+  "material_why": "The housing is not in the air stream, so light aluminium with a hard skin is enough.",
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "cowl joint rail": {
+  "how_it_fits": "It lies in notches of the hoops, under the seam of two outer panels. Without it the panel edges would lift in the fast air.",
+  "why_this_design": "Its T-shape gives both panel edges a flat seat, so the seam is flush outside.",
+  "material_why": "It is a long thin strip that must not bow; titanium is stiff and light.",
+  "rejected": [
+   {
+    "option": "Panels that overlap",
+    "why_not": "The step at each overlap would disturb the air outside."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "front outer panel": {
+  "how_it_fits": "It is screwed to the hoops and to the rails between the panels. Without it the drives and doors would stand in the air stream.",
+  "why_this_design": "Six panels can be taken off one by one to reach the doors and drives.",
+  "material_why": "At Mach 5 air rubs on this skin and heats it. Titanium is chosen for low weight; if the skin has no way to shed heat, it would get too hot, so this choice needs checking.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "rear outer panel": {
+  "how_it_fits": "It is screwed to the hoops and rails and carries the spill louvres in its openings. Without it the bleed air would tear at the cables and pipes inside the cowl.",
+  "why_this_design": "All six panels are exactly the same, so one spare fits everywhere.",
+  "material_why": "The same titanium as the front panels, so both grow alike and the seam stays closed.",
+  "rejected": [
+   {
+    "option": "A different panel for each place",
+    "why_not": "Six kinds of spare part instead of one, for no gain."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part",
+   "rejected": "made specific to this part"
+  }
+ },
+ "bleed outlet fairing": {
+  "how_it_fits": "It sits on the front and rear panels over the end of a bleed pipe. Without it the pipe would stick out into the fast air, and its jet would push sideways.",
+  "why_this_design": "It is a long drop shape, open at the back, so that the bleed air leaves in the direction of flight.",
+  "material_why": "It is a thin shell on the outside that has to be light and stiff; titanium can be pressed into this shape.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "spill louvre": {
+  "how_it_fits": "It fits into an opening of a rear panel from the inside. Without it the air from the bleed doors would stay trapped in the cowl and press on the panels.",
+  "why_this_design": "Slanted slats turn the air towards the rear, so it even gives a little push.",
+  "material_why": "Thin slats in warm air need a metal that stays stiff when hot: a nickel alloy.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "air sensor rake": {
+  "how_it_fits": "It is bolted to a pad on the rear skin and reaches into the air through a slot. Without it the controller would not know whether the shock waves sit in the right place.",
+  "why_this_design": "Five small openings measure at five heights at once, because the air near the wall is slower than in the middle.",
+  "material_why": "Stainless steel tubes stay open and do not rust, so the small holes do not clog.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "pressure pipe": {
+  "purpose": "Brings the air pressure from a rake to the sensors.",
+  "how_it_fits": "It links a rake to the pressure sensors and is clipped to the rear panels. Without it the rake would measure, but nobody would hear of it.",
+  "why_this_design": "It is made as three arcs, so each one can be lifted off alone.",
+  "material_why": "The space under the panels gets hot at Mach 5. A thin tube of this nickel alloy stands that and is easy to bend.",
+  "override": {
+   "purpose": "made specific to this part",
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part",
+   "material_why": "made specific to this part"
+  }
+ },
+ "cowl cable bundle": {
+  "how_it_fits": "It is clipped along the edge of the panels, with plugs between its three arcs. Without it the door drives and sensors would have no power and no way to report.",
+  "why_this_design": "Three arcs with plugs between them can be put on one by one, past the fairings.",
+  "override": {
+   "how_it_fits": "made specific to this part",
+   "why_this_design": "made specific to this part"
+  }
+ }
+}

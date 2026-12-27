@@ -1,0 +1,174 @@
+{
+ "liner": {
+  "purpose": "Holds the burning gas and passes its heat to the hydrogen in its channels.",
+  "how_it_fits": "Sits inside the two jacket halves, with the damping ring in front and the nozzle behind. Without it the jacket would face the fire and melt. The hydrogen in the channels is already warm, but still thousands of degrees cooler than the fire.",
+  "override": {
+   "purpose": "made true and specific to this part",
+   "how_it_fits": "made true and specific to this part"
+  }
+ },
+ "collector": {
+  "how_it_fits": "Welded over a ring of slots in the jacket. Without it the hydrogen from the channels would escape instead of turning into the holes that lead to the injector.",
+  "override": {
+   "how_it_fits": "made true and specific to this part"
+  }
+ },
+ "coldring": {
+  "purpose": "Shares the cooling hydrogen between all the wall channels.",
+  "material_why": "Copper alloy takes on the same temperature as the wall beside it, so the two grow together and the weld between them is not torn.",
+  "override": {
+   "purpose": "made true and specific to this part",
+   "material_why": "made true and specific to this part"
+  }
+ },
+ "ring_coolant": {
+  "purpose": "Shares the cooling hydrogen between the twelve chambers.",
+  "how_it_fits": "Lies round the outside of the chambers, just in front of their nozzles, on twelve clips. If it leaked, the copper walls would lose their cooling within moments.",
+  "why_this_design": "It is a full circle, so each chamber is fed from two sides. It is thin compared with the other rings, because hydrogen under high pressure takes little room.",
+  "material_why": "It sits close to the hot nozzles and carries hydrogen that is already warm. Stainless steel stands that heat and stays tough in hydrogen.",
+  "rejected": [
+   {
+    "option": "Feeding the chambers one after another",
+    "why_not": "The last chamber would get hydrogen that eleven others had already warmed up."
+   }
+  ],
+  "override": {
+   "purpose": "made true and specific to this part",
+   "how_it_fits": "made true and specific to this part",
+   "why_this_design": "made true and specific to this part",
+   "material_why": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "branch_coolant": {
+  "purpose": "Leads cooling hydrogen from its ring into one chamber wall.",
+  "how_it_fits": "Welded to the ring at one end and to the inlet of the chamber wall at the other. Without it that chamber would have no cooling, and its copper would melt.",
+  "why_this_design": "It is short and slim and widens where it leaves the ring, so the joint does not crack there and the flow turns gently.",
+  "material_why": "The same stainless steel as the ring, so the weld joins like with like.",
+  "rejected": [
+   {
+    "option": "A flexible hose",
+    "why_not": "The space is only a few centimetres, too short for a hose to bend."
+   },
+   {
+    "option": "A sharp T joint",
+    "why_not": "The pull of the pressure is greatest at a sharp corner, and cracks start there."
+   }
+  ],
+  "override": {
+   "purpose": "made true and specific to this part",
+   "how_it_fits": "made true and specific to this part",
+   "why_this_design": "made true and specific to this part",
+   "material_why": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "ring_lox": {
+  "how_it_fits": "Lies in the front seats of twelve brackets, ahead of the injectors. Without it only the chamber next to the oxygen pipe would get oxygen.",
+  "why_this_design": "A full circle feeds each branch from both sides, so the far chambers get as much oxygen as the near ones. The pipe is wide, so the oxygen moves slowly in it.",
+  "material_why": "Stainless steel stays tough in liquid oxygen and can be polished inside, so that no loose grain can be struck there and start a fire.",
+  "rejected": [
+   {
+    "option": "Two half circles",
+    "why_not": "The two ends would get less oxygen than the middle."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made true and specific to this part",
+   "why_this_design": "made true and specific to this part",
+   "material_why": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "branch_lox": {
+  "how_it_fits": "Welded to the oxygen ring in front and to the dome of one chamber behind. Without it that chamber would have fuel but no oxygen, and its thrust would be missing on one side.",
+  "why_this_design": "It leaves the ring at a slant, so the liquid does not have to turn sharply. Its root is widened, because the branch pulls on the ring there.",
+  "material_why": "The same stainless steel as the ring: safe with oxygen and easy to weld to it.",
+  "rejected": [
+   {
+    "option": "Small bolted flanges",
+    "why_not": "Their screws would point another way than the ring moves in, so the ring could not be fitted in one go."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made true and specific to this part",
+   "why_this_design": "made true and specific to this part",
+   "material_why": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "ring_air": {
+  "how_it_fits": "Lies on the inner seats of the twelve brackets and is fed by six pipes from the compressor. Without it six pipes could not feed twelve chambers.",
+  "why_this_design": "It is a full circle with an inlet between every second pair of branches, so the air has only a short way to go to any chamber.",
+  "material_why": "It is one of the largest pipes in the engine, so its weight counts. The squeezed air is warm but not too hot for titanium.",
+  "rejected": [
+   {
+    "option": "Twelve pipes straight from the compressor",
+    "why_not": "They would not fit between the struts and the pods."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made true and specific to this part",
+   "why_this_design": "made true and specific to this part",
+   "material_why": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "branch_air": {
+  "how_it_fits": "Welded to the air ring at one end and to the side of an injector at the other. Without it that chamber could only work as a rocket.",
+  "why_this_design": "It is as wide as the space between two chambers allows, because air takes up far more room than the other gases.",
+  "material_why": "Titanium like the ring, because titanium cannot be welded to steel or nickel alloy.",
+  "rejected": [
+   {
+    "option": "A narrower pipe",
+    "why_not": "The first one was; the calculation showed that the air could not get through fast enough."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made true and specific to this part",
+   "why_this_design": "made true and specific to this part",
+   "material_why": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "ring_fuelgas": {
+  "how_it_fits": "Lies on the outer seats of the twelve brackets and is fed from the heater at the top. Without it the hydrogen-rich gas would reach one chamber only.",
+  "why_this_design": "It is the widest ring, because hot gas takes up much room. It lies outside the oxygen ring, so a leak would blow outwards.",
+  "material_why": "The gas in it is as hot as glowing metal and full of hydrogen. This nickel alloy keeps its strength in it and can be welded.",
+  "rejected": [
+   {
+    "option": "A narrower ring",
+    "why_not": "The gas would have to rush so fast that it lost much of its pressure."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made true and specific to this part",
+   "why_this_design": "made true and specific to this part",
+   "material_why": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "branch_fuelgas": {
+  "how_it_fits": "Welded to the hot gas ring at one end and to the side of an injector at the other. Without it that chamber would have nothing to burn.",
+  "why_this_design": "Shallow folds let it give way, because the ring grows with heat while the chamber stays where it is bolted.",
+  "material_why": "It is bent by heat each time the engine runs. This nickel alloy stands that better than stainless steel.",
+  "rejected": [
+   {
+    "option": "A stiff short pipe",
+    "why_not": "The growing ring would tear it off the injector."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made true and specific to this part",
+   "why_this_design": "made true and specific to this part",
+   "material_why": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "bracket": {
+  "purpose": "Carries three heavy ring pipes in front of the chambers."
+ },
+ "dist": {
+  "why_this_design": "Small holes between the tubes hold the gas back a little, so it spreads out before it goes through. The tubes pass through larger holes and are steadied by them."
+ }
+}

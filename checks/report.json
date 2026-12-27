@@ -1,0 +1,1707 @@
+{
+ "version": "v1",
+ "note": "first whole engine from nine rough modules",
+ "timings_s": {
+  "build": 104.7,
+  "contacts": 282.6,
+  "estimates": 38.4,
+  "explode": 0.2,
+  "explain": 301.5,
+  "decisions": 7.8,
+  "glb": 356.4,
+  "glb_light": 210.2,
+  "total": 1306.3
+ },
+ "modules": {
+  "intake": {
+   "ok": true,
+   "cached": false,
+   "hash": "5260df3e40ba1c86",
+   "seconds": 21.7,
+   "parts": 143,
+   "protos": 63,
+   "unique_tris": 150200,
+   "drawn_tris": 243176,
+   "peak_MB": 127
+  },
+  "cooler": {
+   "ok": true,
+   "cached": false,
+   "hash": "20ff67c04884c0f5",
+   "seconds": 26.9,
+   "parts": 245,
+   "protos": 24,
+   "unique_tris": 327320,
+   "drawn_tris": 5763372,
+   "peak_MB": 293
+  },
+  "core": {
+   "ok": true,
+   "cached": false,
+   "hash": "23e6c9c1dd4bf8f7",
+   "seconds": 20.1,
+   "parts": 278,
+   "protos": 94,
+   "unique_tris": 172546,
+   "drawn_tris": 256160,
+   "peak_MB": 200
+  },
+  "pumps": {
+   "ok": true,
+   "cached": false,
+   "hash": "ea5e9e4ec658e563",
+   "seconds": 20.9,
+   "parts": 429,
+   "protos": 110,
+   "unique_tris": 192474,
+   "drawn_tris": 325734,
+   "peak_MB": 196
+  },
+  "heat": {
+   "ok": true,
+   "cached": false,
+   "hash": "e085cfeda6ab6b8f",
+   "seconds": 32.1,
+   "parts": 256,
+   "protos": 69,
+   "unique_tris": 257084,
+   "drawn_tris": 961016,
+   "peak_MB": 166
+  },
+  "chambers": {
+   "ok": true,
+   "cached": false,
+   "hash": "6358814b23654425",
+   "seconds": 13.4,
+   "parts": 460,
+   "protos": 30,
+   "unique_tris": 267722,
+   "drawn_tris": 2090328,
+   "peak_MB": 113
+  },
+  "thrust": {
+   "ok": true,
+   "cached": false,
+   "hash": "9fc21f3ff3d79bfc",
+   "seconds": 31.2,
+   "parts": 147,
+   "protos": 30,
+   "unique_tris": 175288,
+   "drawn_tris": 298982,
+   "peak_MB": 166
+  },
+  "bypass": {
+   "ok": true,
+   "cached": false,
+   "hash": "22f658777cfb4299",
+   "seconds": 8.9,
+   "parts": 210,
+   "protos": 20,
+   "unique_tris": 128678,
+   "drawn_tris": 887232,
+   "peak_MB": 131
+  },
+  "lines": {
+   "ok": true,
+   "cached": false,
+   "hash": "c34fffeb955b2da9",
+   "seconds": 13.7,
+   "parts": 433,
+   "protos": 139,
+   "unique_tris": 243112,
+   "drawn_tris": 498048,
+   "peak_MB": 103
+  }
+ },
+ "modules_missing": [
+  "small"
+ ],
+ "solids": {
+  "parts": 2601,
+  "invalid": [],
+  "duplicate_ids": [],
+  "missing_text": [],
+  "passed": true
+ },
+ "overlaps": {
+  "limit_mm3": 2.0,
+  "pairs_tested": 23184,
+  "list": [
+   {
+    "a": "chambers_branch_fuelgas_04",
+    "b": "thrust_ring",
+    "volume_mm3": 853.8
+   },
+   {
+    "a": "chambers_branch_fuelgas_12",
+    "b": "thrust_ring",
+    "volume_mm3": 853.8
+   },
+   {
+    "a": "chambers_branch_fuelgas_06",
+    "b": "thrust_ring",
+    "volume_mm3": 853.8
+   },
+   {
+    "a": "chambers_branch_fuelgas_02",
+    "b": "thrust_ring",
+    "volume_mm3": 853.8
+   },
+   {
+    "a": "chambers_branch_fuelgas_08",
+    "b": "thrust_ring",
+    "volume_mm3": 853.8
+   },
+   {
+    "a": "chambers_branch_fuelgas_10",
+    "b": "thrust_ring",
+    "volume_mm3": 853.8
+   },
+   {
+    "a": "chambers_branch_fuelgas_05",
+    "b": "thrust_ring",
+    "volume_mm3": 628.5
+   },
+   {
+    "a": "chambers_branch_fuelgas_01",
+    "b": "thrust_ring",
+    "volume_mm3": 628.5
+   },
+   {
+    "a": "chambers_branch_fuelgas_03",
+    "b": "thrust_ring",
+    "volume_mm3": 628.5
+   },
+   {
+    "a": "chambers_branch_fuelgas_07",
+    "b": "thrust_ring",
+    "volume_mm3": 628.5
+   },
+   {
+    "a": "chambers_branch_fuelgas_11",
+    "b": "thrust_ring",
+    "volume_mm3": 628.5
+   },
+   {
+    "a": "chambers_branch_fuelgas_09",
+    "b": "thrust_ring",
+    "volume_mm3": 628.5
+   },
+   {
+    "a": "chambers_dome_11",
+    "b": "chambers_body_11",
+    "volume_mm3": 207.0
+   },
+   {
+    "a": "chambers_dome_05",
+    "b": "chambers_body_05",
+    "volume_mm3": 207.0
+   },
+   {
+    "a": "chambers_dome_06",
+    "b": "chambers_body_06",
+    "volume_mm3": 207.0
+   },
+   {
+    "a": "chambers_dome_08",
+    "b": "chambers_body_08",
+    "volume_mm3": 207.0
+   },
+   {
+    "a": "chambers_dome_07",
+    "b": "chambers_body_07",
+    "volume_mm3": 207.0
+   },
+   {
+    "a": "chambers_dome_02",
+    "b": "chambers_body_02",
+    "volume_mm3": 207.0
+   },
+   {
+    "a": "chambers_dome_04",
+    "b": "chambers_body_04",
+    "volume_mm3": 207.0
+   },
+   {
+    "a": "chambers_dome_03",
+    "b": "chambers_body_03",
+    "volume_mm3": 207.0
+   },
+   {
+    "a": "chambers_dome_09",
+    "b": "chambers_body_09",
+    "volume_mm3": 207.0
+   },
+   {
+    "a": "chambers_dome_12",
+    "b": "chambers_body_12",
+    "volume_mm3": 207.0
+   },
+   {
+    "a": "chambers_dome_10",
+    "b": "chambers_body_10",
+    "volume_mm3": 207.0
+   },
+   {
+    "a": "chambers_dome_01",
+    "b": "chambers_body_01",
+    "volume_mm3": 207.0
+   },
+   {
+    "a": "pumps_h2_return_wall",
+    "b": "pumps_h2_impeller_2",
+    "volume_mm3": 140.3
+   },
+   {
+    "a": "pumps_circ_joint_a_bolt_08",
+    "b": "pumps_circ_motor_can",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_a_bolt_11",
+    "b": "pumps_circ_motor_can",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_a_bolt_12",
+    "b": "pumps_circ_motor_can",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_a_bolt_01",
+    "b": "pumps_circ_motor_can",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_a_bolt_03",
+    "b": "pumps_circ_motor_can",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_a_bolt_04",
+    "b": "pumps_circ_motor_can",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_a_bolt_05",
+    "b": "pumps_circ_motor_can",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_a_bolt_02",
+    "b": "pumps_circ_motor_can",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_a_bolt_07",
+    "b": "pumps_circ_motor_can",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_a_bolt_06",
+    "b": "pumps_circ_motor_can",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_a_bolt_09",
+    "b": "pumps_circ_motor_can",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_a_bolt_10",
+    "b": "pumps_circ_motor_can",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_b_bolt_11",
+    "b": "pumps_circ_stage_casing",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_b_bolt_09",
+    "b": "pumps_circ_stage_casing",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_b_bolt_05",
+    "b": "pumps_circ_stage_casing",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_b_bolt_04",
+    "b": "pumps_circ_stage_casing",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_b_bolt_08",
+    "b": "pumps_circ_stage_casing",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_b_bolt_10",
+    "b": "pumps_circ_stage_casing",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_b_bolt_12",
+    "b": "pumps_circ_stage_casing",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_b_bolt_03",
+    "b": "pumps_circ_stage_casing",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_b_bolt_07",
+    "b": "pumps_circ_stage_casing",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_b_bolt_06",
+    "b": "pumps_circ_stage_casing",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_b_bolt_01",
+    "b": "pumps_circ_stage_casing",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_circ_joint_b_bolt_02",
+    "b": "pumps_circ_stage_casing",
+    "volume_mm3": 16.7
+   },
+   {
+    "a": "pumps_h2_bearing_housing",
+    "b": "pumps_h2_plug_9",
+    "volume_mm3": 10.0
+   },
+   {
+    "a": "chambers_body_10",
+    "b": "chambers_igniter_10",
+    "volume_mm3": 9.2
+   },
+   {
+    "a": "chambers_body_04",
+    "b": "chambers_igniter_04",
+    "volume_mm3": 9.2
+   },
+   {
+    "a": "chambers_body_05",
+    "b": "chambers_igniter_05",
+    "volume_mm3": 9.2
+   },
+   {
+    "a": "chambers_body_09",
+    "b": "chambers_igniter_09",
+    "volume_mm3": 9.2
+   },
+   {
+    "a": "chambers_body_03",
+    "b": "chambers_igniter_03",
+    "volume_mm3": 9.2
+   },
+   {
+    "a": "chambers_body_07",
+    "b": "chambers_igniter_07",
+    "volume_mm3": 9.2
+   },
+   {
+    "a": "chambers_body_08",
+    "b": "chambers_igniter_08",
+    "volume_mm3": 9.2
+   },
+   {
+    "a": "chambers_body_06",
+    "b": "chambers_igniter_06",
+    "volume_mm3": 9.2
+   },
+   {
+    "a": "chambers_body_01",
+    "b": "chambers_igniter_01",
+    "volume_mm3": 9.2
+   },
+   {
+    "a": "chambers_body_11",
+    "b": "chambers_igniter_11",
+    "volume_mm3": 9.2
+   },
+   {
+    "a": "chambers_body_12",
+    "b": "chambers_igniter_12",
+    "volume_mm3": 9.2
+   },
+   {
+    "a": "chambers_body_02",
+    "b": "chambers_igniter_02",
+    "volume_mm3": 9.2
+   },
+   {
+    "a": "chambers_branch_air_05",
+    "b": "thrust_plug_shell",
+    "volume_mm3": 8.7
+   },
+   {
+    "a": "chambers_branch_air_10",
+    "b": "thrust_plug_shell",
+    "volume_mm3": 8.7
+   },
+   {
+    "a": "chambers_branch_air_11",
+    "b": "thrust_plug_shell",
+    "volume_mm3": 8.7
+   },
+   {
+    "a": "chambers_branch_air_07",
+    "b": "thrust_plug_shell",
+    "volume_mm3": 8.7
+   },
+   {
+    "a": "chambers_branch_air_09",
+    "b": "thrust_plug_shell",
+    "volume_mm3": 8.7
+   },
+   {
+    "a": "chambers_branch_air_06",
+    "b": "thrust_plug_shell",
+    "volume_mm3": 8.7
+   },
+   {
+    "a": "chambers_branch_air_01",
+    "b": "thrust_plug_shell",
+    "volume_mm3": 8.7
+   },
+   {
+    "a": "chambers_branch_air_03",
+    "b": "thrust_plug_shell",
+    "volume_mm3": 8.7
+   },
+   {
+    "a": "chambers_branch_air_02",
+    "b": "thrust_plug_shell",
+    "volume_mm3": 8.7
+   },
+   {
+    "a": "chambers_branch_air_04",
+    "b": "thrust_plug_shell",
+    "volume_mm3": 8.7
+   },
+   {
+    "a": "chambers_branch_air_08",
+    "b": "thrust_plug_shell",
+    "volume_mm3": 8.7
+   },
+   {
+    "a": "chambers_branch_air_12",
+    "b": "thrust_plug_shell",
+    "volume_mm3": 8.7
+   },
+   {
+    "a": "pumps_circ_band_bottom",
+    "b": "pumps_circ_joint_c_bolt_04",
+    "volume_mm3": 8.0
+   },
+   {
+    "a": "pumps_circ_band_bottom",
+    "b": "pumps_circ_joint_c_bolt_08",
+    "volume_mm3": 8.0
+   },
+   {
+    "a": "pumps_circ_band_bottom",
+    "b": "pumps_circ_joint_c_bolt_07",
+    "volume_mm3": 8.0
+   },
+   {
+    "a": "pumps_circ_band_bottom",
+    "b": "pumps_circ_joint_c_bolt_05",
+    "volume_mm3": 8.0
+   },
+   {
+    "a": "pumps_circ_band_bottom",
+    "b": "pumps_circ_joint_c_bolt_06",
+    "volume_mm3": 8.0
+   },
+   {
+    "a": "pumps_circ_band_bottom",
+    "b": "pumps_circ_joint_c_bolt_09",
+    "volume_mm3": 8.0
+   },
+   {
+    "a": "pumps_circ_band_top",
+    "b": "pumps_circ_joint_c_bolt_03",
+    "volume_mm3": 8.0
+   },
+   {
+    "a": "pumps_circ_band_top",
+    "b": "pumps_circ_joint_c_bolt_10",
+    "volume_mm3": 8.0
+   },
+   {
+    "a": "pumps_circ_band_top",
+    "b": "pumps_circ_joint_c_bolt_12",
+    "volume_mm3": 8.0
+   },
+   {
+    "a": "pumps_circ_band_top",
+    "b": "pumps_circ_joint_c_bolt_02",
+    "volume_mm3": 8.0
+   },
+   {
+    "a": "pumps_circ_band_top",
+    "b": "pumps_circ_joint_c_bolt_01",
+    "volume_mm3": 8.0
+   },
+   {
+    "a": "pumps_circ_band_top",
+    "b": "pumps_circ_joint_c_bolt_11",
+    "volume_mm3": 8.0
+   },
+   {
+    "a": "lines_plug",
+    "b": "chambers_ring_lox",
+    "volume_mm3": 2.2
+   }
+  ],
+  "errors": [],
+  "passed": false
+ },
+ "contacts": {
+  "limit_mm": 0.08,
+  "measured": 4492,
+  "declared": 3612,
+  "declared_but_not_touching": [],
+  "declared_unknown_ids": [],
+  "passed": true
+ },
+ "loose": {
+  "clusters": 0,
+  "parts": 0,
+  "list": [],
+  "passed": true
+ },
+ "leaks": {
+  "passed": false,
+  "note": "not run (--noflood)"
+ },
+ "estimates": {
+  "status": "calculated, not tested",
+  "file": "checks/calcs.json",
+  "metrics": {
+   "ambient_temperature": {
+    "value": 222.54409,
+    "unit": "K",
+    "source": "atm",
+    "status": "calculated, not tested"
+   },
+   "ambient_pressure": {
+    "value": 2188.287647,
+    "unit": "Pa",
+    "source": "atm",
+    "status": "calculated, not tested"
+   },
+   "flight_speed": {
+    "value": 1495.274167,
+    "unit": "m/s",
+    "source": "atm",
+    "status": "calculated, not tested"
+   },
+   "dynamic_pressure": {
+    "value": 38295.033823,
+    "unit": "Pa",
+    "source": "atm",
+    "status": "calculated, not tested"
+   },
+   "cone_shock_angle": {
+    "value": 20.027668,
+    "unit": "deg",
+    "source": "tm",
+    "status": "calculated, not tested"
+   },
+   "cone_surface_mach": {
+    "value": 3.83558,
+    "unit": "-",
+    "source": "tm",
+    "status": "calculated, not tested"
+   },
+   "shock_radius_at_lip": {
+    "value": 399.875377,
+    "unit": "mm",
+    "source": "tm",
+    "status": "calculated, not tested"
+   },
+   "lip_radius": {
+    "value": 400.0,
+    "unit": "mm",
+    "source": "layout",
+    "status": "calculated, not tested"
+   },
+   "air_captured": {
+    "value": 25.746694,
+    "unit": "kg/s",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "free-stream tube of the lip radius; full capture because the cone shock meets the lip"
+   },
+   "stagnation_temperature": {
+    "value": 1253.051331,
+    "unit": "K",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "real-gas air (heat capacity rises with temperature); the constant-heat formula gives 1335 K"
+   },
+   "ideal_total_pressure": {
+    "value": 1273814.556883,
+    "unit": "Pa",
+    "source": "isen",
+    "status": "calculated, not tested"
+   },
+   "recovery_lower_bound": {
+    "value": 0.135704,
+    "unit": "-",
+    "source": "tm",
+    "status": "calculated, not tested",
+    "note": "cone shock then one normal shock at cone-surface Mach number"
+   },
+   "recovery_upper_bound": {
+    "value": 0.512649,
+    "unit": "-",
+    "source": "rec",
+    "status": "calculated, not tested"
+   },
+   "plenum_pressure": {
+    "value": 382144.367065,
+    "unit": "Pa",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "assumed recovery 0.30"
+   },
+   "mach_plane_A": {
+    "value": 0.101097,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested"
+   },
+   "core_air": {
+    "value": 12.873347,
+    "unit": "kg/s",
+    "source": "-",
+    "status": "calculated, not tested"
+   },
+   "bypass_air": {
+    "value": 12.873347,
+    "unit": "kg/s",
+    "source": "-",
+    "status": "calculated, not tested"
+   },
+   "bypass_mach_plane_B": {
+    "value": 0.226627,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "six ducts at the cooler's rear wall"
+   },
+   "bypass_mach_if_all_air": {
+    "value": 0.51043,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "if the core takes nothing (core shut)"
+   },
+   "cooler_tubes": {
+    "value": 18432.0,
+    "unit": "-",
+    "source": "geometry: src/cooler.py",
+    "status": "calculated, not tested"
+   },
+   "cooler_tube_length": {
+    "value": 0.67361,
+    "unit": "m",
+    "source": "geometry: src/cooler.py",
+    "status": "calculated, not tested"
+   },
+   "cooler_tube_bore": {
+    "value": 1.4,
+    "unit": "mm",
+    "source": "geometry: src/cooler.py",
+    "status": "calculated, not tested"
+   },
+   "cooler_tube_wall": {
+    "value": 0.3,
+    "unit": "mm",
+    "source": "geometry: src/cooler.py",
+    "status": "calculated, not tested"
+   },
+   "cooler_outer_area": {
+    "value": 78.01188,
+    "unit": "m2",
+    "source": "geometry: src/cooler.py",
+    "status": "calculated, not tested"
+   },
+   "cooler_total_tube_length": {
+    "value": 12.415976,
+    "unit": "km",
+    "source": "geometry: src/cooler.py",
+    "status": "calculated, not tested"
+   },
+   "cooler_rows_crossed": {
+    "value": 33.364628,
+    "unit": "-",
+    "source": "geometry: src/cooler.py",
+    "status": "calculated, not tested"
+   },
+   "cooler_air_reynolds": {
+    "value": 960.344703,
+    "unit": "-",
+    "source": "zuk",
+    "status": "calculated, not tested"
+   },
+   "cooler_air_coefficient": {
+    "value": 435.242677,
+    "unit": "W/m2K",
+    "source": "zuk",
+    "status": "calculated, not tested"
+   },
+   "cooler_helium_reynolds": {
+    "value": 10382.181223,
+    "unit": "-",
+    "source": "zuk",
+    "status": "calculated, not tested"
+   },
+   "cooler_helium_coefficient": {
+    "value": 4808.251638,
+    "unit": "W/m2K",
+    "source": "gni",
+    "status": "calculated, not tested"
+   },
+   "cooler_UA": {
+    "value": 29838.251034,
+    "unit": "W/K",
+    "source": "zuk",
+    "status": "calculated, not tested"
+   },
+   "cooler_NTU": {
+    "value": 2.07945,
+    "unit": "-",
+    "source": "ntu",
+    "status": "calculated, not tested"
+   },
+   "cooler_effectiveness": {
+    "value": 0.7932,
+    "unit": "-",
+    "source": "ntu",
+    "status": "calculated, not tested"
+   },
+   "cooler_heat": {
+    "value": 10505901.934385,
+    "unit": "W",
+    "source": "ntu",
+    "status": "calculated, not tested"
+   },
+   "cooler_air_out_temperature": {
+    "value": 520.879771,
+    "unit": "K",
+    "source": "ntu",
+    "status": "calculated, not tested"
+   },
+   "cooler_helium_out_temperature": {
+    "value": 667.527022,
+    "unit": "K",
+    "source": "ntu",
+    "status": "calculated, not tested"
+   },
+   "cooler_air_pressure_drop": {
+    "value": 2426.236486,
+    "unit": "Pa",
+    "source": "eu",
+    "status": "calculated, not tested"
+   },
+   "cooler_helium_tube_pressure_drop": {
+    "value": 39201.800933,
+    "unit": "Pa",
+    "source": "gni",
+    "status": "calculated, not tested",
+    "note": "friction and one velocity head at each end; headers not included"
+   },
+   "cooler_helium_needed_for_balanced_flow": {
+    "value": 2.765994,
+    "unit": "kg/s",
+    "source": "ntu",
+    "status": "calculated, not tested",
+    "note": "helium flow at which both streams have equal heat capacity"
+   },
+   "cooler_header_helium_speed": {
+    "value": 274.432179,
+    "unit": "m/s",
+    "source": "-",
+    "status": "calculated, not tested",
+    "note": "at the open end of 24 hot headers, all stages in line"
+   },
+   "throat_area": {
+    "value": 21714.688422,
+    "unit": "mm2",
+    "source": "geometry: layout.py",
+    "status": "calculated, not tested"
+   },
+   "air_mode_chamber_pressure": {
+    "value": 1006799.836149,
+    "unit": "Pa",
+    "source": "rocket",
+    "status": "calculated, not tested"
+   },
+   "air_mode_chamber_temperature": {
+    "value": 2363.341934,
+    "unit": "K",
+    "source": "rocket",
+    "status": "calculated, not tested"
+   },
+   "compressor_pressure_ratio": {
+    "value": 2.946044,
+    "unit": "-",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "compressor_out_temperature": {
+    "value": 742.504326,
+    "unit": "K",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "compressor_power": {
+    "value": 3022480.931787,
+    "unit": "W",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "turbine_power_needed": {
+    "value": 3022480.931787,
+    "unit": "W",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "turbine_out_temperature": {
+    "value": 852.89563,
+    "unit": "K",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "turbine_pressure_ratio": {
+    "value": 1.366782,
+    "unit": "-",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "circulator_power": {
+    "value": 1934928.35682,
+    "unit": "W",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "circulator_in_temperature": {
+    "value": 267.835836,
+    "unit": "K",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "heater_heat_air_mode": {
+    "value": 8792283.926144,
+    "unit": "W",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "heat_to_hydrogen_air_mode": {
+    "value": 18210633.285563,
+    "unit": "W",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "hydrogen_flow_air_mode": {
+    "value": 1.681661,
+    "unit": "kg/s",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "fuel_to_stoichiometric_ratio": {
+    "value": 2.254561,
+    "unit": "-",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "loop_heat_balance_error": {
+    "value": -0.0,
+    "unit": "-",
+    "source": "turbo",
+    "status": "calculated, not tested",
+    "note": "heat and work in minus out; zero by construction"
+   },
+   "specific_impulse_note_air": {
+    "value": null,
+    "unit": "-",
+    "source": "-",
+    "status": "calculated, not tested",
+    "note": "no air-breathing thrust is claimed: intake drag and nozzle flow are not calculated"
+   },
+   "main_shaft_speed": {
+    "value": 19373.711417,
+    "unit": "rpm",
+    "source": "turbo",
+    "status": "calculated, not tested",
+    "note": "from the assumed tip speed and the built tip radius"
+   },
+   "compressor_tip_speed": {
+    "value": 380.0,
+    "unit": "m/s",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "compressor_inlet_axial_speed": {
+    "value": 65.829504,
+    "unit": "m/s",
+    "source": "isen",
+    "status": "calculated, not tested"
+   },
+   "compressor_flow_coefficient": {
+    "value": 0.173236,
+    "unit": "-",
+    "source": "turbo",
+    "status": "calculated, not tested",
+    "note": "axial speed / tip speed; 0.4-0.7 is usual for a first stage"
+   },
+   "compressor_stage_loading": {
+    "value": 0.27099,
+    "unit": "-",
+    "source": "turbo",
+    "status": "calculated, not tested",
+    "note": "6 stages in src/core.py; below about 0.45 is usual"
+   },
+   "turbine_stage_loading": {
+    "value": 7.15181,
+    "unit": "-",
+    "source": "turbo",
+    "status": "calculated, not tested",
+    "note": "two stages, mean blade radius 92.5 mm read from src/core.py turbine(); 1-2 is usual, about 2.5 the practical limit"
+   },
+   "air_pipe_mach": {
+    "value": 0.428862,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "6 x bore 50 mm, 12.87 kg/s of air at 1.12 MPa, 743 K"
+   },
+   "chamber_air_branch_mach": {
+    "value": 0.338658,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "12 x bore 39 mm, 12.87 kg/s of air at 1.12 MPa, 743 K"
+   },
+   "helium_hot_pipe_mach": {
+    "value": 0.153669,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 70 mm, 6.00 kg/s of helium at 9.40 MPa, 668 K"
+   },
+   "helium_turbine_pipe_mach": {
+    "value": 0.184592,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 70 mm, 6.00 kg/s of helium at 9.40 MPa, 950 K"
+   },
+   "helium_turbine_exit_mach": {
+    "value": 0.243008,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 70 mm, 6.00 kg/s of helium at 6.88 MPa, 853 K"
+   },
+   "rocket_chamber_temperature": {
+    "value": 3434.877082,
+    "unit": "K",
+    "source": "rocket",
+    "status": "calculated, not tested"
+   },
+   "rocket_characteristic_velocity": {
+    "value": 2298.98254,
+    "unit": "m/s",
+    "source": "rocket",
+    "status": "calculated, not tested"
+   },
+   "rocket_mass_flow": {
+    "value": 37.781389,
+    "unit": "kg/s",
+    "source": "rocket",
+    "status": "calculated, not tested"
+   },
+   "rocket_hydrogen_flow": {
+    "value": 5.397341,
+    "unit": "kg/s",
+    "source": "rocket",
+    "status": "calculated, not tested"
+   },
+   "rocket_oxygen_flow": {
+    "value": 32.384048,
+    "unit": "kg/s",
+    "source": "rocket",
+    "status": "calculated, not tested"
+   },
+   "bell_area_ratio": {
+    "value": 4.0,
+    "unit": "-",
+    "source": "geometry: layout.py",
+    "status": "calculated, not tested"
+   },
+   "bell_exit_mach": {
+    "value": 2.488019,
+    "unit": "-",
+    "source": "rocket",
+    "status": "calculated, not tested"
+   },
+   "bell_exit_pressure": {
+    "value": 192568.466752,
+    "unit": "Pa",
+    "source": "rocket",
+    "status": "calculated, not tested"
+   },
+   "vacuum_thrust_bells_only": {
+    "value": 138922.61067,
+    "unit": "N",
+    "source": "rocket",
+    "status": "calculated, not tested",
+    "note": "lower bound: twelve bells at 10 deg, nothing gained on the plug"
+   },
+   "vacuum_isp_bells_only": {
+    "value": 374.950848,
+    "unit": "s",
+    "source": "rocket",
+    "status": "calculated, not tested",
+    "note": "lower bound"
+   },
+   "plug_area_ratio": {
+    "value": 18.949779,
+    "unit": "-",
+    "source": "plug",
+    "status": "calculated, not tested",
+    "note": "circle through the outer lips (r 362 mm) over throat area"
+   },
+   "vacuum_thrust_ideal_plug": {
+    "value": 161045.95486,
+    "unit": "N",
+    "source": "rocket",
+    "status": "calculated, not tested",
+    "note": "upper bound: perfect expansion to the plug area ratio, no losses at all"
+   },
+   "vacuum_isp_ideal_plug": {
+    "value": 434.66155,
+    "unit": "s",
+    "source": "rocket",
+    "status": "calculated, not tested",
+    "note": "upper bound; losses not included"
+   },
+   "plug_exit_mach_ideal": {
+    "value": 3.558904,
+    "unit": "-",
+    "source": "plug",
+    "status": "calculated, not tested"
+   },
+   "plug_turning_angle_needed": {
+    "value": 29.489241,
+    "unit": "deg",
+    "source": "plug",
+    "status": "calculated, not tested",
+    "note": "angle between bell and axis for ideal full expansion; built: 10 deg"
+   },
+   "hydrogen_pump_power": {
+    "value": 1056380.356947,
+    "unit": "W",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "oxygen_pump_power": {
+    "value": 271657.843701,
+    "unit": "W",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "hydrogen_temperature_needed_for_pump_turbines": {
+    "value": 477.07293,
+    "unit": "K",
+    "source": "turbo",
+    "status": "calculated, not tested",
+    "note": "so that half the hydrogen can drive both pumps"
+   },
+   "heat_to_hydrogen_rocket_mode": {
+    "value": 34501180.517932,
+    "unit": "W",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "heater_oxygen_flow_rocket_mode": {
+    "value": 3.635108,
+    "unit": "kg/s",
+    "source": "rocket",
+    "status": "calculated, not tested",
+    "note": "burned with part of the hydrogen; water vapour as ideal gas"
+   },
+   "hot_gas_flow": {
+    "value": 6.333778,
+    "unit": "kg/s",
+    "source": "rocket",
+    "status": "calculated, not tested"
+   },
+   "hot_gas_molar_mass": {
+    "value": 4.731265,
+    "unit": "kg/kmol",
+    "source": "rocket",
+    "status": "calculated, not tested"
+   },
+   "hot_gas_pipe_mach": {
+    "value": 0.500781,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 64 mm, 6.33 kg/s of hot gas at 4.90 MPa, 900 K"
+   },
+   "fuel_ring_mach": {
+    "value": 0.230684,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 63 mm, 3.17 kg/s of hot gas at 4.90 MPa, 900 K"
+   },
+   "chamber_gas_branch_mach": {
+    "value": 0.294113,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "12 x bore 23 mm, 6.33 kg/s of hot gas at 4.90 MPa, 900 K"
+   },
+   "exchanger_outlet_mach": {
+    "value": 0.34379,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 52 mm, 5.40 kg/s of hydrogen at 9.40 MPa, 477 K"
+   },
+   "pump_turbine_inlet_mach": {
+    "value": 0.200523,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 34 mm, 1.35 kg/s of hydrogen at 9.00 MPa, 477 K"
+   },
+   "heater_hydrogen_inlet_mach": {
+    "value": 0.311249,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 48 mm, 2.70 kg/s of hydrogen at 5.80 MPa, 443 K"
+   },
+   "cooling_ring_inlet_mach": {
+    "value": 0.380444,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 36 mm, 2.70 kg/s of hydrogen at 9.00 MPa, 477 K"
+   },
+   "cooling_ring_mach": {
+    "value": 0.305069,
+    "unit": "-",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 28 mm, 1.35 kg/s of hydrogen at 9.00 MPa, 477 K"
+   },
+   "hydrogen_pump_inlet_speed": {
+    "value": 16.804653,
+    "unit": "m/s",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 76 mm"
+   },
+   "hydrogen_pump_outlet_speed": {
+    "value": 59.653718,
+    "unit": "m/s",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 40 mm"
+   },
+   "oxygen_pump_inlet_speed": {
+    "value": 6.958743,
+    "unit": "m/s",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 76 mm"
+   },
+   "oxygen_pump_outlet_speed": {
+    "value": 27.834973,
+    "unit": "m/s",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 38 mm"
+   },
+   "oxygen_heater_branch_speed": {
+    "value": 15.845349,
+    "unit": "m/s",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "1 x bore 16 mm"
+   },
+   "oxygen_injector_post_speed": {
+    "value": 17.283293,
+    "unit": "m/s",
+    "source": "isen",
+    "status": "calculated, not tested",
+    "note": "432 x bore 2.2 mm"
+   },
+   "hydrogen_wheel_tip_speed_needed": {
+    "value": 352.917258,
+    "unit": "m/s",
+    "source": "turbo",
+    "status": "calculated, not tested",
+    "note": "two wheels in line of radius 54 mm (built)"
+   },
+   "oxygen_wheel_tip_speed_needed": {
+    "value": 103.326861,
+    "unit": "m/s",
+    "source": "turbo",
+    "status": "calculated, not tested",
+    "note": "one wheel of radius 56 mm (built)"
+   },
+   "hydrogen_pump_speed_needed": {
+    "value": 62409.471713,
+    "unit": "rpm",
+    "source": "turbo",
+    "status": "calculated, not tested",
+    "note": "speed at which the built wheel gives the pressure"
+   },
+   "hydrogen_pump_speed": {
+    "value": 62400.0,
+    "unit": "rpm",
+    "source": "turbo",
+    "status": "calculated, not tested",
+    "note": "RPM in src/pumps.py"
+   },
+   "hydrogen_pump_pressure_rise_at_speed": {
+    "value": 9697055.939189,
+    "unit": "Pa",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "oxygen_pump_speed_needed": {
+    "value": 17619.621621,
+    "unit": "rpm",
+    "source": "turbo",
+    "status": "calculated, not tested",
+    "note": "speed at which the built wheel gives the pressure"
+   },
+   "oxygen_pump_speed": {
+    "value": 17620.0,
+    "unit": "rpm",
+    "source": "turbo",
+    "status": "calculated, not tested",
+    "note": "no RPM constant in src/pumps.py: needed speed used"
+   },
+   "oxygen_pump_pressure_rise_at_speed": {
+    "value": 6700287.766032,
+    "unit": "Pa",
+    "source": "turbo",
+    "status": "calculated, not tested"
+   },
+   "exchanger_tubes_each": {
+    "value": 481.0,
+    "unit": "-",
+    "source": "geometry: src/heat.py",
+    "status": "calculated, not tested"
+   },
+   "exchanger_area_each": {
+    "value": 2.278763,
+    "unit": "m2",
+    "source": "geometry: src/heat.py",
+    "status": "calculated, not tested"
+   },
+   "exchangers_UA_built_air": {
+    "value": 60675.883967,
+    "unit": "W/K",
+    "source": "gni",
+    "status": "calculated, not tested",
+    "note": "both exchangers; helium side as a tube bank with an assumed 35 % open area"
+   },
+   "exchangers_UA_needed_air": {
+    "value": 146736.765855,
+    "unit": "W/K",
+    "source": "ntu",
+    "status": "calculated, not tested",
+    "note": "mean temperature difference 124 K"
+   },
+   "exchangers_UA_built_rocket": {
+    "value": 86069.716206,
+    "unit": "W/K",
+    "source": "gni",
+    "status": "calculated, not tested",
+    "note": "both exchangers; helium side as a tube bank with an assumed 35 % open area"
+   },
+   "exchangers_UA_needed_rocket": {
+    "value": 138004.722072,
+    "unit": "W/K",
+    "source": "ntu",
+    "status": "calculated, not tested",
+    "note": "mean temperature difference 250 K (assumed)"
+   },
+   "stress_cooler_casing": {
+    "value": 51589489.55375,
+    "unit": "Pa",
+    "source": "stress",
+    "status": "calculated, not tested",
+    "note": "cooler casing: 0.38 MPa, bore radius 540 mm, wall 4 mm; Ti-6Al-4V, warm, yield about 550 MPa (memory value), margin factor 10.7"
+   },
+   "stress_air_ring": {
+    "value": 13200264.518397,
+    "unit": "Pa",
+    "source": "stress",
+    "status": "calculated, not tested",
+    "note": "air ring: 1.12 MPa, bore radius 29.5 mm, wall 2.5 mm; Inconel 718 at 650 C, yield about 896 MPa , margin factor 67.9"
+   },
+   "stress_oxygen_ring": {
+    "value": 65800000.0,
+    "unit": "Pa",
+    "source": "stress",
+    "status": "calculated, not tested",
+    "note": "oxygen ring: 7.00 MPa, bore radius 23.5 mm, wall 2.5 mm; Inconel 718, cold, yield about 1000 MPa (memory value), margin factor 15.2"
+   },
+   "stress_fuel_ring": {
+    "value": 61740000.0,
+    "unit": "Pa",
+    "source": "stress",
+    "status": "calculated, not tested",
+    "note": "fuel ring: 4.90 MPa, bore radius 31.5 mm, wall 2.5 mm; Inconel 718 at 650 C, yield about 896 MPa (gas is hotter), margin factor 14.5"
+   },
+   "stress_hot_helium_pipe": {
+    "value": 116666666.666667,
+    "unit": "Pa",
+    "source": "stress",
+    "status": "calculated, not tested",
+    "note": "hot helium pipe: 10.00 MPa, bore radius 35 mm, wall 3 mm; Inconel 625 at 950 K, yield about 300 MPa (memory value; creep not checked), margin factor 2.6"
+   },
+   "stress_hydrogen_pump_pipe": {
+    "value": 66666666.666667,
+    "unit": "Pa",
+    "source": "stress",
+    "status": "calculated, not tested",
+    "note": "hydrogen pump outlet pipe: 10.00 MPa, bore radius 20 mm, wall 3 mm; Inconel 625, cold, yield about 400 MPa (memory value), margin factor 6.0"
+   },
+   "stress_cooler_tube": {
+    "value": 23333333.333333,
+    "unit": "Pa",
+    "source": "stress",
+    "status": "calculated, not tested",
+    "note": "cooler tube: 10.00 MPa, bore radius 0.7 mm, wall 0.3 mm; Inconel 625 at 1100 K, yield about 250 MPa (memory value; creep not checked), margin factor 10.7"
+   },
+   "stress_chamber_jacket": {
+    "value": 161640000.0,
+    "unit": "Pa",
+    "source": "stress",
+    "status": "calculated, not tested",
+    "note": "chamber jacket (carries chamber and coolant pressure): 9.00 MPa, bore radius 44.9 mm, wall 2.5 mm; Inconel 718, cold side, yield about 1000 MPa (memory value), margin factor 6.2"
+   },
+   "strut_load": {
+    "value": 13467.517942,
+    "unit": "N",
+    "source": "stress",
+    "status": "calculated, not tested",
+    "note": "upper-bound thrust shared by 12 struts"
+   },
+   "strut_buckling_load": {
+    "value": 53257.829176,
+    "unit": "N",
+    "source": "stress",
+    "status": "calculated, not tested",
+    "note": "length 743 mm, pinned; built tube: outside 36.0 mm, mean wall 3.0 mm, Carbon fibre composite, E 70 GPa (memory value, laminate dependent)"
+   },
+   "strut_buckling_factor": {
+    "value": 3.954539,
+    "unit": "-",
+    "source": "stress",
+    "status": "calculated, not tested"
+   },
+   "strut_stress": {
+    "value": 43522080.186405,
+    "unit": "Pa",
+    "source": "stress",
+    "status": "calculated, not tested"
+   }
+  },
+  "limitations": [
+   "Steady-state, one-dimensional, single design points; nothing was tested.",
+   "No air-breathing thrust or fuel economy is calculated.",
+   "In rocket mode the helium loop only carries heat from the heater to the hydrogen; with no air to compress the helium turbine must be bypassed or idled, and the geometry shows no bypass for that.",
+   "In air mode the heater still needs some hydrogen and a little oxygen; that oxygen is not in the balance.",
+   "No chamber wall temperature, no plug wall temperature, no creep, fatigue, vibration or thermal stress.",
+   "Web pages could not be opened from this machine; formulas were checked against search-result extracts where marked, otherwise they are textbook knowledge from memory.",
+   "Off-design behaviour (take-off to Mach 5) is not calculated."
+  ]
+ },
+ "exploded_view": {
+  "boxes": {
+   "Air inlet": [
+    -450,
+    -1113,
+    -1217,
+    2004,
+    995,
+    1217
+   ],
+   "Air cooler": [
+    2094,
+    -974,
+    -978,
+    3503,
+    974,
+    978
+   ],
+   "Compressor and turbine": [
+    3593,
+    -412,
+    -664,
+    5754,
+    567,
+    650
+   ],
+   "Pipes and valves": [
+    5844,
+    -883,
+    -820,
+    6953,
+    883,
+    786
+   ],
+   "Struts and thrust ring": [
+    7043,
+    -728,
+    -743,
+    7951,
+    728,
+    743
+   ],
+   "Rocket chambers": [
+    8041,
+    -622,
+    -622,
+    9774,
+    622,
+    622
+   ],
+   "Plug nozzle": [
+    9864,
+    -339,
+    -339,
+    11431,
+    339,
+    339
+   ],
+   "Hydrogen pump": [
+    2872,
+    -277,
+    1048,
+    4180,
+    277,
+    1645
+   ],
+   "Helium heater": [
+    4880,
+    -338,
+    1048,
+    6102,
+    338,
+    1867
+   ],
+   "Oxygen pump": [
+    6802,
+    -277,
+    1048,
+    8110,
+    277,
+    1645
+   ],
+   "Helium circulator": [
+    3042,
+    -277,
+    -1645,
+    4362,
+    277,
+    -1048
+   ],
+   "Heat exchanger A": [
+    5062,
+    -338,
+    -1504,
+    6147,
+    338,
+    -1048
+   ],
+   "Heat exchanger B": [
+    6847,
+    -266,
+    -1736,
+    7939,
+    266,
+    -1048
+   ],
+   "Bypass duct 1": [
+    1932,
+    -270,
+    1937,
+    3838,
+    270,
+    2342
+   ],
+   "Bypass duct 2": [
+    4538,
+    -258,
+    1937,
+    6443,
+    258,
+    2501
+   ],
+   "Bypass duct 3": [
+    7143,
+    -252,
+    1937,
+    9049,
+    252,
+    2511
+   ],
+   "Bypass duct 4": [
+    1932,
+    -270,
+    -2211,
+    3838,
+    270,
+    -1806
+   ],
+   "Bypass duct 5": [
+    4538,
+    -258,
+    -2371,
+    6443,
+    258,
+    -1806
+   ],
+   "Bypass duct 6": [
+    7143,
+    -252,
+    -2380,
+    9049,
+    252,
+    -1806
+   ]
+  },
+  "boxes_still_meeting": [],
+  "passed": true
+ },
+ "crashed": {
+  "explain": "the text step ran out of time after 300 seconds"
+ },
+ "extras": {
+  "explain": {
+   "passed": false,
+   "error": "the text step ran out of time after 300 seconds"
+  }
+ },
+ "glb": {
+  "MB": 26.61,
+  "unique_triangles": 1315774,
+  "drawn_triangles": 8555686,
+  "meshes": 582,
+  "materials": 60,
+  "simplified_mm": 0.8,
+  "limit_MB": 25.0,
+  "check": {
+   "passed": false,
+   "nodes": 2601,
+   "worst_position_error_mm": 8.899,
+   "problems": [
+    "26.6 MB is over 25.0 MB",
+    "cool_module_1_06: 1.0 mm away from its solid",
+    "cool_module_1_12: 1.0 mm away from its solid",
+    "cool_module_1_18: 1.0 mm away from its solid",
+    "cool_module_1_24: 1.0 mm away from its solid",
+    "cool_module_2_06: 1.0 mm away from its solid",
+    "cool_module_2_12: 1.0 mm away from its solid",
+    "cool_module_2_18: 1.0 mm away from its solid",
+    "cool_module_2_24: 1.0 mm away from its solid",
+    "cool_module_3_06: 1.0 mm away from its solid",
+    "cool_module_3_12: 1.0 mm away from its solid",
+    "cool_module_3_18: 1.0 mm away from its solid",
+    "cool_module_3_24: 1.0 mm away from its solid",
+    "cool_module_4_06: 1.0 mm away from its solid",
+    "cool_module_4_12: 1.0 mm away from its solid",
+    "cool_module_4_18: 1.0 mm away from its solid",
+    "cool_module_4_24: 1.0 mm away from its solid",
+    "cool_bypass_mouth_2: 1.2 mm away from its solid",
+    "cool_bypass_mouth_5: 1.2 mm away from its solid",
+    "core_front_cover: 2.0 mm away from its solid"
+   ]
+  },
+  "passed": false
+ },
+ "glb_light": {
+  "MB": 26.61,
+  "unique_triangles": 1315774,
+  "drawn_triangles": 8555686,
+  "meshes": 582,
+  "materials": 60,
+  "simplified_mm": 0.8,
+  "limit_MB": 10.0,
+  "check": {
+   "passed": false,
+   "nodes": 2601,
+   "worst_position_error_mm": 8.899,
+   "problems": [
+    "26.6 MB is over 10.0 MB",
+    "cool_module_1_06: 1.0 mm away from its solid",
+    "cool_module_1_12: 1.0 mm away from its solid",
+    "cool_module_1_18: 1.0 mm away from its solid",
+    "cool_module_1_24: 1.0 mm away from its solid",
+    "cool_module_2_06: 1.0 mm away from its solid",
+    "cool_module_2_12: 1.0 mm away from its solid",
+    "cool_module_2_18: 1.0 mm away from its solid",
+    "cool_module_2_24: 1.0 mm away from its solid",
+    "cool_module_3_06: 1.0 mm away from its solid",
+    "cool_module_3_12: 1.0 mm away from its solid",
+    "cool_module_3_18: 1.0 mm away from its solid",
+    "cool_module_3_24: 1.0 mm away from its solid",
+    "cool_module_4_06: 1.0 mm away from its solid",
+    "cool_module_4_12: 1.0 mm away from its solid",
+    "cool_module_4_18: 1.0 mm away from its solid",
+    "cool_module_4_24: 1.0 mm away from its solid",
+    "cool_bypass_mouth_2: 1.2 mm away from its solid",
+    "cool_bypass_mouth_5: 1.2 mm away from its solid",
+    "core_front_cover: 2.0 mm away from its solid"
+   ]
+  },
+  "passed": false
+ },
+ "summary": {
+  "parts": 2601,
+  "mass_kg": 1756.6,
+  "invalid": 0,
+  "overlaps": 87,
+  "gaps": 0,
+  "loose_parts": 0,
+  "leaks_passed": false,
+  "unique_triangles": 1315774,
+  "triangles": 8555686,
+  "glb_MB": 26.61,
+  "glb_ok": false,
+  "modules_missing": [
+   "small"
+  ],
+  "modules_failed": [],
+  "extras_failed": [
+   "explain"
+  ],
+  "seconds": 1306.3,
+  "all_passed": false
+ }
+}

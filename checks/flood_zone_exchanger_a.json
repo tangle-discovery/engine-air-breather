@@ -1,0 +1,250 @@
+{
+ "label": "exchanger_a in heat",
+ "step_mm": 0.5,
+ "lines": 263120,
+ "crossings": 30850726,
+ "stretches": 4360179,
+ "odd_lines": 0,
+ "chains": [
+  {
+   "fluid": "helium",
+   "segment": "heat: exchanger A helium",
+   "probes": [
+    "HXA_HE_IN",
+    "HXA_HE_OUT"
+   ],
+   "ok": true,
+   "region": 51555,
+   "volume_cm3": 5150.0
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "heat: exchanger A hydrogen",
+   "probes": [
+    "HXA_H2_IN",
+    "HXA_H2_OUT"
+   ],
+   "ok": false,
+   "region": 0,
+   "volume_cm3": 27113.1
+  }
+ ],
+ "problems": [
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "heat: exchanger A hydrogen",
+   "probe": "HXA_H2_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2570.0,
+     -0.2,
+     -401.3
+    ],
+    "opening_mm": "about 2.5",
+    "where": "x=2570 r=401 t=270 deg",
+    "nearest_parts": [
+     "heat_hxa_head_front (25.0 mm)"
+    ],
+    "route": [
+     [
+      2570.0,
+      -0.2,
+      -500.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -486.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -472.3
+     ],
+     [
+      2570.0,
+      -0.2,
+      -457.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -443.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -429.3
+     ],
+     [
+      2570.0,
+      -0.2,
+      -414.8
+     ],
+     [
+      2525.0,
+      -0.2,
+      -401.3
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "heat: exchanger A hydrogen",
+   "probe": "HXA_H2_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2565.8,
+     -0.2,
+     -401.3
+    ],
+    "opening_mm": "about 2.5",
+    "where": "x=2566 r=401 t=270 deg",
+    "nearest_parts": [
+     "heat_hxa_head_front (20.8 mm)"
+    ],
+    "route": [
+     [
+      2570.0,
+      -0.2,
+      -500.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -486.3
+     ],
+     [
+      2570.0,
+      -0.2,
+      -471.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -457.3
+     ],
+     [
+      2570.0,
+      -0.2,
+      -442.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -428.3
+     ],
+     [
+      2570.0,
+      -0.2,
+      -413.8
+     ],
+     [
+      2525.0,
+      -0.2,
+      -401.3
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "heat: exchanger A hydrogen",
+   "probe": "HXA_H2_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2561.5,
+     -0.2,
+     -401.3
+    ],
+    "opening_mm": "about 2.5",
+    "where": "x=2562 r=401 t=270 deg",
+    "nearest_parts": [
+     "heat_hxa_head_front (16.5 mm)"
+    ],
+    "route": [
+     [
+      2570.0,
+      -0.2,
+      -500.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -485.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -470.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -455.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -440.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -425.8
+     ],
+     [
+      2570.0,
+      -0.2,
+      -410.8
+     ],
+     [
+      2525.0,
+      -0.2,
+      -401.3
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "more",
+   "fluid": "hydrogen",
+   "segment": "heat: exchanger A hydrogen",
+   "probe": "HXA_H2_IN",
+   "joined_with": "outside",
+   "text": "still joined after 3 holes were closed"
+  }
+ ],
+ "passed": false,
+ "linked_by_hand": [],
+ "seconds": 86.1,
+ "peak_MB": 466,
+ "modules": [
+  "heat"
+ ],
+ "parts": 83,
+ "virtual_plugs": [
+  "_cap_HTR_GAS_OUT",
+  "_cap_HTR_H2_IN",
+  "_cap_HTR_HE_IN",
+  "_cap_HTR_HE_OUT",
+  "_cap_HTR_LOX_IN",
+  "_cap_HXA_H2_IN",
+  "_cap_HXA_H2_OUT",
+  "_cap_HXA_HE_IN",
+  "_cap_HXA_HE_OUT",
+  "_cap_HXB_H2_IN",
+  "_cap_HXB_H2_OUT",
+  "_cap_HXB_HE_IN",
+  "_cap_HXB_HE_OUT",
+  "_plug_heater_burner"
+ ],
+ "left_out": []
+}

@@ -1,0 +1,765 @@
+{
+ "thrust_ring": {
+  "match": "^thrust_ring$",
+  "purpose": "Gathers the push of twelve rocket chambers and hands it to twelve struts.",
+  "how_it_fits": "The chambers bolt to its rear face, the struts are pinned to its ears and the plug bolts to its front face. Without it the chambers would push on nothing.",
+  "why_this_design": "Deep ribs run between the chambers, where there is room, and metal is cut away wherever the load does not pass. Each seat is tilted so that every chamber points at the plug.",
+  "rejected": [
+   {
+    "option": "A plain thick plate",
+    "why_not": "It would be much heavier and would still bend more than a ribbed ring."
+   },
+   {
+    "option": "Tilted wedges under each chamber",
+    "why_not": "Twelve more joints and parts; tilting the seat itself needs none."
+   }
+  ],
+  "material_why": "Titanium gives the strength needed for about half the weight of steel, and this part stays cool.",
+  "dimensions": {
+   "thickness_mm": 22.0,
+   "inner_radius_mm": 292.0,
+   "outer_radius_mm": 440.0,
+   "seat_bore_mm": 132.0,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 15,
+   "arrives_from": "bench",
+   "seats_on": [],
+   "bench": "thrust block"
+  }
+ },
+ "strut_tube": {
+  "match": "^thrust_strut_tube_",
+  "purpose": "Carries the push forward past the pumps and the turbine.",
+  "how_it_fits": "Bonded into a metal fitting at each end. Without the struts the push would have to go through the turbine casing.",
+  "why_this_design": "Pinned straight struts only feel push or pull, so a light hollow tube is enough. Each pair stands close beside a pump or heat exchanger, which can hang from it.",
+  "rejected": [
+   {
+    "option": "One closed thrust cone",
+    "why_not": "It would hide the pumps and stop anyone reaching them."
+   },
+   {
+    "option": "Titanium tube",
+    "why_not": "It would also work; carbon fibre is lighter for the same stiffness and this place is far from the flames."
+   }
+  ],
+  "material_why": "Carbon fibre is very stiff along its length for little weight.",
+  "dimensions": {
+   "outer_radius_mm": 18.0,
+   "wall_mm": 3.0,
+   "length_mm": 566.5,
+   "bond_line_mm": 0.06,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 17,
+   "arrives_from": "outward",
+   "seats_on": [
+    "thrust_strut_foot",
+    "thrust_ring"
+   ],
+   "bench": "strut"
+  }
+ },
+ "strut_sleeve": {
+  "match": "^thrust_strut_sleeve_",
+  "purpose": "Grips the front end of the carbon tube.",
+  "how_it_fits": "It holds the tube inside and outside and takes the thread of the adjusting eye.",
+  "why_this_design": "The tube is held between an outer sleeve and an inner spigot, so the bond is loaded on both faces.",
+  "rejected": [
+   {
+    "option": "Threading the carbon tube",
+    "why_not": "Threads cut the fibres that carry the load."
+   }
+  ],
+  "material_why": "Titanium gives the strength needed for about half the weight of steel, and this part stays cool.",
+  "dimensions": {
+   "largest_radius_mm": 22.0,
+   "bond_line_mm": 0.06,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 19,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "thrust_strut_tube"
+   ],
+   "bench": "strut"
+  }
+ },
+ "strut_rodend": {
+  "match": "^thrust_strut_rodend_",
+  "purpose": "Sets the exact length of the strut.",
+  "how_it_fits": "It screws into the sleeve and is pinned to the foot. Without it small errors in length would twist the ring.",
+  "why_this_design": "A lock nut holds the setting.",
+  "rejected": [
+   {
+    "option": "Fixed-length struts",
+    "why_not": "Twelve fixed lengths would never all fit at once without strain."
+   },
+   {
+    "option": "A swivel ball in the eye",
+    "why_not": "We drew one first; it could not be put into a one-piece eye, so a plain eye replaced it."
+   }
+  ],
+  "material_why": "Fastener steel keeps its strength when warm and does not rust.",
+  "dimensions": {
+   "eye_radius_mm": 20.0,
+   "pin_mm": 12,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 20,
+   "arrives_from": "local -x",
+   "seats_on": [
+    "thrust_strut_sleeve"
+   ],
+   "bench": "strut"
+  }
+ },
+ "strut_eye": {
+  "match": "^thrust_strut_eye_",
+  "purpose": "Joins the rear end of the tube to the ring.",
+  "how_it_fits": "Its eye sits between two ears of the thrust ring and turns on a pin.",
+  "why_this_design": "Eye and sleeve are one piece because one adjustable end per strut is enough. It is slimmer than the front sleeve to pass the fuel gas ring.",
+  "rejected": [
+   {
+    "option": "Adjustable at both ends",
+    "why_not": "Another thread and nut that could work loose, for no gain."
+   }
+  ],
+  "material_why": "Titanium gives the strength needed for about half the weight of steel, and this part stays cool.",
+  "dimensions": {
+   "eye_radius_mm": 17.0,
+   "pin_mm": 14,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 18,
+   "arrives_from": "local +x",
+   "seats_on": [
+    "thrust_strut_tube"
+   ],
+   "bench": "strut"
+  }
+ },
+ "strut_foot": {
+  "match": "^thrust_strut_foot_",
+  "purpose": "Fixes the strut to the rear wall of the cooler casing.",
+  "how_it_fits": "Four bolts clamp it to the wall; its two ears hold the pin.",
+  "why_this_design": "A wide foot spreads the load over a thin wall; cut-outs between the bolts save weight.",
+  "rejected": [
+   {
+    "option": "Ears machined on the big wall itself",
+    "why_not": "A damaged ear would then scrap the largest titanium part of the engine."
+   }
+  ],
+  "material_why": "Fastener steel keeps its strength when warm and does not rust.",
+  "dimensions": {
+   "bolts": 4,
+   "bolt_mm": 8,
+   "bolt_circle_mm": 44,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 24,
+   "arrives_from": "+x",
+   "seats_on": [
+    "cool_rear_bulkhead"
+   ],
+   "bench": ""
+  }
+ },
+ "strut_pins": {
+  "match": "^thrust_strut_(front|rear)pin_",
+  "purpose": "Holds each end of a strut.",
+  "how_it_fits": "It passes one ear and the eye, then screws into the far ear.",
+  "why_this_design": "One piece that slides in from the side, even with little room behind it.",
+  "rejected": [
+   {
+    "option": "Pin with a loose nut",
+    "why_not": "There is little room behind the ears to hold a nut, and a pin with a fixed nut could not be put in."
+   }
+  ],
+  "material_why": "Fastener steel keeps its strength when warm and does not rust.",
+  "dimensions": {
+   "front_mm": 12,
+   "rear_mm": 14,
+   "count": 24
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 25,
+   "arrives_from": "sideways",
+   "seats_on": [
+    "thrust_strut_foot",
+    "thrust_ring"
+   ],
+   "bench": ""
+  }
+ },
+ "link_rod": {
+  "match": "^thrust_link_rod_",
+  "purpose": "Steadies the turbine casing against the plug.",
+  "how_it_fits": "Pinned to an eye on the core and to one on the plug's front wall.",
+  "why_this_design": "The rods lean inward so that the plug's hydrogen pipe can pass outside them.",
+  "rejected": [
+   {
+    "option": "Six straight rods parallel to the axis",
+    "why_not": "One of them would run through the hydrogen pipe, which sits only 10 mm further out."
+   }
+  ],
+  "material_why": "Titanium gives the strength needed for about half the weight of steel, and this part stays cool.",
+  "dimensions": {
+   "largest_radius_mm": 13.0,
+   "length_mm": 144.6,
+   "count": 6
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 22,
+   "arrives_from": "outward",
+   "seats_on": [
+    "thrust_link_eye"
+   ],
+   "bench": ""
+  }
+ },
+ "link_eye": {
+  "match": "^thrust_link_eye_",
+  "purpose": "Gives each link a joint on the core.",
+  "how_it_fits": "Screwed into a lug at the back of the turbine casing.",
+  "why_this_design": "A separate eye can be replaced without touching the casing.",
+  "rejected": [
+   {
+    "option": "A bent one-piece rod",
+    "why_not": "A bend in a rod that is pushed and pulled makes it weak."
+   }
+  ],
+  "material_why": "Fastener steel keeps its strength when warm and does not rust.",
+  "dimensions": {
+   "thread_mm": 10,
+   "count": 6
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 21,
+   "arrives_from": "+x",
+   "seats_on": [
+    "core_end_plate"
+   ],
+   "bench": ""
+  }
+ },
+ "link_pins": {
+  "match": "^thrust_link_(front|rear)pin_",
+  "purpose": "Holds each end of a core link.",
+  "how_it_fits": "Slides through fork and eye from the side and screws into the far fork leg.",
+  "why_this_design": "The same pin fits all twelve joints.",
+  "rejected": [
+   {
+    "option": "Rivets",
+    "why_not": "The plug could then not be taken off again."
+   }
+  ],
+  "material_why": "Fastener steel keeps its strength when warm and does not rust.",
+  "dimensions": {
+   "pin_mm": 8,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 23,
+   "arrives_from": "sideways",
+   "seats_on": [
+    "thrust_link_rod"
+   ],
+   "bench": ""
+  }
+ },
+ "plug_shell": {
+  "match": "^thrust_plug_shell$",
+  "purpose": "Carries the push on the plug forward.",
+  "how_it_fits": "Bolted to the thrust ring in front and to the hydrogen ring behind.",
+  "why_this_design": "Triangular pockets are milled inside: the ribs that stay keep the thin wall from buckling. Outside it is smooth, because the chambers sit close to it.",
+  "rejected": [
+   {
+    "option": "Ribs on the outside",
+    "why_not": "They would touch the chambers: there are only a few millimetres of space."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength when hot, and it can be welded.",
+  "dimensions": {
+   "skin_mm": 2.6,
+   "rib_height_mm": 5.4,
+   "front_radius_mm": 284.5,
+   "rear_radius_mm": 255.0
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 6,
+   "arrives_from": "-x",
+   "seats_on": [
+    "thrust_plug_manifold"
+   ],
+   "bench": "plug"
+  }
+ },
+ "plug_bolts": {
+  "match": "^thrust_plug_bolt_",
+  "purpose": "Clamp the plug to the thrust ring.",
+  "how_it_fits": "They sit between the chambers, where the ring is widest.",
+  "why_this_design": "Twelve equal bolts in twelve equal gaps.",
+  "rejected": [
+   {
+    "option": "Welding",
+    "why_not": "The plug must come off for repair."
+   }
+  ],
+  "material_why": "Fastener steel keeps its strength when warm and does not rust.",
+  "dimensions": {
+   "bolt_mm": 6,
+   "count": 12
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 16,
+   "arrives_from": "-x",
+   "seats_on": [
+    "thrust_plug_shell"
+   ],
+   "bench": "thrust block"
+  }
+ },
+ "plug_wall": {
+  "match": "^thrust_plug_wall$",
+  "purpose": "Guides twelve round jets into one and takes their push.",
+  "how_it_fits": "Slides over the strength jacket from the narrow end. Without it the gas would spread sideways and its push would be lost.",
+  "why_this_design": "The curve follows Angelino's published method of 1964 between the two end sizes. 12 shallow scallops receive the round jets. 96 channels are cut into the back of the wall, leaving 2 mm of copper to the flame.",
+  "rejected": [
+   {
+    "option": "A plain round plug",
+    "why_not": "Each round jet would strike a bulge; the scallops spread it more gently."
+   },
+   {
+    "option": "Uncooled ceramic wall",
+    "why_not": "Simpler, but a ceramic this large is hard to join to metal, and the hydrogen is there anyway."
+   },
+   {
+    "option": "120 channels",
+    "why_not": "We drew 120 first; near the base the ribs between them were about 2 mm, so 96 wider ones were chosen."
+   }
+  ],
+  "material_why": "This copper alloy passes heat to the hydrogen quickly and stays strong when hot.",
+  "dimensions": {
+   "wall_mm": 6.0,
+   "hot_wall_mm": 2.0,
+   "channel_depth_mm": 4.0,
+   "count": 96,
+   "scallop_depth_mm": 12.5,
+   "base_radius_mm": 88.0
+  },
+  "conditions_wanted": [
+   "temperature",
+   "pressure",
+   "load"
+  ],
+  "assembly": {
+   "order": 4,
+   "arrives_from": "+x",
+   "seats_on": [
+    "thrust_plug_jacket"
+   ],
+   "bench": "plug"
+  }
+ },
+ "plug_jacket": {
+  "match": "^thrust_plug_jacket$",
+  "purpose": "Closes the back of the cooling channels.",
+  "how_it_fits": "Sits inside the copper wall; the ring frames press against its inside.",
+  "why_this_design": "Slots at both ends let the hydrogen in and out of every channel.",
+  "rejected": [
+   {
+    "option": "Thicker copper and no jacket",
+    "why_not": "Copper is heavy and weaker; it would need far more metal."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength when hot, and it can be welded.",
+  "dimensions": {
+   "wall_mm": 3.5,
+   "slots": 192
+  },
+  "conditions_wanted": [
+   "pressure",
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 1,
+   "arrives_from": "bench",
+   "seats_on": [],
+   "bench": "plug"
+  }
+ },
+ "plug_manifold": {
+  "match": "^thrust_plug_manifold$",
+  "purpose": "Feeds all the channels alike.",
+  "how_it_fits": "Fits inside the front of the jacket and is the flange for the joint to the front shell.",
+  "why_this_design": "A roomy ring keeps the pressure even all the way round.",
+  "rejected": [
+   {
+    "option": "One pipe per group of channels",
+    "why_not": "Many more joints inside a closed space."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength when hot, and it can be welded.",
+  "dimensions": {
+   "wall_mm": 4.0,
+   "inlets": 6,
+   "outlets": 96
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 5,
+   "arrives_from": "-x",
+   "seats_on": [
+    "thrust_plug_jacket"
+   ],
+   "bench": "plug"
+  }
+ },
+ "plug_screws": {
+  "match": "^thrust_plug_screws$",
+  "purpose": "Joins the two halves of the plug.",
+  "how_it_fits": "The screws pass the shell's flange into the hydrogen ring.",
+  "why_this_design": "They sit inside, out of the hot gas, on one common washer ring.",
+  "rejected": [
+   {
+    "option": "Screws from outside",
+    "why_not": "Their heads would stand in the flame."
+   }
+  ],
+  "material_why": "Fastener steel keeps its strength when warm and does not rust.",
+  "dimensions": {
+   "bolt_mm": 6,
+   "count": 24
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 7,
+   "arrives_from": "-x",
+   "seats_on": [
+    "thrust_plug_shell"
+   ],
+   "bench": "plug"
+  }
+ },
+ "plug_distributor": {
+  "match": "^thrust_plug_distributor$",
+  "purpose": "Takes hydrogen in and splits it six ways.",
+  "how_it_fits": "Its inlet passes the front wall; six stubs lead to the branches.",
+  "why_this_design": "The ring gets narrower away from the inlet, because less hydrogen is left to carry.",
+  "rejected": [
+   {
+    "option": "A ring of constant size",
+    "why_not": "The far side would be larger than it needs to be."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength when hot, and it can be welded.",
+  "dimensions": {
+   "inlet_bore_mm": 22,
+   "count": 1
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature",
+   "speed"
+  ],
+  "assembly": {
+   "order": 10,
+   "arrives_from": "-x",
+   "seats_on": [
+    "thrust_plug_leg"
+   ],
+   "bench": "plug"
+  }
+ },
+ "plug_leg": {
+  "match": "^thrust_plug_leg_",
+  "purpose": "Carry hydrogen out to the ring under the copper wall.",
+  "how_it_fits": "Welded to a stub at each end.",
+  "why_this_design": "Their double bend can flex as the hot wall grows more than the pipe.",
+  "rejected": [
+   {
+    "option": "Straight pipes",
+    "why_not": "They would pull at their welds each time the engine heats up."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength when hot, and it can be welded.",
+  "dimensions": {
+   "bore_mm": 13.0,
+   "wall_mm": 1.5,
+   "count": 6
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 9,
+   "arrives_from": "-x",
+   "seats_on": [
+    "thrust_plug_manifold"
+   ],
+   "bench": "plug"
+  }
+ },
+ "plug_bulkhead": {
+  "match": "^thrust_plug_bulkhead$",
+  "purpose": "Keeps the front of the plug round and carries the links and pipes.",
+  "how_it_fits": "Screwed to a ledge in the front shell and to the centre tube.",
+  "why_this_design": "Large holes save weight and let the space inside breathe.",
+  "rejected": [
+   {
+    "option": "A closed wall",
+    "why_not": "It would trap gas inside the plug as the engine climbs."
+   }
+  ],
+  "material_why": "Titanium gives the strength needed for about half the weight of steel, and this part stays cool.",
+  "dimensions": {
+   "web_mm": 4.0,
+   "ribs": 24,
+   "screws": 32
+  },
+  "conditions_wanted": [
+   "load",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 11,
+   "arrives_from": "-x",
+   "seats_on": [
+    "thrust_plug_shell",
+    "thrust_plug_centre_tube"
+   ],
+   "bench": "plug"
+  }
+ },
+ "plug_centre_tube": {
+  "match": "^thrust_plug_centre_tube$",
+  "purpose": "Ties the base of the plug to its front wall.",
+  "how_it_fits": "Runs through the hubs of both spoked frames.",
+  "why_this_design": "A tube on the axis is the shortest path for the pressure on the base.",
+  "rejected": [
+   {
+    "option": "No tube, thicker base",
+    "why_not": "The base would bow like a drum skin."
+   }
+  ],
+  "material_why": "Titanium gives the strength needed for about half the weight of steel, and this part stays cool.",
+  "dimensions": {
+   "outer_radius_mm": 26.0,
+   "wall_mm": 3.0
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 8,
+   "arrives_from": "-x",
+   "seats_on": [
+    "thrust_plug_frame"
+   ],
+   "bench": "plug"
+  }
+ },
+ "plug_frames": {
+  "match": "^thrust_plug_frame_",
+  "purpose": "Keep the thin wall round.",
+  "how_it_fits": "Each is cut to the scalloped inside of the jacket and slides in from the wide end until it wedges.",
+  "why_this_design": "Two of the five have spokes to the centre tube; the others are light hoops.",
+  "rejected": [
+   {
+    "option": "One long ribbed liner",
+    "why_not": "It could not be fitted to a wall that is scalloped at one end and round at the other."
+   }
+  ],
+  "material_why": "Titanium gives the strength needed for about half the weight of steel, and this part stays cool.",
+  "dimensions": {
+   "web_mm": 3.0,
+   "count": 5
+  },
+  "conditions_wanted": [
+   "load"
+  ],
+  "assembly": {
+   "order": 3,
+   "arrives_from": "-x",
+   "seats_on": [
+    "thrust_plug_jacket"
+   ],
+   "bench": "plug"
+  }
+ },
+ "plug_dish": {
+  "match": "^thrust_plug_dish$",
+  "purpose": "Closes a small chamber behind the base plate.",
+  "how_it_fits": "Its rim touches the jacket and its hub the centre tube.",
+  "why_this_design": "A dished wall holds pressure with less metal than a flat one.",
+  "rejected": [
+   {
+    "option": "A flat wall",
+    "why_not": "It would have to be thicker."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength when hot, and it can be welded.",
+  "dimensions": {
+   "wall_mm": 3.0
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 2,
+   "arrives_from": "-x",
+   "seats_on": [
+    "thrust_plug_jacket"
+   ],
+   "bench": "plug"
+  }
+ },
+ "plug_base": {
+  "match": "^thrust_plug_base$",
+  "purpose": "Lets the used hydrogen out behind the plug.",
+  "how_it_fits": "Screwed to the end of the jacket.",
+  "why_this_design": "The plug is cut short, because its long tip would add much weight and little push. Gas bled through the small holes fills the space that is left. The holes follow a sunflower pattern, which spaces them evenly on a round plate.",
+  "rejected": [
+   {
+    "option": "A full pointed tip",
+    "why_not": "Long, heavy and hard to cool."
+   },
+   {
+    "option": "One central outlet",
+    "why_not": "The hydrogen would leave as a jet instead of filling the whole base."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength when hot, and it can be welded.",
+  "dimensions": {
+   "hole_mm": 3.1,
+   "thickness_mm": 4.0,
+   "screws": 16
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 12,
+   "arrives_from": "+x",
+   "seats_on": [
+    "thrust_plug_jacket"
+   ],
+   "bench": "plug"
+  }
+ },
+ "plug_cover": {
+  "match": "^thrust_plug_cover$",
+  "purpose": "Opens the way into the centre tube.",
+  "how_it_fits": "Eight small screws hold it to the base plate and tube.",
+  "why_this_design": "A camera can go up the tube and look out through its side holes.",
+  "rejected": [
+   {
+    "option": "No cover",
+    "why_not": "The plug would have to be cut open to be inspected."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength when hot, and it can be welded.",
+  "dimensions": {
+   "radius_mm": 26.5,
+   "screws": 8
+  },
+  "conditions_wanted": [
+   "temperature"
+  ],
+  "assembly": {
+   "order": 13,
+   "arrives_from": "+x",
+   "seats_on": [
+    "thrust_plug_base"
+   ],
+   "bench": "plug"
+  }
+ },
+ "plug_probe": {
+  "match": "^thrust_plug_probe_",
+  "purpose": "Bring the pressure at the base to the instruments.",
+  "how_it_fits": "Pass through the front wall, both spoked frames and the base plate.",
+  "why_this_design": "Straight tubes can be pushed in from the front and cleaned with a wire.",
+  "rejected": [
+   {
+    "option": "Sensors in the base plate",
+    "why_not": "They would sit in the hottest place and need cables through the hydrogen."
+   }
+  ],
+  "material_why": "Nickel alloy keeps its strength when hot, and it can be welded.",
+  "dimensions": {
+   "outer_radius_mm": 3.0,
+   "bore_mm": 3.2,
+   "count": 4
+  },
+  "conditions_wanted": [
+   "pressure",
+   "temperature"
+  ],
+  "assembly": {
+   "order": 14,
+   "arrives_from": "-x",
+   "seats_on": [
+    "thrust_plug_bulkhead"
+   ],
+   "bench": "plug"
+  }
+ }
+}

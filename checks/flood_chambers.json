@@ -1,0 +1,733 @@
+{
+ "label": "chambers",
+ "step_mm": 0.8,
+ "lines": 1344438,
+ "crossings": 17632460,
+ "stretches": 4676829,
+ "odd_lines": 0,
+ "chains": [
+  {
+   "fluid": "air",
+   "segment": "chambers: air ring",
+   "probes": [
+    "AIR_IN_0",
+    "AIR_IN_1",
+    "AIR_IN_2",
+    "AIR_IN_3",
+    "AIR_IN_4",
+    "AIR_IN_5"
+   ],
+   "ok": false,
+   "region": 0,
+   "volume_cm3": 397843.8
+  },
+  {
+   "fluid": "oxygen",
+   "segment": "chambers: oxygen ring",
+   "probes": [
+    "LOX_RING_IN",
+    "chamber 1 oxygen tube"
+   ],
+   "ok": false,
+   "region": 183159,
+   "volume_cm3": 5092.7
+  },
+  {
+   "fluid": "gas",
+   "segment": "chambers: fuel ring",
+   "probes": [
+    "FUEL_RING_IN",
+    "chamber 1 fuel ring round an oxygen tube",
+    "chamber 1 fuel cavity"
+   ],
+   "ok": false,
+   "region": 0,
+   "volume_cm3": 397843.8
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "chambers: cooling ring",
+   "probes": [
+    "COOL_RING_IN",
+    "chamber 1 wall channel"
+   ],
+   "ok": false,
+   "region": 0,
+   "volume_cm3": 397843.8
+  }
+ ],
+ "problems": [
+  {
+   "kind": "not reached",
+   "fluid": "oxygen",
+   "segment": "chambers: oxygen ring",
+   "probe": "chamber 1 oxygen tube",
+   "also_cut_off": [],
+   "blocked": {
+    "at": [
+     3259.4,
+     370.6,
+     117.8
+    ],
+    "where": "x=3259 r=389 t=18 deg",
+    "thickness_mm": 53.3,
+    "nearest_parts": [
+     "chambers_dist_01 (0.0 mm)",
+     "chambers_posts_01 (1.6 mm)",
+     "chambers_body_01 (9.27 mm)",
+     "chambers_face_01 (12.2 mm)"
+    ]
+   }
+  },
+  {
+   "kind": "not reached",
+   "fluid": "gas",
+   "segment": "chambers: fuel ring",
+   "probe": "chamber 1 fuel ring round an oxygen tube",
+   "also_cut_off": [],
+   "blocked": {
+    "at": [
+     3295.8,
+     369.8,
+     102.2
+    ],
+    "where": "x=3296 r=384 t=15 deg",
+    "thickness_mm": 5.2,
+    "nearest_parts": [
+     "chambers_face_01 (2.58 mm)",
+     "chambers_posts_01 (3.96 mm)",
+     "chambers_igtube_01 (15.49 mm)",
+     "chambers_body_01 (16.56 mm)"
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "chambers: air ring",
+   "probe": "AIR_IN_0",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3209.3,
+     -305.0,
+     -63.4
+    ],
+    "opening_mm": "about 6.4",
+    "where": "x=3209 r=312 t=192 deg",
+    "nearest_parts": [
+     "chambers_branch_air_07 (1.22 mm)",
+     "chambers_body_07 (10.3 mm)"
+    ],
+    "route": [
+     [
+      3184.7,
+      -249.8,
+      -0.2
+     ],
+     [
+      3184.7,
+      -270.6,
+      -25.0
+     ],
+     [
+      3194.0,
+      -270.6,
+      -62.6
+     ],
+     [
+      3211.0,
+      -310.6,
+      -64.2
+     ],
+     [
+      3198.2,
+      -346.6,
+      -70.6
+     ],
+     [
+      3184.5,
+      -383.4,
+      -70.6
+     ],
+     [
+      3138.7,
+      -385.0,
+      -70.6
+     ],
+     [
+      3091.5,
+      -385.0,
+      -70.6
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "chambers: air ring",
+   "probe": "AIR_IN_0",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3199.5,
+     -301.0,
+     -65.8
+    ],
+    "opening_mm": "about 6.4",
+    "where": "x=3200 r=308 t=192 deg",
+    "nearest_parts": [
+     "chambers_branch_air_07 (1.1 mm)",
+     "chambers_body_07 (15.14 mm)"
+    ],
+    "route": [
+     [
+      3184.7,
+      -249.8,
+      -0.2
+     ],
+     [
+      3184.7,
+      -270.6,
+      -25.0
+     ],
+     [
+      3193.2,
+      -270.6,
+      -62.6
+     ],
+     [
+      3199.3,
+      -306.6,
+      -68.2
+     ],
+     [
+      3197.1,
+      -349.0,
+      -70.6
+     ],
+     [
+      3182.9,
+      -383.4,
+      -70.6
+     ],
+     [
+      3137.9,
+      -385.0,
+      -70.6
+     ],
+     [
+      3091.5,
+      -385.0,
+      -70.6
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "chambers: air ring",
+   "probe": "AIR_IN_0",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3219.2,
+     -301.0,
+     -65.0
+    ],
+    "opening_mm": "about 6.4",
+    "where": "x=3219 r=308 t=192 deg",
+    "nearest_parts": [
+     "chambers_branch_air_07 (1.33 mm)",
+     "chambers_body_07 (12.01 mm)",
+     "chambers_bolt_07_07 (21.81 mm)"
+    ],
+    "route": [
+     [
+      3184.7,
+      -249.8,
+      -0.2
+     ],
+     [
+      3184.7,
+      -270.6,
+      -26.6
+     ],
+     [
+      3196.6,
+      -270.6,
+      -62.6
+     ],
+     [
+      3219.8,
+      -306.6,
+      -65.8
+     ],
+     [
+      3199.8,
+      -343.4,
+      -70.6
+     ],
+     [
+      3186.9,
+      -383.4,
+      -70.6
+     ],
+     [
+      3140.3,
+      -385.0,
+      -70.6
+     ],
+     [
+      3091.5,
+      -385.0,
+      -70.6
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "more",
+   "fluid": "air",
+   "segment": "chambers: air ring",
+   "probe": "AIR_IN_0",
+   "joined_with": "outside",
+   "text": "still joined after 3 holes were closed"
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "gas",
+   "segment": "chambers: fuel ring",
+   "probe": "FUEL_RING_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3301.0,
+     367.8,
+     152.6
+    ],
+    "opening_mm": "about 1.6",
+    "where": "x=3301 r=398 t=23 deg",
+    "nearest_parts": [
+     "chambers_collector_01 (0.54 mm)",
+     "chambers_jacketA_01 (8.83 mm)",
+     "chambers_damper_01 (11.33 mm)",
+     "chambers_liner_01 (14.93 mm)"
+    ],
+    "route": [
+     [
+      3265.3,
+      371.8,
+      101.4
+     ],
+     [
+      3265.1,
+      364.6,
+      140.6
+     ],
+     [
+      3297.7,
+      363.0,
+      159.8
+     ],
+     [
+      3337.8,
+      342.2,
+      159.8
+     ],
+     [
+      3400.5,
+      342.2,
+      159.8
+     ],
+     [
+      3463.2,
+      342.2,
+      159.8
+     ],
+     [
+      3525.9,
+      342.2,
+      159.8
+     ],
+     [
+      3588.5,
+      342.2,
+      159.8
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "gas",
+   "segment": "chambers: fuel ring",
+   "probe": "FUEL_RING_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3192.9,
+     407.0,
+     -80.2
+    ],
+    "opening_mm": "about 1.6",
+    "where": "x=3193 r=415 t=349 deg",
+    "nearest_parts": [
+     "chambers_ring_fuelgas (4.33 mm)",
+     "chambers_dome_12 (14.79 mm)"
+    ],
+    "route": [
+     [
+      3265.3,
+      371.8,
+      101.4
+     ],
+     [
+      3199.8,
+      422.2,
+      67.0
+     ],
+     [
+      3192.9,
+      407.0,
+      -39.4
+     ],
+     [
+      3209.8,
+      401.4,
+      -146.6
+     ],
+     [
+      3264.6,
+      363.8,
+      -135.4
+     ],
+     [
+      3343.2,
+      347.8,
+      -159.4
+     ],
+     [
+      3465.5,
+      347.8,
+      -159.4
+     ],
+     [
+      3588.5,
+      347.8,
+      -159.4
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "gas",
+   "segment": "chambers: fuel ring",
+   "probe": "FUEL_RING_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3190.0,
+     407.0,
+     -81.0
+    ],
+    "opening_mm": "about 1.6",
+    "where": "x=3190 r=415 t=349 deg",
+    "nearest_parts": [
+     "chambers_ring_fuelgas (7.06 mm)",
+     "chambers_dome_12 (16.91 mm)"
+    ],
+    "route": [
+     [
+      3265.3,
+      371.8,
+      101.4
+     ],
+     [
+      3198.9,
+      421.4,
+      67.0
+     ],
+     [
+      3192.9,
+      407.0,
+      -41.0
+     ],
+     [
+      3207.1,
+      401.4,
+      -146.6
+     ],
+     [
+      3264.6,
+      363.0,
+      -134.6
+     ],
+     [
+      3341.6,
+      347.8,
+      -159.4
+     ],
+     [
+      3464.7,
+      347.8,
+      -159.4
+     ],
+     [
+      3588.5,
+      347.8,
+      -159.4
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "more",
+   "fluid": "gas",
+   "segment": "chambers: fuel ring",
+   "probe": "FUEL_RING_IN",
+   "joined_with": "outside",
+   "text": "still joined after 3 holes were closed"
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "chambers: cooling ring",
+   "probe": "COOL_RING_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3528.6,
+     343.8,
+     204.6
+    ],
+    "opening_mm": "about 2.4",
+    "where": "x=3529 r=400 t=31 deg",
+    "nearest_parts": [
+     "chambers_ring_coolant (0.41 mm)",
+     "chambers_branch_coolant_01 (22.49 mm)"
+    ],
+    "route": [
+     [
+      3545.0,
+      360.6,
+      207.8
+     ],
+     [
+      3545.0,
+      344.6,
+      207.8
+     ],
+     [
+      3531.1,
+      344.6,
+      204.6
+     ],
+     [
+      3528.6,
+      329.4,
+      204.6
+     ],
+     [
+      3536.8,
+      323.0,
+      204.6
+     ],
+     [
+      3554.0,
+      323.0,
+      204.6
+     ],
+     [
+      3571.3,
+      323.0,
+      204.6
+     ],
+     [
+      3588.5,
+      323.0,
+      204.6
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "chambers: cooling ring",
+   "probe": "COOL_RING_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3561.4,
+     343.8,
+     204.6
+    ],
+    "opening_mm": "about 2.4",
+    "where": "x=3561 r=400 t=31 deg",
+    "nearest_parts": [
+     "chambers_ring_coolant (0.41 mm)"
+    ],
+    "route": [
+     [
+      3545.0,
+      360.6,
+      207.8
+     ],
+     [
+      3545.0,
+      351.8,
+      207.8
+     ],
+     [
+      3545.0,
+      344.6,
+      206.2
+     ],
+     [
+      3553.2,
+      344.6,
+      204.6
+     ],
+     [
+      3561.4,
+      343.0,
+      204.6
+     ],
+     [
+      3569.0,
+      342.2,
+      204.6
+     ],
+     [
+      3578.3,
+      342.2,
+      204.6
+     ],
+     [
+      3588.5,
+      342.2,
+      204.6
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "hydrogen",
+   "segment": "chambers: cooling ring",
+   "probe": "COOL_RING_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3527.6,
+     345.4,
+     200.6
+    ],
+    "opening_mm": "about 2.4",
+    "where": "x=3528 r=399 t=30 deg",
+    "nearest_parts": [
+     "chambers_ring_coolant (0.77 mm)",
+     "chambers_branch_coolant_01 (18.42 mm)"
+    ],
+    "route": [
+     [
+      3545.0,
+      360.6,
+      207.8
+     ],
+     [
+      3545.0,
+      347.0,
+      204.6
+     ],
+     [
+      3531.9,
+      347.0,
+      200.6
+     ],
+     [
+      3527.6,
+      333.4,
+      199.8
+     ],
+     [
+      3536.5,
+      326.2,
+      199.8
+     ],
+     [
+      3553.6,
+      326.2,
+      199.8
+     ],
+     [
+      3570.7,
+      326.2,
+      199.8
+     ],
+     [
+      3588.5,
+      326.2,
+      199.8
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "more",
+   "fluid": "hydrogen",
+   "segment": "chambers: cooling ring",
+   "probe": "COOL_RING_IN",
+   "joined_with": "outside",
+   "text": "still joined after 3 holes were closed"
+  }
+ ],
+ "passed": false,
+ "linked_by_hand": [],
+ "seconds": 268.3,
+ "peak_MB": 771,
+ "modules": [
+  "chambers"
+ ],
+ "parts": 460,
+ "virtual_plugs": [
+  "_cap_AIR_IN_0",
+  "_cap_AIR_IN_1",
+  "_cap_AIR_IN_2",
+  "_cap_AIR_IN_3",
+  "_cap_AIR_IN_4",
+  "_cap_AIR_IN_5",
+  "_cap_COOL_RING_IN",
+  "_cap_FUEL_RING_IN",
+  "_cap_LOX_RING_IN",
+  "_plug_chamber_1",
+  "_plug_chamber_10",
+  "_plug_chamber_11",
+  "_plug_chamber_12",
+  "_plug_chamber_2",
+  "_plug_chamber_3",
+  "_plug_chamber_4",
+  "_plug_chamber_5",
+  "_plug_chamber_6",
+  "_plug_chamber_7",
+  "_plug_chamber_8",
+  "_plug_chamber_9",
+  "_plug_crossings_1",
+  "_plug_crossings_10",
+  "_plug_crossings_11",
+  "_plug_crossings_12",
+  "_plug_crossings_2",
+  "_plug_crossings_3",
+  "_plug_crossings_4",
+  "_plug_crossings_5",
+  "_plug_crossings_6",
+  "_plug_crossings_7",
+  "_plug_crossings_8",
+  "_plug_crossings_9"
+ ],
+ "left_out": []
+}

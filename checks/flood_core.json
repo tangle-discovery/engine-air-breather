@@ -1,0 +1,437 @@
+{
+ "label": "core",
+ "step_mm": 0.8,
+ "lines": 378225,
+ "crossings": 6667984,
+ "stretches": 2994328,
+ "odd_lines": 0,
+ "chains": [
+  {
+   "fluid": "air",
+   "segment": "core: compressor",
+   "probes": [
+    "CORE_AIR_IN",
+    "AIR_OUT_0",
+    "AIR_OUT_1",
+    "AIR_OUT_2",
+    "AIR_OUT_3",
+    "AIR_OUT_4",
+    "AIR_OUT_5"
+   ],
+   "ok": false,
+   "region": 0,
+   "volume_cm3": 116576.8
+  },
+  {
+   "fluid": "helium",
+   "segment": "core: turbine",
+   "probes": [
+    "TURB_HE_IN",
+    "TURB_HE_OUT"
+   ],
+   "ok": true,
+   "region": 0,
+   "volume_cm3": 116576.8
+  }
+ ],
+ "problems": [
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "core: compressor",
+   "probe": "CORE_AIR_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2904.9,
+     -192.0,
+     -24.8
+    ],
+    "opening_mm": "about 6.4",
+    "where": "x=2905 r=194 t=187 deg",
+    "nearest_parts": [
+     "core_collector (0.89 mm)"
+    ],
+    "route": [
+     [
+      2576.5,
+      168.8,
+      20.8
+     ],
+     [
+      2510.2,
+      47.2,
+      20.8
+     ],
+     [
+      2504.5,
+      -106.4,
+      20.8
+     ],
+     [
+      2587.3,
+      -167.2,
+      10.4
+     ],
+     [
+      2740.1,
+      -167.2,
+      7.2
+     ],
+     [
+      2884.0,
+      -188.0,
+      -16.8
+     ],
+     [
+      2904.9,
+      -245.6,
+      -92.8
+     ],
+     [
+      2904.9,
+      -245.6,
+      -245.6
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "core: compressor",
+   "probe": "CORE_AIR_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2904.9,
+     -183.2,
+     -12.0
+    ],
+    "opening_mm": "about 6.4",
+    "where": "x=2905 r=184 t=184 deg",
+    "nearest_parts": [
+     "core_collector (0.39 mm)",
+     "core_band_1_a (16.78 mm)",
+     "core_inlet_volute (24.62 mm)"
+    ],
+    "route": [
+     [
+      2576.5,
+      168.8,
+      20.8
+     ],
+     [
+      2509.5,
+      44.8,
+      20.8
+     ],
+     [
+      2504.5,
+      -110.4,
+      20.8
+     ],
+     [
+      2592.9,
+      -167.2,
+      10.4
+     ],
+     [
+      2747.4,
+      -167.2,
+      6.4
+     ],
+     [
+      2898.4,
+      -183.2,
+      -10.4
+     ],
+     [
+      2913.6,
+      -245.6,
+      -90.4
+     ],
+     [
+      2913.6,
+      -245.6,
+      -245.6
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "core: compressor",
+   "probe": "CORE_AIR_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2900.8,
+     79.2,
+     -171.2
+    ],
+    "opening_mm": "about 6.4",
+    "where": "x=2901 r=189 t=295 deg",
+    "nearest_parts": [
+     "core_collector (0.66 mm)",
+     "core_band_1_b (22.71 mm)"
+    ],
+    "route": [
+     [
+      2576.5,
+      168.8,
+      20.8
+     ],
+     [
+      2523.7,
+      79.2,
+      -47.2
+     ],
+     [
+      2612.6,
+      79.2,
+      -147.2
+     ],
+     [
+      2801.7,
+      79.2,
+      -147.2
+     ],
+     [
+      2904.9,
+      -3.2,
+      -171.2
+     ],
+     [
+      2815.4,
+      -116.0,
+      -183.2
+     ],
+     [
+      2629.6,
+      -120.0,
+      -183.2
+     ],
+     [
+      2629.6,
+      -245.6,
+      -245.6
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "core: compressor",
+   "probe": "CORE_AIR_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2904.1,
+     84.8,
+     -161.6
+    ],
+    "opening_mm": "about 6.4",
+    "where": "x=2904 r=182 t=298 deg",
+    "nearest_parts": [
+     "core_collector (1.12 mm)",
+     "core_band_1_b (15.93 mm)",
+     "core_inlet_volute (23.9 mm)"
+    ],
+    "route": [
+     [
+      2576.5,
+      168.8,
+      20.8
+     ],
+     [
+      2528.6,
+      84.8,
+      -14.4
+     ],
+     [
+      2590.4,
+      84.8,
+      -103.2
+     ],
+     [
+      2731.8,
+      84.8,
+      -122.4
+     ],
+     [
+      2874.1,
+      84.8,
+      -161.6
+     ],
+     [
+      2904.9,
+      -34.4,
+      -163.2
+     ],
+     [
+      2912.9,
+      -177.6,
+      -163.2
+     ],
+     [
+      2912.9,
+      -245.6,
+      -245.6
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "core: compressor",
+   "probe": "CORE_AIR_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2904.9,
+     93.6,
+     -153.6
+    ],
+    "opening_mm": "about 6.4",
+    "where": "x=2905 r=180 t=301 deg",
+    "nearest_parts": [
+     "core_collector (0.39 mm)",
+     "core_band_1_b (13.2 mm)",
+     "core_inlet_volute (21.16 mm)"
+    ],
+    "route": [
+     [
+      2576.5,
+      168.8,
+      20.8
+     ],
+     [
+      2576.5,
+      98.4,
+      -50.4
+     ],
+     [
+      2649.6,
+      98.4,
+      -90.4
+     ],
+     [
+      2794.7,
+      98.4,
+      -121.6
+     ],
+     [
+      2910.3,
+      78.4,
+      -152.8
+     ],
+     [
+      2904.9,
+      -51.2,
+      -163.2
+     ],
+     [
+      2912.9,
+      -186.4,
+      -163.2
+     ],
+     [
+      2912.9,
+      -245.6,
+      -245.6
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "core: compressor",
+   "probe": "CORE_AIR_IN",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     2904.9,
+     -107.2,
+     -153.6
+    ],
+    "opening_mm": "about 6.4",
+    "where": "x=2905 r=187 t=235 deg",
+    "nearest_parts": [
+     "core_collector (0.54 mm)",
+     "core_band_1_b (20.53 mm)"
+    ],
+    "route": [
+     [
+      2576.5,
+      168.8,
+      20.8
+     ],
+     [
+      2509.5,
+      44.8,
+      20.8
+     ],
+     [
+      2504.5,
+      -106.4,
+      16.8
+     ],
+     [
+      2560.6,
+      -106.4,
+      -82.4
+     ],
+     [
+      2694.9,
+      -106.4,
+      -105.6
+     ],
+     [
+      2832.9,
+      -106.4,
+      -131.2
+     ],
+     [
+      2904.9,
+      -184.0,
+      -152.0
+     ],
+     [
+      2904.9,
+      -245.6,
+      -245.6
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "more",
+   "text": "still joined after 6 holes were closed: air (core: compressor) with outside"
+  }
+ ],
+ "passed": false,
+ "linked_by_hand": [],
+ "seconds": 212.3,
+ "peak_MB": 578,
+ "modules": [
+  "core"
+ ],
+ "parts": 278,
+ "virtual_plugs": [
+  "_cap_AIR_OUT_0",
+  "_cap_AIR_OUT_1",
+  "_cap_AIR_OUT_2",
+  "_cap_AIR_OUT_3",
+  "_cap_AIR_OUT_4",
+  "_cap_AIR_OUT_5",
+  "_cap_CORE_AIR_IN",
+  "_cap_TURB_HE_IN",
+  "_cap_TURB_HE_OUT"
+ ],
+ "left_out": []
+}

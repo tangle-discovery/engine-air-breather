@@ -1,0 +1,190 @@
+{
+ "front_bearing_roll": {
+  "purpose": "These rollers carry the front end of the shaft and let it grow in length, almost without rubbing.",
+  "override": {
+   "purpose": "made true and specific to this part",
+   "material_why": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  },
+  "material_why": "Silicon nitride, a ceramic, weighs less than half as much as steel, so the rollers press less on the outer ring when they are flung round.",
+  "rejected": [
+   {
+    "option": "Steel rollers",
+    "why_not": "They would work, but they are heavier and can stick to steel rings if the oil fails for a moment."
+   },
+   {
+    "option": "A thin film of oil or gas instead",
+    "why_not": "It does not carry the shaft while it starts from rest."
+   }
+  ]
+ },
+ "rear_bearing_roll": {
+  "purpose": "These rollers carry the turbine end of the shaft, almost without rubbing.",
+  "override": {
+   "purpose": "made true and specific to this part",
+   "material_why": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  },
+  "material_why": "Silicon nitride, a ceramic, stays hard in the warmth behind the turbine, where steel rollers would slowly soften.",
+  "rejected": [
+   {
+    "option": "Plain sleeve with oil under pressure",
+    "why_not": "It needs far more oil, and the oil would get hot next to the turbine."
+   }
+  ]
+ },
+ "thrust_bearing_roll": {
+  "purpose": "These balls stop the shaft from sliding forwards or backwards, almost without rubbing.",
+  "override": {
+   "purpose": "made true and specific to this part",
+   "material_why": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  },
+  "material_why": "They are the largest balls in the engine. Silicon nitride, a ceramic, keeps them light, so they do not dig into the outer ring.",
+  "rejected": [
+   {
+    "option": "Magnetic bearing",
+    "why_not": "It would run without touching, but needs a control box, coils and spare bearings for the moment it is switched off."
+   }
+  ]
+ },
+ "front_bearing_cage": {
+  "how_it_fits": "It rides between the two rings and has one pocket for each roller. Without it the rollers would bunch up on one side and the shaft would drop there.",
+  "rejected": [
+   {
+    "option": "A ring filled with rollers and no cage",
+    "why_not": "Neighbouring rollers turn against each other where they touch, and would grind."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "rear_bearing_cage": {
+  "how_it_fits": "It rides between the two rings and has one pocket for each roller. Without it the rollers would tilt in the warm oil and jam.",
+  "rejected": [
+   {
+    "option": "A pressed steel cage",
+    "why_not": "Cheaper, but steel on ceramic wears faster when the oil is thin and warm."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "thrust_bearing_cage": {
+  "how_it_fits": "It rides between the two rings and has one pocket for each ball. Without it a ball that is pushed harder would catch up with the one in front.",
+  "rejected": [
+   {
+    "option": "Small springs between the balls",
+    "why_not": "They would be flung outwards at this speed."
+   }
+  ],
+  "override": {
+   "how_it_fits": "made true and specific to this part",
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "front_bearing_inner": {
+  "how_it_fits": "It sits tight on the front of the shaft, and the front rollers run on it. If it slipped round, the shaft would wear thin there.",
+  "override": {
+   "how_it_fits": "made true and specific to this part"
+  }
+ },
+ "rear_bearing_inner": {
+  "how_it_fits": "It sits tight on the shaft behind the turbine, and the rear rollers run on it. If it came loose, the turbine blades would touch their rings first.",
+  "override": {
+   "how_it_fits": "made true and specific to this part"
+  }
+ },
+ "thrust_bearing_inner": {
+  "how_it_fits": "Its two halves sit tight on the middle of the shaft, between a shoulder and the seal sleeve. If they moved apart, the shaft could slide and the blade rings would collide.",
+  "override": {
+   "how_it_fits": "made true and specific to this part"
+  }
+ },
+ "front_bearing_outer": {
+  "rejected": [
+   {
+    "option": "Rollers running straight in the titanium frame",
+    "why_not": "Titanium is too soft, and the frame could not be replaced cheaply."
+   }
+  ],
+  "override": {
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "rear_bearing_outer": {
+  "rejected": [
+   {
+    "option": "A ring held by screws through a rim",
+    "why_not": "The rim would need room that the end plate does not have."
+   }
+  ],
+  "override": {
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "thrust_bearing_outer": {
+  "rejected": [
+   {
+    "option": "Two bearings side by side",
+    "why_not": "They share the push only if both are made exactly alike, and they make the shaft longer."
+   }
+  ],
+  "override": {
+   "rejected": "made true and specific to this part"
+  }
+ },
+ "front_nut": {
+  "material_why": "It lives in clean, cool oil and is taken off at each inspection. Stainless steel does not rust or seize on the shaft.",
+  "override": {
+   "material_why": "made true and specific to this part"
+  }
+ },
+ "nose_bolt": {
+  "why_this_design": "A single screw in the centre leaves the outside of the cone smooth, so the air is not disturbed.",
+  "override": {
+   "why_this_design": "made true and specific to this part"
+  }
+ },
+ "band_nut": {
+  "why_this_design": "The upper part of the nut is slightly narrower and grips the thread, so it does not need a safety wire.",
+  "material_why": "It is made of the same hot bolt steel as its bolt, so both stretch and grow alike.",
+  "override": {
+   "material_why": "made true and specific to this part"
+  }
+ },
+ "strut_cap": {
+  "why_this_design": "They are small lids, so one can look into the hollow strut or lead another pipe through it later."
+ },
+ "actuator": {
+  "why_this_design": "Two pistons stand opposite each other. They turn the rings without pushing them to one side, so the rings do not jam."
+ },
+ "actuator_rod": {
+  "why_this_design": "It pushes in the direction in which the rings move, so hardly any force is lost to rubbing sideways."
+ },
+ "drive_bar": {
+  "why_this_design": "One bar moves both rings, so two pistons are enough for the whole engine and the two rows of vanes always move together."
+ },
+ "turb_shroud": {
+  "material_why": "Zirconia is a ceramic that crumbles finely when a blade touches it, and it keeps the heat of the helium away from the casing.",
+  "override": {
+   "material_why": "made true and specific to this part"
+  }
+ },
+ "turb_case": {
+  "material_why": "This nickel alloy resists hot gas and hardly changes its shape over long times, so the gaps at the blade tips stay small.",
+  "override": {
+   "material_why": "made true and specific to this part"
+  }
+ },
+ "bearing_cover": {
+  "how_it_fits": "It sits on the front of the bearing housing with sharp rings close to the shaft. Without it oil would leak into the hot space behind the compressor.",
+  "override": {
+   "how_it_fits": "made true and specific to this part"
+  }
+ }
+}

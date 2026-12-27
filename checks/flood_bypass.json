@@ -1,0 +1,489 @@
+{
+ "label": "bypass",
+ "step_mm": 1.0,
+ "lines": 1576328,
+ "crossings": 4058554,
+ "stretches": 3378662,
+ "odd_lines": 0,
+ "chains": [
+  {
+   "fluid": "air",
+   "segment": "bypass: duct 1",
+   "probes": [
+    "BYP_0",
+    "nozzle exit"
+   ],
+   "ok": false,
+   "region": 0,
+   "volume_cm3": 1994357.4
+  },
+  {
+   "fluid": "air",
+   "segment": "bypass: duct 2",
+   "probes": [
+    "BYP_1",
+    "nozzle exit"
+   ],
+   "ok": true,
+   "region": 0,
+   "volume_cm3": 1994357.4
+  },
+  {
+   "fluid": "air",
+   "segment": "bypass: duct 3",
+   "probes": [
+    "BYP_2",
+    "nozzle exit"
+   ],
+   "ok": true,
+   "region": 0,
+   "volume_cm3": 1994357.4
+  },
+  {
+   "fluid": "air",
+   "segment": "bypass: duct 4",
+   "probes": [
+    "BYP_3",
+    "nozzle exit"
+   ],
+   "ok": true,
+   "region": 0,
+   "volume_cm3": 1994357.4
+  },
+  {
+   "fluid": "air",
+   "segment": "bypass: duct 5",
+   "probes": [
+    "BYP_4",
+    "nozzle exit"
+   ],
+   "ok": true,
+   "region": 0,
+   "volume_cm3": 1994357.4
+  },
+  {
+   "fluid": "air",
+   "segment": "bypass: duct 6",
+   "probes": [
+    "BYP_5",
+    "nozzle exit"
+   ],
+   "ok": true,
+   "region": 0,
+   "volume_cm3": 1994357.4
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "bypass: burner fuel 1",
+   "probes": [
+    "BYPFUEL_0"
+   ],
+   "ok": true,
+   "region": 2872016,
+   "volume_cm3": 38.2
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "bypass: burner fuel 2",
+   "probes": [
+    "BYPFUEL_1"
+   ],
+   "ok": true,
+   "region": 1898519,
+   "volume_cm3": 38.3
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "bypass: burner fuel 3",
+   "probes": [
+    "BYPFUEL_2"
+   ],
+   "ok": true,
+   "region": 646248,
+   "volume_cm3": 38.3
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "bypass: burner fuel 4",
+   "probes": [
+    "BYPFUEL_3"
+   ],
+   "ok": true,
+   "region": 19451,
+   "volume_cm3": 38.2
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "bypass: burner fuel 5",
+   "probes": [
+    "BYPFUEL_4"
+   ],
+   "ok": true,
+   "region": 645123,
+   "volume_cm3": 38.3
+  },
+  {
+   "fluid": "hydrogen",
+   "segment": "bypass: burner fuel 6",
+   "probes": [
+    "BYPFUEL_5"
+   ],
+   "ok": true,
+   "region": 1896257,
+   "volume_cm3": 38.3
+  }
+ ],
+ "problems": [
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "bypass: duct 1",
+   "probe": "BYP_0",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3287.2,
+     462.5,
+     7.7
+    ],
+    "opening_mm": "about 16.0",
+    "where": "x=3287 r=463 t=1 deg",
+    "nearest_parts": [
+     "byp_0_liner (1.77 mm)",
+     "byp_0_casing (6.07 mm)",
+     "byp_0_support (8.56 mm)"
+    ],
+    "route": [
+     [
+      2709.1,
+      477.5,
+      -0.3
+     ],
+     [
+      3197.0,
+      462.5,
+      7.7
+     ],
+     [
+      3489.2,
+      256.5,
+      0.7
+     ],
+     [
+      3489.2,
+      -244.5,
+      0.7
+     ],
+     [
+      3137.0,
+      -392.5,
+      0.7
+     ],
+     [
+      2635.6,
+      -392.5,
+      0.7
+     ],
+     [
+      2497.0,
+      -658.5,
+      -97.3
+     ],
+     [
+      2497.0,
+      -658.5,
+      -597.3
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "bypass: duct 1",
+   "probe": "BYP_0",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3228.5,
+     477.5,
+     -24.3
+    ],
+    "opening_mm": "about 16.0",
+    "where": "x=3228 r=478 t=357 deg",
+    "nearest_parts": [
+     "byp_0_spray_bars (10.07 mm)",
+     "byp_0_flame_holder (10.65 mm)",
+     "byp_0_casing (16.87 mm)"
+    ],
+    "route": [
+     [
+      2709.1,
+      477.5,
+      -0.3
+     ],
+     [
+      3254.5,
+      490.5,
+      -24.3
+     ],
+     [
+      3756.7,
+      447.5,
+      -67.3
+     ],
+     [
+      3756.7,
+      -130.5,
+      -67.3
+     ],
+     [
+      3466.6,
+      -419.5,
+      -67.3
+     ],
+     [
+      2888.5,
+      -419.5,
+      -67.3
+     ],
+     [
+      2497.0,
+      -610.5,
+      -67.3
+     ],
+     [
+      2497.0,
+      -658.5,
+      -597.3
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "bypass: duct 1",
+   "probe": "BYP_0",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3229.9,
+     492.5,
+     -2.3
+    ],
+    "opening_mm": "about 16.0",
+    "where": "x=3230 r=493 t=360 deg",
+    "nearest_parts": [
+     "byp_0_flame_holder (5.13 mm)",
+     "byp_0_spray_bars (21.3 mm)"
+    ],
+    "route": [
+     [
+      2709.1,
+      477.5,
+      -0.3
+     ],
+     [
+      3276.5,
+      489.5,
+      -8.3
+     ],
+     [
+      3756.7,
+      443.5,
+      -67.3
+     ],
+     [
+      3756.7,
+      -134.5,
+      -67.3
+     ],
+     [
+      3464.6,
+      -419.5,
+      -67.3
+     ],
+     [
+      2886.5,
+      -419.5,
+      -67.3
+     ],
+     [
+      2497.0,
+      -611.5,
+      -67.3
+     ],
+     [
+      2497.0,
+      -658.5,
+      -597.3
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "bypass: duct 1",
+   "probe": "BYP_0",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3229.5,
+     503.5,
+     -32.3
+    ],
+    "opening_mm": "about 16.0",
+    "where": "x=3230 r=505 t=356 deg",
+    "nearest_parts": [
+     "byp_0_spray_bars (10.05 mm)",
+     "byp_0_flame_holder (10.25 mm)"
+    ],
+    "route": [
+     [
+      2709.1,
+      477.5,
+      -0.3
+     ],
+     [
+      3233.5,
+      503.5,
+      -32.3
+     ],
+     [
+      3756.7,
+      465.5,
+      -67.3
+     ],
+     [
+      3756.7,
+      -116.5,
+      -67.3
+     ],
+     [
+      3477.6,
+      -419.5,
+      -67.3
+     ],
+     [
+      2895.5,
+      -419.5,
+      -67.3
+     ],
+     [
+      2497.0,
+      -606.5,
+      -67.3
+     ],
+     [
+      2497.0,
+      -658.5,
+      -597.3
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "leak to outside",
+   "fluid": "air",
+   "segment": "bypass: duct 1",
+   "probe": "BYP_0",
+   "joined_with": "outside",
+   "hole": {
+    "at": [
+     3229.5,
+     518.5,
+     -5.3
+    ],
+    "opening_mm": "about 16.0",
+    "where": "x=3230 r=519 t=359 deg",
+    "nearest_parts": [
+     "byp_0_spray_bars (6.83 mm)",
+     "byp_0_flame_holder (8.94 mm)"
+    ],
+    "route": [
+     [
+      2709.1,
+      477.5,
+      -0.3
+     ],
+     [
+      3255.7,
+      496.5,
+      -5.3
+     ],
+     [
+      3756.7,
+      467.5,
+      -67.3
+     ],
+     [
+      3756.7,
+      -114.5,
+      -67.3
+     ],
+     [
+      3478.6,
+      -419.5,
+      -67.3
+     ],
+     [
+      2896.5,
+      -419.5,
+      -67.3
+     ],
+     [
+      2497.0,
+      -606.5,
+      -67.3
+     ],
+     [
+      2497.0,
+      -658.5,
+      -597.3
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "more",
+   "text": "still joined after 5 holes were closed: air (bypass: duct 1) with outside"
+  }
+ ],
+ "passed": false,
+ "linked_by_hand": [],
+ "seconds": 224.8,
+ "peak_MB": 560,
+ "modules": [
+  "bypass"
+ ],
+ "parts": 210,
+ "virtual_plugs": [
+  "_cap_BYPFUEL_0",
+  "_cap_BYPFUEL_1",
+  "_cap_BYPFUEL_2",
+  "_cap_BYPFUEL_3",
+  "_cap_BYPFUEL_4",
+  "_cap_BYPFUEL_5",
+  "_cap_BYP_0",
+  "_cap_BYP_1",
+  "_cap_BYP_2",
+  "_cap_BYP_3",
+  "_cap_BYP_4",
+  "_cap_BYP_5",
+  "_plug_bypass_1",
+  "_plug_bypass_2",
+  "_plug_bypass_3",
+  "_plug_bypass_4",
+  "_plug_bypass_5",
+  "_plug_bypass_6",
+  "_plug_spray_1",
+  "_plug_spray_2",
+  "_plug_spray_3",
+  "_plug_spray_4",
+  "_plug_spray_5",
+  "_plug_spray_6"
+ ],
+ "left_out": []
+}
